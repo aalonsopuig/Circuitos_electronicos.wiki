@@ -6,6 +6,7 @@ Simulación de carga y descarga de un inductor, con simulación de voltaje y cor
 * [Versión LTSpice](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Carga%20bobina%20%5BLTSpice%5D)
 
 
+
 # Bobina en AC: [LTSpice]
 
 Simulación de comportamiento de inductor con señal AC en frecuencia, mostrando el efecto de filtro de paso alto en amplitud y el desfase en función de la frecuencia, mostrándose que el desfase entre corriente y voltaje es siempre de 90 grados (circuito ideal), pero el desfase entre la señal antes y después del inductor tiene un desfase variable en función de la frecuencia.<br><br>
