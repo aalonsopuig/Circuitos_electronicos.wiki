@@ -9,6 +9,8 @@ Un generador de onda cuadrada genera una onda de 1Hz, de modo que cada 500msg es
 * [Versión Kicad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Carga%20condensador%20%5BKicad%5D)
 
 
+***
+
 
 # Condensador en AC: [LTSpice] [Kicad] 
 
