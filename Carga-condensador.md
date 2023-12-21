@@ -7,3 +7,9 @@ Un generador de onda cuadrada genera una onda de 1Hz, de modo que cada 500msg es
 
 * [Versión LTSpice](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Carga%20condensador%20%5BLTSpice%5D)
 * [Versión Kicad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Carga%20condensador%20%5BKicad%5D)
+
+
+# Condensador en AC: [LTSpice] [Kicad] 
+
+Simulación de comportamiento de condensador con señal AC en frecuencia, mostrando el efecto de filtro de paso bajo en amplitud y el desfase en función de la frecuencia, mostrándose que el desfase entre corriente y voltaje es siempre de 90 grados (circuito ideal), pero el desfase entre la señal antes y después del condensador tiene un desfase variable en función de la frecuencia.<br><br>
+![image](https://github.com/aalonsopuig/LTSpice_Circuitos/assets/57196844/c2e3f34d-ab4a-4dcc-a87b-13c90b5c961f)
