@@ -6,6 +6,8 @@ Simulación de carga y descarga de un inductor, con simulación de voltaje y cor
 * [Versión LTSpice](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Carga%20bobina%20%5BLTSpice%5D)
 
 
+***
+
 
 # Bobina en AC: [LTSpice]
 
