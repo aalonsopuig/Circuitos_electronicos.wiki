@@ -1,7 +1,7 @@
 # Circuitos_electronicos
 por: Alejandro Alonso Puig
 
-Circuitos electrónicos con [LTSpice](https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html), [Falstad](https://www.falstad.com/circuit/), [Kicad](https://www.kicad.org/), [Logic Circuit](https://www.logiccircuit.org/), [CircuitVerse](https://circuitverse.org/)  y otros simuladores y EDA<br><br>
+Circuitos electrónicos y simulaciones con [LTSpice](https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html), [Falstad](https://www.falstad.com/circuit/), [Kicad](https://www.kicad.org/), [Logic Circuit](https://www.logiccircuit.org/), [CircuitVerse](https://circuitverse.org/)  y otros simuladores y EDA<br><br>
 
 Los diseños aportados con fines educativos, complementan el libro del autor [Electrónica Analógica y Digital](https://www.libreriacodex.com/es/libro/electronica-analogica-y-digital_I0100082140) y poseen la misma estructura de índice.
 
