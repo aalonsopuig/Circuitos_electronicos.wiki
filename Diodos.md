@@ -2,7 +2,7 @@
 
 Simulación del comportamiento de un relé, activado por un transistor. El diodo de flyback asegura que las sobretensiones producidas por el bobinado del relé en el momento del corte generado por el transistor, no afecten a este, asegurando un camino de vuelta adecuado.
 
-[Enlace](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/04.-Bobinados-y-cargas-inductivas#rel%C3%A9-con-transistor-y-diodo-de-flyback)
+[Enlace](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Bobinados-y-cargas-inductivas#rel%C3%A9-con-transistor-y-diodo-de-flyback)
 
 
 ***
