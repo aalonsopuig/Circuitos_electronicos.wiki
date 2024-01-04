@@ -2,7 +2,7 @@
 
 Simulación del comportamiento de un relé, activado por un transistor. 
 
-[Enlace](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/04.-Bobinados-y-cargas-inductivas#rel%C3%A9-con-transistor-y-diodo-de-flyback)
+[Enlace](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Bobinados-y-cargas-inductivas#rel%C3%A9-con-transistor-y-diodo-de-flyback)
 
 
 ***
