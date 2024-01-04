@@ -1,0 +1,16 @@
+# Electrónica Analógica y Digital
+
+* [Conceptos generales de electricidad](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Conceptos-generales-de-electricidad)
+* [Resistencias y conductores](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Resistencias-y-conductores)
+* [Condensador](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Condensador)
+* [Bobinados y cargas inductivas](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Bobinados-y-cargas-inductivas)
+* [Circuitos R‐L‐C, oscilantes y filtros pasivos](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Circuitos-R%E2%80%90L%E2%80%90C,-oscilantes-y-filtros-pasivos)
+* [Diodos](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Diodos)
+* [Transistores bipolares](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Transistores-bipolares)
+* [Transistores de efecto de campo](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Transistores-de-efecto-de-campo)
+* [Tiristores](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Tiristores)
+* [Fuentes de alimentación](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Fuentes-de-alimentaci%C3%B3n)
+* [Optoacopladores y sistemas de aislamiento](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Optoacopladores-y-sistemas-de-aislamiento)
+* [Amplificadores operacionales](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Amplificadores-operacionales)
+* [Sistemas digitales](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Sistemas-digitales)
+* [Circuitos integrados de uso común](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Circuitos-integrados-de-uso-com%C3%BAn)
