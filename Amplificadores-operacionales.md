@@ -83,9 +83,10 @@ Tenemos también la opción de no utilizar el operacional de la izquierda, dispo
 
 Una última opción es utilizar un sumador no inversor para conseguir rangos no cruzados, esto es que para los 300mV del sensor se obtengan 0V y para los 450mV se obtengan 5v. El ajuste sería primero en P2 hasta obtener una tensión de -300mV, para que al sumarse a la del sensor (300mV) se obtenga 0V y por tanto la salida del op-Amp sea de aproximadamente ese valor. Después se establece la salida del sensor a 450mV y se ajusta P1 hasta obtener 5V a la salida.
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Acondicionamiento%20niveles%20opamp%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ypox3jdt)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Acondicionamiento%20niveles%20opamp%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ynl24h2c)
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/9bc46d42-da11-4415-943d-535a587a503c)
+![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/a83728f5-5c72-475b-b8d1-31c277f76d8c)
+
 
 
 ***
