@@ -1,6 +1,6 @@
 # Efecto de tensión alterna y continua en resistencia
 
-Esta simulación permite ver el comportamiento de la tensión alterna (AC) y continua (DC) en una resistencia (en este caso un hipotética plancha en la que no consideramos efecto inductivo). La simulación permite variar la tensión máxima de ambas fuentes y conmutar entre una y otra. Puede observarse que cuando la tensión eficaz (RMS) de la fuente alterna es igual a la tensión de la fuente continua, la resistencia consume la misma corriente (eficaz o continua)
+Esta simulación permite ver el comportamiento de la tensión alterna (AC) y continua (DC) en una resistencia (en este caso un hipotética plancha en la que no consideramos efecto inductivo). La simulación permite variar la tensión máxima de ambas fuentes y conmutar entre una y otra. Puede observarse que cuando la tensión eficaz (Vrms) de la fuente alterna es igual a la tensión de la fuente continua, la resistencia consume la misma corriente (eficaz (Arms) o continua)
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Plancha%20AC%20DC%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/yk8t9uop)
 
