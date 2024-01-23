@@ -1,3 +1,12 @@
+# Efecto de tensión alterna y continua en resistencia
+
+Esta simulación permite ver el comportamiento de la tensión alterna (AC) y continua (DC) en una resistencia (en este caso un hipotética plancha en la que no consideramos efecto inductivo). La simulación permite variar la tensión máxima de ambas fuentes y conmutar entre una y otra. Puede observarse que cuando la tensión eficaz (RMS) de la fuente alterna es igual a la tensión de la fuente continua, la resistencia consume la misma corriente (eficaz o continua)
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Plancha%20AC%20DC%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/yk8t9uop)
+
+![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/d5bc9a07-8d60-40d1-87b6-6d2030af5d80)
+
+
 # Comportamiento de corriente alterna
 
 Esta simulación permite ver el comportamiento de una señal alterna senoidal en el dominio del tiempo y en el dominio de la frecuencia. Así mismo permite ver sus valores de voltaje máximo, mínimo, eficaz (RMS) y medio. Es posible alterar el valor máximo de tensión (Vmax), frecuencia y fase de la fuente alterna para ver cómo afecta a las mediciones.
