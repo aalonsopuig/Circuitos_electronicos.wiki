@@ -4,7 +4,8 @@ Esta simulación permite ver el comportamiento de la tensión alterna (AC) y con
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Plancha%20AC%20DC%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/yk8t9uop)
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/d5bc9a07-8d60-40d1-87b6-6d2030af5d80)
+![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/20a210ff-5b90-4594-acae-f81c6952793b)
+
 
 
 # Comportamiento de corriente alterna
