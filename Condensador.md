@@ -12,7 +12,7 @@ A continuación tenemos otra simulación, en este caso con Falstad, en la que po
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/e817e1d1-39a2-46de-aa51-daf832738094)
 
-
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Carga%20condensador%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/2cz8btnb)
 ***
 
 
