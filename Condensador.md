@@ -10,7 +10,8 @@ Un generador de onda cuadrada genera una onda de 1Hz, de modo que cada 500msg es
 
 A continuación tenemos otra simulación, en este caso con Falstad, en la que podemos variar los valores de frecuencia, capacitancia y resistencia.
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/e817e1d1-39a2-46de-aa51-daf832738094)
+![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/49ef172a-f262-48fe-ad7a-4cfd6039d470)
+
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Carga%20condensador%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/2cz8btnb)
 ***
