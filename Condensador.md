@@ -14,6 +14,9 @@ A continuación tenemos otra simulación, en este caso con Falstad, en la que po
 
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Carga%20condensador%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/2cz8btnb)
+
+Disponemos así mismo de un vídeo explicativo del circuito: <br><br>
+[![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/c2d2a1ea-1b96-490e-89f3-1d8d4417a92c)](https://www.youtube.com/watch?v=1dRxIJUViVQ)
 ***
 
 
