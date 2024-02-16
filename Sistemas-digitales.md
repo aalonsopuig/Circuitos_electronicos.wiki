@@ -21,4 +21,4 @@ La siguiente simulación muestra un circuito en el que se ha utilizado un integr
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Puertas%20NAND%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/26obaeye)
 
 Disponemos así mismo de un vídeo explicativo del circuito: <br><br>
-[![image](https://www.youtube.com/watch?v=qiOHiWcKW8s)
+[![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/c2d2a1ea-1b96-490e-89f3-1d8d4417a92c)](https://www.youtube.com/watch?v=qiOHiWcKW8s)
