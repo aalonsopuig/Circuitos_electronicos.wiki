@@ -11,7 +11,7 @@ Simulación del comportamiento de un relé, activado por un transistor.
 
 Circuito simulador para pruebas sobre transistor BJT NPN en Emisor Común. Interesante para entender y explicar el funcionamiento de los transistores bipolares.
 
-* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20modo%20comun%20tester%20%5BFalstad%5D)
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20modo%20comun%20tester%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/25hkowmo)
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/9f023863-6f2a-47af-8915-869685703a3e)
 
