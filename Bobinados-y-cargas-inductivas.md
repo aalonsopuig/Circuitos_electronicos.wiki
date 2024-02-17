@@ -26,4 +26,4 @@ Simulación del comportamiento de un relé, activado por un transistor. El inter
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/c21066b7-a0af-40fb-b061-b825112baefb)
 
 
-* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Rele%20con%20transistor%20%5BFalstad%5D)
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Rele%20con%20transistor%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/2dfqforo)
