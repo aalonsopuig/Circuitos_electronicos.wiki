@@ -35,3 +35,8 @@ La simulación en Falstad es más lenta que la realidad, por lo que para ver que
 * Video corto sobre la simulación [AQUÍ](https://youtube.com/shorts/SaWGlSFjzu0?si=s8M-HXHY5uJeg7rE)
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/5554778a-7bfd-49a5-a98e-8700d1160931)
+
+Disponemos también del esquemático y PCB diseñado en Kicad con componentes de inserción y placa a dos caras de cobre.
+![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/5f6be970-9bc8-4355-877f-13526a724834)
+
+* Esquemático y PCB [KiCad] [AQUÍ](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Segundero%20con%20555%20%5BKicad%5D)
