@@ -24,7 +24,7 @@ Disponemos así mismo de un vídeo explicativo del circuito: <br><br>
 [![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/c2d2a1ea-1b96-490e-89f3-1d8d4417a92c)](https://www.youtube.com/watch?v=qiOHiWcKW8s)
 
 ***
-#Segundero con 555
+# Segundero con 555
 
 En esta simulación contamos con un 555 funcionando como un generador multivibrador astable, generando a su salida un pulso de 1Hz (un pulso por segundo), que puede verse en el led de más a la izquierda. Esta señal entra en un contador de décadas (7490) que va mostrando a su salida el valor binario del número de pulsos recibidos. Este valor se va incrementando con cada pulso recibido. Este valor binario de 4 bits alimenta un decodificador de 7 segmentos (7447) que es un integrado que convierte una entrada binaria de 4 bits en las señales necesarias para encender los leds de un display de 7 segmentos. Entre el display y el decodificador hay un array de resistencias para limitar la corriente que llega a los leds del display de 7 segmentos.
 
