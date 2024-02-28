@@ -32,5 +32,6 @@ La simulación en Falstad es más lenta que la realidad, por lo que para ver que
 
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Segundero%20con%20555%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/28p7akxa)
 * Video corto del prototipo montado [AQUÍ](https://youtube.com/shorts/4PbdVOvjB-w?si=tpEW2YmCCZ6x9L4K)
+* Video corto sobre la simulación [AQUÍ](https://youtube.com/shorts/SaWGlSFjzu0?si=s8M-HXHY5uJeg7rE)
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/5554778a-7bfd-49a5-a98e-8700d1160931)
