@@ -5,6 +5,7 @@ Básicamente se trata de un control analógico en modo seguidor (Drenador común
 _Nota: Esta no es una forma ideal de controlar un motor debido al calor residual producido por el MOSFET. La conmutación digital de ancho de pulso variable es un método mucho más eficiente_. 
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Control%20analogico%20motor%20DC%20%5BFalstad%5D) .Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ywkb2qas)
+* Video corto mostrando un circuito en funcionamiento [AQUÍ](https://youtube.com/shorts/zTVO5Rs1RG4?si=Af1lHlSbqRJYunWF)
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/de633fea-dd18-4850-938b-40bccbc77549)
 
