@@ -13,7 +13,7 @@ _Nota: Esta no es una forma ideal de controlar un motor debido al calor residual
 ***
 # Control digital (PWM) de motor DC con MOSFET
 
-Al enviar una señal PWM (Pulse Width Modulation) entre 0 y 5V a la puerta del MOSFET, lo hacemos saltar entre los modos de corte y saturación, haciendo de interruptor. Esto hace que al motor le llegue una señal PWM entre 0 y VCC. El efecto que tiene en el motor es similar a si recibiese una tensión continua de valor igual al valor medio de la señal PWM recibida. Por ello se controla su velocidad en función del DutyCycle
+Al enviar una señal PWM (Pulse Width Modulation) entre 0 y 5V a la puerta del MOSFET, lo hacemos saltar entre los modos de corte y saturación, haciendo de interruptor. Esto hace que al motor le llegue una señal PWM entre 0 y VCC. El efecto que tiene en el motor es similar a si recibiese una tensión continua de valor igual al valor eficaz de la señal PWM recibida. Por ello se controla su velocidad en función del DutyCycle
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/175a93b7-a345-407c-baa7-a80b6f10f357)
 <br><br>
