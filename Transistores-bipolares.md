@@ -34,3 +34,16 @@ Para simularlo utilizamos el tester de transistores BJT en Falstad.
 Disponemos así mismo de un vídeo explicativo del circuito: <br><br>
 [![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/c2d2a1ea-1b96-490e-89f3-1d8d4417a92c)](https://youtu.be/Zix5Zpu6YnE)
 
+***
+
+# Interruptor crepuscular basado en transistor NPN
+
+Interruptor crepuscular con transistor NPN. cuando la luz baja, el divisor de tensión entrega más de 700mV a la base del transistor y lo polariza, permitiendo la activación del relé. Con el relé podríamos activar una lámpara grande.
+
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Interruptor%20crepuscular_bjt_rele%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/29slk77c)
+
+![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/58366c6b-e237-4394-a064-7e1230ce698c)
+
+
+* Vídeo explicativo corto [AQUÍ](https://youtube.com/shorts/VPzUTacD5W8?feature=share)
+
