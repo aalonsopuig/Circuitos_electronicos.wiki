@@ -7,6 +7,16 @@ Simulación del comportamiento de un relé, activado por un transistor.
 
 ***
 
+# Transistor bipolar como conmutador
+
+Muestra tanto con transistor NPN como con transistor PNP el efecto de conmutación, pasando entre los estados de corte y saturación. En ambos casos la señal de salida está invertida respecto de la de entrada. El simulador permite variar la tensión máxima de los pulsos de entrada.
+
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20como%20conmutador%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2xk7chtj)
+
+![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/3c2d7c9a-1c75-47df-8038-497f4e6bdc40)
+
+***
+
 # Tester de transistor bipolar en emisor común
 
 Circuito simulador para pruebas sobre transistor BJT NPN en Emisor Común. Interesante para entender y explicar el funcionamiento de los transistores bipolares.
