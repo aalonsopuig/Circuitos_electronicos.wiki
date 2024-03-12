@@ -25,6 +25,13 @@ Muestra tanto con transistor NPN como con transistor PNP el efecto de la configu
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/5b504960-4676-4c0c-9e33-cabe1bbdb136)
 
+En el caso de utilizar un transistor PNP, es posible conseguir un valor de seguimiento más cercano al de entrada colocando un par de diodos de silicio en serie, para provocar la caída necesaria de tensión que asemeje más la entrada a la salida.
+
+Accede directamente a la simulación [AQUÍ](https://tinyurl.com/29ypbx4m)
+
+![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/90164487-13e2-4ef2-9519-7a1bcefbd123)
+
+
 ***
 # Tester de transistor bipolar en emisor común
 
