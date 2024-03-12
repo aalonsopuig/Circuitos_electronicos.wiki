@@ -17,6 +17,15 @@ Muestra tanto con transistor NPN como con transistor PNP el efecto de conmutaci�
 
 ***
 
+# Transistor bipolar como seguidor de tensión
+
+Muestra tanto con transistor NPN como con transistor PNP el efecto de la configuración en modo seguidor de tensión, en el que la tensión de salida sigue a la de entrada (más o menos la caída interna del transistor) El simulador permite variar la tensión de entrada.
+
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20como%20seguidor%20de%20tensi%C3%B3n%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/28ph7nf9)
+
+![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/5b504960-4676-4c0c-9e33-cabe1bbdb136)
+
+***
 # Tester de transistor bipolar en emisor común
 
 Circuito simulador para pruebas sobre transistor BJT NPN en Emisor Común. Interesante para entender y explicar el funcionamiento de los transistores bipolares.
