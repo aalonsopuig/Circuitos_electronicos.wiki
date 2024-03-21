@@ -40,6 +40,7 @@ En caso de usarse un MOSFET que no sea de nivel lógico (ej BS170, IFR620,...), 
 Utilizamos dos pulsadores para aumentar o disminuir la carga de un condensador que establece un voltaje de puerta (Gate) en el MOSFET. De este modo el MOSFET permite aumentar o disminuir la intensidad de la bombilla. 
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Nivel%20luz%20con%20Mosfet%20%5BKicad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/ywp9a97d)
+* Video corto mostrando un circuito en funcionamiento [AQUÍ](https://youtube.com/shorts/ltoWLP9WB-M?feature=share)
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/64b31700-88a3-4c4f-8185-591b6ee032ff)
 
