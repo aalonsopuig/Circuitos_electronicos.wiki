@@ -34,6 +34,8 @@ Otra opción es utilizar un zener con un transistor en modo seguidor de tensión
 El puente de Graetz o puente de diodos rectificadores permite hacer una rectificación de onda completa. La siguiente simulación permite visualizar las corrientes a través de los diferentes diodos, así como la señal antes y después del puente, tanto en tensión como en corriente.
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Puente%20de%20Graetz%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ysurfng6)
+* Video corto explicativo [AQUÍ](https://youtube.com/shorts/LWSc08TTnlQ?feature=share)
+
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/1fdfe895-bcac-4385-9c79-3c0919af6fa4)
 
