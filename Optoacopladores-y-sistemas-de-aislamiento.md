@@ -5,6 +5,7 @@ Un optoacoplador puede utilizarse para adaptar niveles de tensión en una señal
 La simulación siguiente muestra dos configuraciones de circuito, de ánodo común o de cátodo común, según se mantenga la señal o se invierta. 
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Optoacoplador%20adaptacion%20niveles%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ywv544ra)
+* [Video corto explicativo](https://youtube.com/shorts/FKAMCZZeUDs?feature=share)
 
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/050b5837-f424-4b03-bdfa-e7fb6d612fc0)
