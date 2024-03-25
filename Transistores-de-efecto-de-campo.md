@@ -71,7 +71,7 @@ Montaje en protoboard:
 
 ![20240325_174859](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/511ad4be-52b8-4789-8baf-03f153eaf884)
 
-Listado de componentes:
+**Listado de componentes**:
 - Bombilla 12v automovil
 - Transistor MOSFET de canal N IRF520
 - 2 pulsadores
