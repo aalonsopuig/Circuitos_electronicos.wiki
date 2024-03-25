@@ -33,7 +33,7 @@ Circuito montado sobre protoboard:
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/36b4ec31-ad17-4012-91ca-6ab1669b2005)
 
-Listado de componentes:
+**Listado de componentes**:
 - 2 pulsadores
 - Cuádruple NAND SN7400
 - 3 LED
