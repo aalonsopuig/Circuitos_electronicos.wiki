@@ -46,8 +46,7 @@ Montaje en protoboard:
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/e9d3c362-5582-4286-b389-c100f10a4a86)
 
-Listado de componentes:
-- Protoboard
+**Listado de componentes**:
 - 5 LED
 - 5 Resistencias 330Ω
 - 2 Resistencias de 1KΩ
