@@ -88,7 +88,7 @@ Montaje en protoboard:
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/06a6e48a-0cce-4f11-8452-5acc51d890a2)
 
-Listado de componentes:
+**Listado de componentes**:
 - Relé
 - Potenciómetro 100k
 - Fotorresistencia
