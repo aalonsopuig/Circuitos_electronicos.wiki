@@ -15,6 +15,22 @@ Video del circuito y su funcionamiento:
 
 [![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/c2d2a1ea-1b96-490e-89f3-1d8d4417a92c)](https://www.youtube.com/watch?v=5d5rFgjiSyg)
 
+Circuito montado sobre protoboard:
+
+![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/576fd8f1-308e-45b9-8179-6eadafb20e41)
+
+**Listado de componentes**:
+- Relé
+- Potenciómetro 100k
+- Fotorresistencia
+- 3 Resistencia 10k
+- LED
+- Resistencia 330 ohm
+- Transistor bipolar NPN BC547 o similar
+- OpAmp TL081 o similar
+- 2 Diodo rectificador 1N4004
+- Bombilla (o bien LED + Resistencia 1k para demostrador)
+
 ***
 
 # Acondicionamiento de niveles de un sensor
