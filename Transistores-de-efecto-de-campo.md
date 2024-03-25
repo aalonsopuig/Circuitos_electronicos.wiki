@@ -9,6 +9,15 @@ _Nota: Esta no es una forma ideal de controlar un motor debido al calor residual
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/de633fea-dd18-4850-938b-40bccbc77549)
 
+Montaje en protoboard:
+
+![20240325_175705](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/01c7f1ad-e2b4-4a3d-83ed-0157596b24d8)
+
+Listado de componentes:
+- Motor DC
+- Potenciómetro 100k
+- Transistor MOSFET de canal N. Por ejemplo IRF620
+- Diodo rectificador 1N4004 (Flyback) 
 
 ***
 # Control digital (PWM) de motor DC con MOSFET
