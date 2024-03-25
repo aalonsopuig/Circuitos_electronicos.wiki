@@ -22,6 +22,7 @@ Al enviar una señal PWM (Pulse Width Modulation) entre 0 y 5V a la puerta del M
 Los MOSFET lógicos (ej IRLZ44) saturan con solo 5v en puerta (G). Por lo que se pueden alimentar directamente de una señal TTL (0..5v)
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Control%20digital%20motor%20DC%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ypue47mr)
+* Video corto mostrando un circuito en funcionamiento [AQUÍ](https://youtube.com/shorts/0Sku0t10E3w?si=o-RU6JvksrK4FwBm)
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/2aaefb30-37f7-4421-bf48-ba84676954c2)
 <br><br>
