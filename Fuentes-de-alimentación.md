@@ -12,3 +12,21 @@ Este circuito muestra una fuente de alimentación lineal básica con varias etap
 Video del circuito y su funcionamiento:
 
 [![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/c2d2a1ea-1b96-490e-89f3-1d8d4417a92c)](https://www.youtube.com/watch?v=sVPSHu6qQNg)
+
+Circuito montado en protoboard:
+
+![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/891faedc-d6c7-4876-89d6-77574dc51a64)
+
+**Listado de componentes**:
+* Puente de Graetz (Rectificador de onda completa)
+* Condensador 1000uF
+* Diodo
+* 2 Resistencia 1K 
+* Regulador LM7805
+* 3 Condensadores poliéster 100nF
+* Condensador 10nF
+* Regulador variable LM317
+* Potenciómetro 10K
+* Resistencia 100 ohm
+* Zener 12v
+
