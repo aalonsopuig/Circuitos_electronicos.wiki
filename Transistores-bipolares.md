@@ -60,6 +60,19 @@ Para simularlo utilizamos el tester de transistores BJT en Falstad.
 Disponemos así mismo de un vídeo explicativo del circuito: <br><br>
 [![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/c2d2a1ea-1b96-490e-89f3-1d8d4417a92c)](https://youtu.be/Zix5Zpu6YnE)
 
+Montaje en protoboard:
+
+![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/ffbe7200-c3d9-41d3-bf33-90555ab9caf1)
+
+**Listado de componentes**:
+- Transistor bipolar NPN BC547 o similar
+- 2 Condensador 100nF
+- Condensador electrolítico 1uF
+- Resistencia 1.5k
+- Resistencia 220 ohm
+- Resistencia 10 ohm
+- Resistencia 100 ohm
+
 ***
 
 # Interruptor crepuscular basado en transistor NPN
