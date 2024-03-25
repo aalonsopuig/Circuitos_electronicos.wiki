@@ -23,6 +23,17 @@ La siguiente simulación muestra un circuito en el que se ha utilizado un integr
 Disponemos así mismo de un vídeo explicativo del circuito: <br><br>
 [![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/c2d2a1ea-1b96-490e-89f3-1d8d4417a92c)](https://www.youtube.com/watch?v=qiOHiWcKW8s)
 
+Circuito montado sobre protoboard:
+
+![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/36b4ec31-ad17-4012-91ca-6ab1669b2005)
+
+Listado de componentes:
+- 2 pulsadores
+- Cuádruple NAND SN7400
+- 3 LED
+- 2 resistencias pull-down 4k7
+- 3 resistencias 330 ohm (para diodos)
+
 ***
 # Segundero con 555
 
