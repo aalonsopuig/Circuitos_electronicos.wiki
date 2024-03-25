@@ -19,15 +19,16 @@ Circuito montado en protoboard:
 
 **Listado de componentes**:
 * Puente de Graetz (Rectificador de onda completa)
-* Condensador 1000uF
-* Diodo
-* 2 Resistencia 1K 
-* Regulador LM7805
+* Condensador electrolítico 1000uF
+* Condensador electrolítico 10uF
 * 3 Condensadores poliéster 100nF
 * Condensador 10nF
-* Regulador variable LM317
-* Potenciómetro 10K
+* Diodo
+* 2 Resistencia 1K 
 * Resistencia 100 ohm
+* Potenciómetro 10K
+* Regulador LM7805
+* Regulador variable LM317
 * Zener 12v
 * Transformador 220v (entrada) a 16v (salida) para alimentar el circuito
 
