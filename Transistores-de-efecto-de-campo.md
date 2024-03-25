@@ -45,3 +45,9 @@ Utilizamos dos pulsadores para aumentar o disminuir la carga de un condensador q
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/64b31700-88a3-4c4f-8185-591b6ee032ff)
 
+Montaje en protoboard:
+
+![20240325_174859](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/511ad4be-52b8-4789-8baf-03f153eaf884)
+
+
+
