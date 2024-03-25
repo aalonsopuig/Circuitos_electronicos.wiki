@@ -13,7 +13,7 @@ Video del circuito y su funcionamiento:
 
 [![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/c2d2a1ea-1b96-490e-89f3-1d8d4417a92c)](https://www.youtube.com/watch?v=sVPSHu6qQNg)
 
-Circuito montado en protoboard:
+Circuito montado en protoboard (Sin etapa Zener):
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/891faedc-d6c7-4876-89d6-77574dc51a64)
 
