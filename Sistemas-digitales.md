@@ -41,3 +41,22 @@ Disponemos también del esquemático y PCB diseñado en Kicad con componentes de
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/5f6be970-9bc8-4355-877f-13526a724834)
 
 * Esquemático y PCB [KiCad] [AQUÍ](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Segundero%20con%20555%20%5BKicad%5D)
+
+Montaje en protoboard:
+
+![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/e9d3c362-5582-4286-b389-c100f10a4a86)
+
+Listado de componentes:
+- Protoboard
+- 5 LED
+- 5 Resistencias 330Ω
+- 2 Resistencias de 1KΩ
+- Circuito integrado NE555 (Timer)
+- Condensador electrolítico de 470µF
+- Condensador de 10nF
+- Circuito integrado 7490 (Contador de décadas)
+- Circuito integrado7447 (Decodificador BCD 7 segmentos ánodo común)
+- Array de 8 resistencias 330Ω
+- Display de 7 segmentos de ánodo común
+
+
