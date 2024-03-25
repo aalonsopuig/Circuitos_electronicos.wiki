@@ -11,9 +11,10 @@ _Nota: Esta no es una forma ideal de controlar un motor debido al calor residual
 
 Montaje en protoboard:
 
-![20240325_175705](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/01c7f1ad-e2b4-4a3d-83ed-0157596b24d8)
+![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/f57a340f-4f73-46ce-b39c-b4f885eddaec)
 
-Listado de componentes:
+
+**Listado de componentes**:
 - Motor DC
 - Potenciómetro 100k
 - Transistor MOSFET de canal N. Por ejemplo IRF620
@@ -37,9 +38,10 @@ Los MOSFET lógicos (ej IRLZ44) saturan con solo 5v en puerta (G). Por lo que se
 
 Montaje en protoboard:
 
-![20240325_175007](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/ceb9e458-1059-4dcf-b925-b976a62ef9d9)
+![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/ae8c70a8-6e61-4a46-9810-1dee010abaec)
 
-Listado de componentes (En la protoboard aparecen diversos componentes, pero los utilizados para esta aplicación son los siguientes):
+
+**Listado de componentes** (En la protoboard aparecen diversos componentes, pero los utilizados para esta aplicación son los siguientes):
 - Generador de PWM
 - MOSFET lógico de canal N. IRLZ24N
 - Motor DC
