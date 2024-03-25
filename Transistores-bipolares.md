@@ -84,5 +84,16 @@ Interruptor crepuscular con transistor NPN. cuando la luz baja, el divisor de te
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/58366c6b-e237-4394-a064-7e1230ce698c)
 
+Montaje en protoboard:
 
+![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/06a6e48a-0cce-4f11-8452-5acc51d890a2)
+
+Listado de componentes:
+- Relé
+- Potenciómetro 100k
+- Fotorresistencia
+- Resistencia 1k
+- Transistor bipolar NPN BC547 o similar
+- Diodo rectificador 1N4004
+- Bombilla (o bien LED + Resistencia 1k para demostrador)
 
