@@ -29,4 +29,5 @@ Circuito montado en protoboard:
 * Potenciómetro 10K
 * Resistencia 100 ohm
 * Zener 12v
+* Transformador 220v (entrada) a 16v (salida) para alimentar el circuito
 
