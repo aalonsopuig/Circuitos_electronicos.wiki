@@ -67,9 +67,9 @@ Disponemos así mismo de un vídeo explicativo del circuito: <br><br>
 Interruptor crepuscular con transistor NPN. cuando la luz baja, el divisor de tensión entrega más de 700mV a la base del transistor y lo polariza, permitiendo la activación del relé. Con el relé podríamos activar una lámpara grande.
 
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Interruptor%20crepuscular_bjt_rele%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/29slk77c)
+* Vídeo explicativo corto [AQUÍ](https://youtube.com/shorts/VPzUTacD5W8?feature=share)
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/58366c6b-e237-4394-a064-7e1230ce698c)
 
 
-* Vídeo explicativo corto [AQUÍ](https://youtube.com/shorts/VPzUTacD5W8?feature=share)
 
