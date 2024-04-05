@@ -97,3 +97,16 @@ Montaje en protoboard:
 - Diodo rectificador 1N4004
 - Bombilla (o bien LED + Resistencia 1k para demostrador)
 
+***
+
+# Alternancia de leds con dos transistores BJT
+
+Esta simulación muestra un circuito que utiliza un divisor de voltaje o un pulso TTL (dependiendo de la posición del switch) para manejar dos LEDs (L1 y L2) a través de dos transistores BJT (Q1 y Q2). Dependiendo del nivel de voltaje en el punto A, que es ajustado por el divisor de voltaje (o el pulso TTL), el transistor Q1 puede activarse (saturación) o desactivarse (corte). Si Q1 se activa, el LED L1 se enciende. Simultáneamente, Q2 tendrá un comportamiento inverso a Q1, desactivándose (corte) cuando Q1 está activado (saturación) y viceversa. Esto hace que L2 se encienda solo cuando Q1 está desactivado (corte) y Q1 activado (saturación). El sistema podría ser utilizado para indicar si una señal está por encima o por debajo de un umbral determinado.
+
+
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20Leds%20alternos%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2a7ga3tt)
+
+![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/95d663e1-c0a9-4e28-83b3-8690fd8e3fe5)
+
+
+***
