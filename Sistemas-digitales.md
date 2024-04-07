@@ -57,7 +57,7 @@ Disponemos también del esquemático y PCB diseñado en Kicad con componentes de
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/5f6be970-9bc8-4355-877f-13526a724834)
 
-* Esquemático y PCB [KiCad] [AQUÍ](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Segundero%20con%20555%20%5BKicad%5D)
+* Esquemático y PCB [KiCad] [AQUÍ](https://github.com/aalonsopuig/KiCad_Ejemplos/tree/main/Segundero%20con%20555)
 
 Montaje en protoboard:
 
