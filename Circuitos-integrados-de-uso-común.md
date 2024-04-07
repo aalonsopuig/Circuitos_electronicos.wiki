@@ -16,6 +16,6 @@ En la siguiente simulación se puede variar mediante potenciómetro tanto el dut
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/3c541dc3-a158-430c-bb11-2c877ad91517)
 
-También está disponible el diseño del PCB con KiCad [AQUÍ](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/NE555%20frecuencia%20y%20pwm%20%5BKicad%5D)
+También está disponible el diseño del PCB con KiCad [AQUÍ](https://github.com/aalonsopuig/KiCad_Ejemplos/tree/main/NE555%20frecuencia%20y%20pwm)
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/3ebe2bf0-feb8-4fce-9dd4-3eb3f241ff4c)
