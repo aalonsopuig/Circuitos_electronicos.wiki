@@ -24,7 +24,7 @@ Vídeo explicativo del circuito: <br><br>
 [![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/c2d2a1ea-1b96-490e-89f3-1d8d4417a92c)](https://www.youtube.com/watch?v=qiOHiWcKW8s)
 
 
-* [Esquemático en Kicad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Puertas%20NAND%20%5BKicad%5D). 
+* [Esquemático en Kicad](https://github.com/aalonsopuig/KiCad_Ejemplos/tree/main/Puertas%20NAND). 
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/5940ce2b-7456-443f-9ce8-55fc3c50f506)
 
