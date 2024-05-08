@@ -73,6 +73,8 @@ Montaje en protoboard:
 - Resistencia 10 ohm
 - Resistencia 100 ohm
 
+![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/aae3d7c8-8177-4946-8363-0d7146babd8a)
+
 ***
 
 # Interruptor crepuscular basado en transistor NPN
