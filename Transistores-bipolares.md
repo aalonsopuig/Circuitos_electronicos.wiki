@@ -14,7 +14,7 @@ Muestra tanto con transistor NPN como con transistor PNP el efecto de conmutaci�
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20como%20conmutador%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2xk7chtj)
 
 <p align="center">
-  <img width="640" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/3c2d7c9a-1c75-47df-8038-497f4e6bdc40">
+  <img width="800" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/3c2d7c9a-1c75-47df-8038-497f4e6bdc40">
 </p>
 
 ***
@@ -26,7 +26,7 @@ Muestra tanto con transistor NPN como con transistor PNP el efecto de la configu
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20como%20seguidor%20de%20tensi%C3%B3n%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/28ph7nf9)
 
 <p align="center">
-  <img width="640" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/5b504960-4676-4c0c-9e33-cabe1bbdb136">
+  <img width="800" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/5b504960-4676-4c0c-9e33-cabe1bbdb136">
 </p>
 
 
@@ -48,14 +48,15 @@ Circuito simulador para pruebas sobre transistor BJT NPN en Emisor Común. Inter
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20modo%20comun%20tester%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/25hkowmo)
 
 <p align="center">
-  <img width="640" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/9f023863-6f2a-47af-8915-869685703a3e">
+  <img width="800" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/9f023863-6f2a-47af-8915-869685703a3e">
 </p>
 
 
 Vídeo explicativo de su uso:
 
-[![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/2e2f9104-c849-43c8-a7ac-36955e877f88)](https://www.youtube.com/watch?v=Us1msHZIksM)
-
+<p align="center">
+  [![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/2e2f9104-c849-43c8-a7ac-36955e877f88)](https://www.youtube.com/watch?v=Us1msHZIksM)
+</p>
 
 ***
 # Amplificador con transistor bipolar en Emisor Común
@@ -63,7 +64,7 @@ Vídeo explicativo de su uso:
 Un clásico de la electrónica básica es el ejemplo de un transistor bipolar en modo emisor común para amplificar pequeñas señales, como en la imagen siguiente.
 
 <p align="center">
-  <img width="640" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/3513ada0-4ccf-40d6-9495-117bb7a7d4f3">
+  <img width="500" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/3513ada0-4ccf-40d6-9495-117bb7a7d4f3">
 </p>
 
 
@@ -72,12 +73,13 @@ Para simularlo utilizamos el tester de transistores BJT en Falstad.
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Amplificador%20con%20transistor%20bipolar%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/2a3jg3m7)
 
 Disponemos así mismo de un vídeo explicativo del circuito: <br><br>
-[![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/c2d2a1ea-1b96-490e-89f3-1d8d4417a92c)](https://youtu.be/Zix5Zpu6YnE)
-
+<p align="center">
+  [![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/c2d2a1ea-1b96-490e-89f3-1d8d4417a92c)](https://youtu.be/Zix5Zpu6YnE)
+</p>
 Montaje en protoboard:
 
 <p align="center">
-  <img width="640" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/ffbe7200-c3d9-41d3-bf33-90555ab9caf1">
+  <img width="500" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/ffbe7200-c3d9-41d3-bf33-90555ab9caf1">
 </p>
 
 
