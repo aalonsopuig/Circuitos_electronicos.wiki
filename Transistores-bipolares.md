@@ -14,7 +14,7 @@ Muestra tanto con transistor NPN como con transistor PNP el efecto de conmutaci�
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20como%20conmutador%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2xk7chtj)
 
 <p align="center">
-  <img width="800" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/3c2d7c9a-1c75-47df-8038-497f4e6bdc40">
+  <img width="850" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/3c2d7c9a-1c75-47df-8038-497f4e6bdc40">
 </p>
 
 ***
@@ -26,7 +26,7 @@ Muestra tanto con transistor NPN como con transistor PNP el efecto de la configu
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20como%20seguidor%20de%20tensi%C3%B3n%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/28ph7nf9)
 
 <p align="center">
-  <img width="800" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/5b504960-4676-4c0c-9e33-cabe1bbdb136">
+  <img width="850" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/5b504960-4676-4c0c-9e33-cabe1bbdb136">
 </p>
 
 
@@ -35,7 +35,7 @@ En el caso de utilizar un transistor PNP, es posible conseguir un valor de segui
 Accede directamente a la simulación [AQUÍ](https://tinyurl.com/29ypbx4m)
 
 <p align="center">
-  <img width="640" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/90164487-13e2-4ef2-9519-7a1bcefbd123">
+  <img width="600" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/90164487-13e2-4ef2-9519-7a1bcefbd123">
 </p>
 
 
@@ -48,14 +48,14 @@ Circuito simulador para pruebas sobre transistor BJT NPN en Emisor Común. Inter
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20modo%20comun%20tester%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/25hkowmo)
 
 <p align="center">
-  <img width="800" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/9f023863-6f2a-47af-8915-869685703a3e">
+  <img width="850" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/9f023863-6f2a-47af-8915-869685703a3e">
 </p>
 
 
 Vídeo explicativo de su uso:
 
 <p align="center">
-  [![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/2e2f9104-c849-43c8-a7ac-36955e877f88)](https://www.youtube.com/watch?v=Us1msHZIksM)
+[![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/2e2f9104-c849-43c8-a7ac-36955e877f88)](https://www.youtube.com/watch?v=Us1msHZIksM)
 </p>
 
 ***
@@ -79,7 +79,7 @@ Disponemos así mismo de un vídeo explicativo del circuito: <br><br>
 Montaje en protoboard:
 
 <p align="center">
-  <img width="500" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/ffbe7200-c3d9-41d3-bf33-90555ab9caf1">
+  <img width="600" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/ffbe7200-c3d9-41d3-bf33-90555ab9caf1">
 </p>
 
 
@@ -93,7 +93,7 @@ Montaje en protoboard:
 - Resistencia 100 ohm
 
 <p align="center">
-  <img width="640" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/aae3d7c8-8177-4946-8363-0d7146babd8a">
+  <img width="600" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/aae3d7c8-8177-4946-8363-0d7146babd8a">
 </p>
 
 
@@ -114,7 +114,7 @@ Interruptor crepuscular con transistor NPN. cuando la luz baja, el divisor de te
 Montaje en protoboard:
 
 <p align="center">
-  <img width="640" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/06a6e48a-0cce-4f11-8452-5acc51d890a2">
+  <img width="500" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/06a6e48a-0cce-4f11-8452-5acc51d890a2">
 </p>
 
 
