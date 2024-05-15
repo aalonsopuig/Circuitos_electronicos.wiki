@@ -67,7 +67,7 @@ Un clásico de la electrónica básica es el ejemplo de un transistor bipolar en
 </p>
 
 
-Para simularlo utilizamos el tester de transistores BJT en Falstad.
+Para simularlo utilizamos Falstad.
 
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Amplificador%20con%20transistor%20bipolar%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/2a3jg3m7)
 
@@ -76,7 +76,7 @@ Disponemos así mismo de un vídeo explicativo del circuito: <br><br>
 [![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/c2d2a1ea-1b96-490e-89f3-1d8d4417a92c)](https://youtu.be/Zix5Zpu6YnE)
 
 
-Montaje en protoboard:
+**Montaje en protoboard**:
 
 <p align="center">
   <img width="600" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/ffbe7200-c3d9-41d3-bf33-90555ab9caf1">
@@ -91,6 +91,10 @@ Montaje en protoboard:
 - Resistencia 220 ohm
 - Resistencia 10 ohm
 - Resistencia 100 ohm
+
+**Diseño de PCB**:
+En este caso hemos realizado el diseño del PCB con KiCad. 
+Puedes acceder a todos los ficheros del proyecto (Esquemático, PCB, BOM, Gerbers) [AQUÍ](https://github.com/aalonsopuig/KiCad_Ejemplos/tree/main/Amplificador%20de%20baja%20se%C3%B1al)
 
 <p align="center">
   <img width="600" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/aae3d7c8-8177-4946-8363-0d7146babd8a">
@@ -111,7 +115,7 @@ Interruptor crepuscular con transistor NPN. cuando la luz baja, el divisor de te
 </p>
 
 
-Montaje en protoboard:
+**Montaje en protoboard**:
 
 <p align="center">
   <img width="500" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/06a6e48a-0cce-4f11-8452-5acc51d890a2">
