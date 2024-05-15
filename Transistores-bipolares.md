@@ -91,6 +91,7 @@ Disponemos así mismo de un vídeo explicativo del circuito: <br><br>
 - Resistencia 220 ohm
 - Resistencia 10 ohm
 - Resistencia 100 ohm
+
 <br><br>
 **Diseño de PCB**:<br>
 En este caso hemos realizado el diseño del PCB con KiCad. 
