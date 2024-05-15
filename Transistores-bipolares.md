@@ -54,9 +54,8 @@ Circuito simulador para pruebas sobre transistor BJT NPN en Emisor Común. Inter
 
 Vídeo explicativo de su uso:
 
-<p align="center">
 [![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/2e2f9104-c849-43c8-a7ac-36955e877f88)](https://www.youtube.com/watch?v=Us1msHZIksM)
-</p>
+
 
 ***
 # Amplificador con transistor bipolar en Emisor Común
@@ -73,9 +72,10 @@ Para simularlo utilizamos el tester de transistores BJT en Falstad.
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Amplificador%20con%20transistor%20bipolar%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/2a3jg3m7)
 
 Disponemos así mismo de un vídeo explicativo del circuito: <br><br>
-<p align="center">
-  [![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/c2d2a1ea-1b96-490e-89f3-1d8d4417a92c)](https://youtu.be/Zix5Zpu6YnE)
-</p>
+
+[![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/c2d2a1ea-1b96-490e-89f3-1d8d4417a92c)](https://youtu.be/Zix5Zpu6YnE)
+
+
 Montaje en protoboard:
 
 <p align="center">
