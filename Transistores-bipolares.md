@@ -91,10 +91,10 @@ Disponemos así mismo de un vídeo explicativo del circuito: <br><br>
 - Resistencia 220 ohm
 - Resistencia 10 ohm
 - Resistencia 100 ohm
-
-**Diseño de PCB**:
+<br><br>
+**Diseño de PCB**:<br>
 En este caso hemos realizado el diseño del PCB con KiCad. 
-Puedes acceder a todos los ficheros del proyecto (Esquemático, PCB, BOM, Gerbers) [AQUÍ](https://github.com/aalonsopuig/KiCad_Ejemplos/tree/main/Amplificador%20de%20baja%20se%C3%B1al)
+Puedes acceder a todos los ficheros del proyecto (Esquemático, PCB, BOM, Gerbers) [AQUÍ](https://github.com/aalonsopuig/KiCad_Ejemplos/tree/main/Amplificador%20de%20baja%20se%C3%B1al)<br>
 
 <p align="center">
   <img width="600" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/aae3d7c8-8177-4946-8363-0d7146babd8a">
