@@ -145,6 +145,18 @@ Esta simulación muestra un circuito que utiliza un divisor de voltaje o un puls
 <p align="center">
   <img width="640" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/95d663e1-c0a9-4e28-83b3-8690fd8e3fe5">
 </p>
+***
+
+# Transistor bipolar en sus tres modos EC, BC y CC
+
+Muestra el transistor NPN en sus modos Emisor Común (EC), Base Común (BC) y Colector Común (CC)
+
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20tres%20modos%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2cu8prsm)
+
+
+<p align="center">
+  <img width="850" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/ca656f68-3ecd-48c8-b357-40da4cd6fb41">
+</p>
 
 
 
