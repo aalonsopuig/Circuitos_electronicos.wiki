@@ -145,6 +145,7 @@ Esta simulación muestra un circuito que utiliza un divisor de voltaje o un puls
 <p align="center">
   <img width="640" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/95d663e1-c0a9-4e28-83b3-8690fd8e3fe5">
 </p>
+
 ***
 
 # Transistor bipolar en sus tres modos EC, BC y CC
