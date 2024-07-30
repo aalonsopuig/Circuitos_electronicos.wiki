@@ -47,13 +47,13 @@ Accede directamente a la simulación [AQUÍ](https://tinyurl.com/29ypbx4m)
 Muestra con transistor NPN cómo implementar un adaptador de niveles lógicos 3.3v - 5v bidireccional.
 
 <p align="center">
-  <img width="850" src="https://github.com/user-attachments/assets/d87d46d0-0baf-4dac-9474-bcf38bf91a08">
+  <img width="400" src="https://github.com/user-attachments/assets/d87d46d0-0baf-4dac-9474-bcf38bf91a08">
 </p>
 
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20como%20adaptador%20de%20niveles%20logicos%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/295achd2)
 
 <p align="center">
-  <img width="850" src="https://github.com/user-attachments/assets/1409281b-8311-4586-9e2b-0308e0fd4c9f">
+  <img width="600" src="https://github.com/user-attachments/assets/1409281b-8311-4586-9e2b-0308e0fd4c9f">
 </p>
 
 
