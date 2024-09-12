@@ -27,7 +27,7 @@ Simulación de comportamiento de condensador con señal AC en frecuencia, mostra
 
 En las curvas de la derecha se muestra el comportamiento en el dominio de la frecuencia entre 1Hz y 10KHz.<br> 
 Las líneas azules se refieren al voltaje y las rojas a la corriente del condensador.<br> 
-La azul más intensa muestra cómo la amplitud disminuye a medida que aumenta la frecuencia (menor reactancia capacitiva y por tanto menor impedancia), mostrando que estamos ante un filtro pasivo paso bajo.<br> 
+La azul más intensa muestra cómo la amplitud disminuye a medida que aumenta la frecuencia (menor reactancia capacitiva y por tanto menor impedancia), mostrando que estamos ante un filtro pasivo paso bajo, llegando a -36dBV en 10kHz.<br> 
 La curva azul más clara formada por puntos indica el desfase respecto de la fuente, mostrando que a medida que la frecuencia aumenta, se empieza a producir un mayor desfase entre la señal de la fuente y la señal en los terminales del condensador, llegando a 90 grados de retraso respecto de la fuente.<br> 
 Por otra parte las líneas rojas se refieren a la corriente, de modo que la roja de puntos (más clara) se refiere al desfase de la señal. Como puede verse, también se produce un aumento del desfase con la frecuencia, manteniéndose ambos desfases paralelos en todas las frecuencias, lo que muestra que la corriente queda desfasada respecto de la tensión 90 grados en toda frecuencia.
 
