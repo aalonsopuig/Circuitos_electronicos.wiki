@@ -3,6 +3,6 @@ por: Alejandro Alonso Puig
 
 Circuitos electrónicos y simulaciones con [LTSpice](https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html), [Falstad](https://www.falstad.com/circuit/), [Kicad](https://www.kicad.org/), [Logic Circuit](https://www.logiccircuit.org/), [CircuitVerse](https://circuitverse.org/)  y otros simuladores y EDA<br><br>
 
-Los diseños aportados con fines educativos, complementan el libro del autor [Electrónica Analógica y Digital](https://www.libreriacodex.com/es/libro/electronica-analogica-y-digital_I0100082140) y poseen la misma estructura de índice.
+Los diseños aportados con fines educativos, complementan el libro del autor [Electrónica Analógica y Digital](https://publishes.bookmundo.com/site/?r=userwebsite/bookdetails&id=390567)
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/5387d067-b397-42c6-9660-2af0c187bf26)
+![image](https://github.com/user-attachments/assets/3e27b9ed-c991-46d7-86e0-905c25c97d9d)
