@@ -43,6 +43,23 @@ Esto implica que los valores (v1) de entrada al circuito acondicionador estarán
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/6c864b51-2ac5-457d-9e74-24360ad99c1f)
  
+Sin acondicionamiento, el convertidor daría únicamente una resolución de 1.9 ºC (ADC de 8 bits  resolución de 20mV). La diferencia en grados es 45º-30º=15º y en voltaje es 450mV-300mV=150mW. Es decir que si 150mW corresponden a 15º, 20mV corresponden a 2º que es la ma-yor resolución que podríamos tener. Por eso tenemos que amplificar. 
+Si simplemente amplificamos por 11 la señal del sensor, obtendríamos 3.3V para 30º y 4.95V para 45º. Si llevamos esta señal a un ADC con una resolución de 20mV, la resolución que obtendríamos en grados centígrados sería de 0.18º por lo que no conseguimos la resolución solicitada de 0.1º
+El modo de conseguir más resolución es desplazar el rango de entrada, restándole el valor más pequeño del rango, esto es 300mW con lo que la señal del sensor parará del rango 300-450mV al rango 0-150mV y luego multiplicar (amplificar) por 33,33 con lo que el rango de salida pasaría a ser 0-5V que es el rango máximo de entrada del ADC. Con esto pasamos a tener una resolución de 0.06º que es mejor que lo solicitado. Así se aprovecha mejor el rango del sensor y del ADC.
+
+Abordaremos la solución utilizando varias perspectivas:
+
+1. Circuito con un opamp en configuración con un amplificado inversor y un sumador amplificador inversor y potenciómetros de calibración.
+2. Circuito con un opamp en configuración sumador amplificador inversor y potenciómetros de calibración.
+3. Circuito con un opamp  en configuración sumador amplificador no inversor y potenciómetros de calibración.
+4. Circuito con un opamp  en configuración restador amplificador no inversor fijo.
+
+Las soluciones 3 y 4 son las más optimizadas, en un caso es calibrable y en el otro no.
+
+<br><br>
+**CIRCUITO CON UN OPAMP AMPLIFICADOR INVERSOR Y UN SUMADOR AMPLIFICADOR INVERSOR**
+<br><br>
+
 No podemos utilizar un circuito amplificador operacional inversor o no inversor simples, porque convertir de 300mV a 0V no sería una amplificación. Utilizamos para este caso un circuito sumador amplificador inversor, que es el que nos permitirá hacer ese salto de escala.
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/80a9eb6f-24e4-410e-bbb8-b4fa28a529e3)
@@ -53,11 +70,7 @@ Puesto que el amplificador es inversor, se necesita que el máximo de la escala 
 
 Con Rf= 330 kΩ y v2 = - 450 mV se maximiza la escala digital para obtener 256 niveles del convertidor entre 30 y 45 ºC con una resolución de 0.059 ºC.
 
-<br><br>
 
-
-**CIRCUITO CON DOS OPAMP**
-<br><br>
 Los circuitos presentados en los párrafos anteriores también pueden combinarse para formar cualquier ecuación lineal. Esto puede ser útil para implantar en un instrumento un mecanismo adicional de calibración lineal en hardware.
 
 En la figura siguiente se presenta como ejemplo un circuito de dos amplificadores operacionales con potenciómetros de ajuste, con los que puede efectuarse una calibración de 2 puntos. El potenciómetro P2 se utiliza para eliminar la desviación alrededor del cero, en tanto que el potenciómetro P1 se emplea para ajustar la sensibilidad del instrumento.
@@ -84,7 +97,7 @@ _Nota: En la simulación hemos sustituido el sensor por un divisor de tensión p
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/d514e430-c99b-4674-ab67-06652501ce50)
 
 <br><br>
-**CIRCUITO CON UN OPAMP SUMADOR INVERSOR**
+**CIRCUITO CON UN OPAMP SUMADOR AMPLIFICADOR INVERSOR**
 <br><br>
 
 Tenemos también la opción de no utilizar el operacional de la izquierda, disponiendo del siguiente circuito:
@@ -94,10 +107,21 @@ Tenemos también la opción de no utilizar el operacional de la izquierda, dispo
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/472c0849-165c-4c81-93d0-d558fab43fff)
 
 <br><br>
-**CIRCUITO CON UN OPAMP SUMADOR NO INVERSOR**
+**CIRCUITO CON UN OPAMP SUMADOR AMPLIFICADOR NO INVERSOR**
 <br><br>
 
-Una última opción es utilizar un sumador no inversor para conseguir rangos no cruzados, esto es que para los 300mV del sensor se obtengan 0V y para los 450mV se obtengan 5v. El ajuste sería primero en P2 hasta obtener una tensión de -300mV, para que al sumarse a la del sensor (300mV) se obtenga 0V y por tanto la salida del op-Amp sea de aproximadamente ese valor. Después se establece la salida del sensor a 450mV y se ajusta P1 hasta obtener 5V a la salida.
+Otra opción es utilizar un sumador no inversor para conseguir rangos no cruzados, esto es que para los 300mV del sensor se obtengan 0V y para los 450mV se obtengan 5v. El ajuste sería primero en P2 hasta obtener una tensión de -300mV, para que al sumarse a la del sensor (300mV) se obtenga 0V y por tanto la salida del op-Amp sea de aproximadamente ese valor. Después se establece la salida del sensor a 450mV y se ajusta P1 hasta obtener 5V a la salida.
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Acondicionamiento%20niveles%20opamp%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ynl24h2c)
+
+![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/a83728f5-5c72-475b-b8d1-31c277f76d8c)
+
+
+<br><br>
+**CIRCUITO CON UN OPAMP RESTADOR AMPLIFICADOR NO INVERSOR**
+<br><br>
+
+Una última opción es utilizar una configuración de restador amplificador no inversor para conseguir rangos no cruzados, esto es que para los 300mV del sensor se obtengan 0V y para los 450mV se obtengan 5v. El ajuste sería primero en P2 hasta obtener una tensión de -300mV, para que al sumarse a la del sensor (300mV) se obtenga 0V y por tanto la salida del op-Amp sea de aproximadamente ese valor. Después se establece la salida del sensor a 450mV y se ajusta P1 hasta obtener 5V a la salida.
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Acondicionamiento%20niveles%20opamp%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ynl24h2c)
 
