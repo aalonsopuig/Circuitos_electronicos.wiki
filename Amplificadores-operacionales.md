@@ -57,7 +57,7 @@ Abordaremos la solución utilizando varias perspectivas:
 Las soluciones 3 y 4 son las más optimizadas, en un caso es calibrable y en el otro no.
 
 <br><br>
-**CIRCUITO CON UN OPAMP AMPLIFICADOR INVERSOR Y UN SUMADOR AMPLIFICADOR INVERSOR**
+**1. CIRCUITO CON UN OPAMP AMPLIFICADOR INVERSOR Y UN SUMADOR AMPLIFICADOR INVERSOR**
 <br><br>
 
 No podemos utilizar un circuito amplificador operacional inversor o no inversor simples, porque convertir de 300mV a 0V no sería una amplificación. Utilizamos para este caso un circuito sumador amplificador inversor, que es el que nos permitirá hacer ese salto de escala.
@@ -97,7 +97,7 @@ _Nota: En la simulación hemos sustituido el sensor por un divisor de tensión p
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/d514e430-c99b-4674-ab67-06652501ce50)
 
 <br><br>
-**CIRCUITO CON UN OPAMP SUMADOR AMPLIFICADOR INVERSOR**
+**2. CIRCUITO CON UN OPAMP SUMADOR AMPLIFICADOR INVERSOR**
 <br><br>
 
 Tenemos también la opción de no utilizar el operacional de la izquierda, disponiendo del siguiente circuito:
@@ -107,10 +107,14 @@ Tenemos también la opción de no utilizar el operacional de la izquierda, dispo
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/472c0849-165c-4c81-93d0-d558fab43fff)
 
 <br><br>
-**CIRCUITO CON UN OPAMP SUMADOR AMPLIFICADOR NO INVERSOR**
+**3. CIRCUITO CON UN OPAMP SUMADOR AMPLIFICADOR NO INVERSOR**
 <br><br>
 
-Otra opción es utilizar un sumador no inversor para conseguir rangos no cruzados, esto es que para los 300mV del sensor se obtengan 0V y para los 450mV se obtengan 5v. El ajuste sería primero en P2 hasta obtener una tensión de -300mV, para que al sumarse a la del sensor (300mV) se obtenga 0V y por tanto la salida del op-Amp sea de aproximadamente ese valor. Después se establece la salida del sensor a 450mV y se ajusta P1 hasta obtener 5V a la salida.
+Otra opción es utilizar un sumador amplificador no inversor para conseguir rangos no cruzados, esto es que para los 300mV del sensor se obtengan 0V y para los 450mV se obtengan 5v. 
+<br>
+![image](https://github.com/user-attachments/assets/adac8171-1e9d-4740-a795-c05bc0071d5c)
+<br>
+El ajuste sería primero en P2 hasta obtener una tensión de -300mV, para que al sumarse a la del sensor (300mV) se obtenga 0V y por tanto la salida del op-Amp sea de aproximadamente ese valor. Después se establece la salida del sensor a 450mV y se ajusta P1 hasta obtener 5V a la salida.
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Acondicionamiento%20niveles%20opamp%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ynl24h2c)
 
@@ -118,14 +122,19 @@ Otra opción es utilizar un sumador no inversor para conseguir rangos no cruzado
 
 
 <br><br>
-**CIRCUITO CON UN OPAMP RESTADOR AMPLIFICADOR NO INVERSOR**
+**4. CIRCUITO CON UN OPAMP RESTADOR AMPLIFICADOR NO INVERSOR**
 <br><br>
 
-Una última opción es utilizar una configuración de restador amplificador no inversor para conseguir rangos no cruzados, esto es que para los 300mV del sensor se obtengan 0V y para los 450mV se obtengan 5v. El ajuste sería primero en P2 hasta obtener una tensión de -300mV, para que al sumarse a la del sensor (300mV) se obtenga 0V y por tanto la salida del op-Amp sea de aproximadamente ese valor. Después se establece la salida del sensor a 450mV y se ajusta P1 hasta obtener 5V a la salida.
+Puesto que tenemos que hacer primero una resta y luego amplificar, utilizaremos para este caso un opamp en configuración restador amplificador no inversor, que nos permitirá hacer un salto de escala.<br>
+![image](https://github.com/user-attachments/assets/7eedc342-6225-4527-8143-8b41c6a66bd2)
+<br>
+Puesto que el amplificador es no inversor, se necesita que el máximo de la escala de temperatura corresponda al máximo de la escala del convertidor A/D y viceversa. <br>
+Para ello conectaríamos la salida del sensor en V2 y se utilizaría un divisor de tensión resistivo que nos permita entregar 300mV en V1 (el que resta). Posteriormente, como queremos amplificar aproximadamente por 33, establecemos R3 a 33 kΩ y R1 a 1 kΩ por lo que Vout=(Vsensor-300mV)x33<br>
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Acondicionamiento%20niveles%20opamp%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ynl24h2c)
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/a83728f5-5c72-475b-b8d1-31c277f76d8c)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Acondicionamiento%20niveles%20opamp%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/29gly23x)
+
+![image](https://github.com/user-attachments/assets/2a266ff1-55c3-4957-987c-5bfadd5d43d8)
 
 
 
