@@ -1,29 +1,34 @@
 # Electrónica Analógica y Digital
 por: Alejandro Alonso Puig
 
-Circuitos electrónicos y simulaciones con [LTSpice](https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html), [Falstad](https://www.falstad.com/circuit/), [Kicad](https://www.kicad.org/), [Logic Circuit](https://www.logiccircuit.org/), [CircuitVerse](https://circuitverse.org/)  y otros simuladores y EDA<br><br>
+Aquí encontrarás circuitos electrónicos, diseños de PCBs y simulaciones desarrolladas con [LTSpice](https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html), [Falstad](https://www.falstad.com/circuit/), [Kicad](https://www.kicad.org/), [Logic Circuit](https://www.logiccircuit.org/), [CircuitVerse](https://circuitverse.org/)  y otros simuladores y EDA<br><br>
 
 Los diseños aportados con fines educativos, complementan el libro del autor [Electrónica Analógica y Digital](https://publishes.bookmundo.com/site/?r=userwebsite/bookdetails&id=390567)
 
-![image](https://github.com/user-attachments/assets/3e27b9ed-c991-46d7-86e0-905c25c97d9d)
 
-<table style="border: none;">
-  <tr>
-    <td style="border: none;"><img src="https://github.com/user-attachments/assets/3e27b9ed-c991-46d7-86e0-905c25c97d9d" width="200"></td>
-    <td style="border: none;">Este es el texto que aparecerá al lado de la imagen.</td>
-  </tr>
-</table>
+<p>
+  <img src="https://github.com/user-attachments/assets/3e27b9ed-c991-46d7-86e0-905c25c97d9d" alt="Descripción de la imagen" width="400" align="left" style="margin-right: 10px;">
+  Este libro abarca tanto la electrónica analógica clásica como la digital, mostrándolas como áreas complementarias en los circuitos mixtos que sustentan la tecnología actual. Con un enfoque visual y práctico, facilita la comprensión de conceptos y aplicaciones clave a través de los siguientes capítulos:
 
-<table border=0>
-  <tr>
-    <td><img src="https://github.com/user-attachments/assets/3e27b9ed-c991-46d7-86e0-905c25c97d9d" alt="Descripción de la imagen" width="200"></td>
-    <td>Este es el texto que aparecerá al lado de la imagen.</td>
-  </tr>
-</table>
+      * Conceptos de electricidad
+      * Resistencias y conductores
+      * Condensadores
+      * Bobinados y cargas inductivas
+      * Circuitos RLC, oscilantes y filtros pasivos
+      * Diodos
+      * Transistores bipolares
+      * Transistores de efecto de campo
+      * Tiristores
+      * Fuentes y reguladores de tensión
+      * Sistemas de aislamiento
+      * Amplificadores operacionales
+      * Sistemas digitales
+      * Circuitos integrados de uso común
 
-<div style="display: flex; align-items: center;">
-  <img src="https://github.com/user-attachments/assets/3e27b9ed-c991-46d7-86e0-905c25c97d9d" alt="Descripción de la imagen" style="margin-right: 20px; width: 200px;">
-  <p>
-    Aquí puedes escribir el texto que quieres que aparezca a la derecha de la imagen. Este texto se alineará con la imagen, gracias a la estructura flexible (flexbox).
-  </p>
-</div>
+Incluye acceso a simulaciones y circuitos prácticos, además de actualizaciones. Este libro está diseñado como una guía de estudio y manual de campo, directo al grano y enfocado en lo esencial para aprender y aplicar.<BR>
+_**Sobre el autor**: [Alejandro Alonso Puig](https://alejandroalonsopuig.com/) es experto en robótica, con una extensa carrera profesional en empresas como Honeywell, IBM, ABB, IXION Industria y Aeroespacio, Infinium Robotics y Quark Robotics, en España y Singapur. Ha trabajado como docente en el Instituto de Empresa, Universidad Alfonso X el Sabio y Universidad Antonio de Nebrija, impartiendo clases de Electrónica, Programación y Gestión en grados de ingeniería y másters de posgrado. Es autor de dos libros sobre drones profesionales y el Framework de Robótica ROS._
+
+
+
+
+</p>
