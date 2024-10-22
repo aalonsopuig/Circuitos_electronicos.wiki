@@ -28,6 +28,7 @@ Esta simulación muestra el comportamiento de un condensador de acoplo, en la qu
 <p align="center">
   <img width="850" src="https://github.com/user-attachments/assets/6f137cb7-a166-4521-8a95-eb62d43b9fe0">
 </p>
+
 ***
 
 
