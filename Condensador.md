@@ -19,10 +19,22 @@ Disponemos así mismo de un vídeo explicativo del circuito: <br><br>
 [![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/c2d2a1ea-1b96-490e-89f3-1d8d4417a92c)](https://www.youtube.com/watch?v=1dRxIJUViVQ)
 ***
 
+# Comportamiento de un condensador de acoplo y desacoplo
 
-# Condensador de acoplo en AC 
+Esta simulación muestra el comportamiento de un condensador de acoplo, en la que puede verse cómo elimina la componente continua (offset) de una señal. Así mismo se muestra el efecto en la señal con un condensador de desacoplo, en el que se permite el paso de la componente continua, pero se atenúa la componente alterna (en este caso una fuente de ruido).
 
-Simulación de comportamiento en frecuencia de condensador de acoplo, mostrando el efecto de filtro de paso alto (eliminando por tanto componente continua) y que el desfase entre la señal antes y después del condensador es variable en función de la frecuencia.<br><br>
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Condensador%20acoplo%20desacoplo%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2866w93k)
+
+<p align="center">
+  <img width="850" src="https://github.com/user-attachments/assets/6f137cb7-a166-4521-8a95-eb62d43b9fe0">
+</p>
+***
+
+
+
+# Comportamiento en frecuencia y fase de un condensador de acoplo 
+
+Simulación de comportamiento en frecuencia y fase de condensador de acoplo, mostrando el efecto de filtro de paso alto (eliminando por tanto componente continua) y que el desfase entre la señal antes y después del condensador es variable en función de la frecuencia.<br><br>
 ![image](https://github.com/user-attachments/assets/b460a28b-68e7-4010-8c23-8249c8fc0ebe)
 <br>
 En las curvas de arriba se muestra el comportamiento en el dominio de la frecuencia entre 1Hz y 10KHz.<br> 
