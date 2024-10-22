@@ -1,1 +1,0 @@
-En esta página encontrarás descripciones de erratas y aclaraciones del libro Electrónica Analógica y Digital, 2ª Edición de Alejandro Alonso Puig.
