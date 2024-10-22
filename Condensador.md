@@ -26,7 +26,7 @@ Esta simulación muestra el comportamiento de un condensador de acoplo, en la qu
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Condensador%20acoplo%20desacoplo%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/225uxlk6)
 
 <p align="center">
-  <img width="650" src="https://github.com/user-attachments/assets/1089ff5c-43c3-4917-ad8c-5d90cb477516">
+  <img width="450" src="https://github.com/user-attachments/assets/1089ff5c-43c3-4917-ad8c-5d90cb477516">
 </p>
 
 ***
