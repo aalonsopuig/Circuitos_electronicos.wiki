@@ -23,13 +23,14 @@ Disponemos así mismo de un vídeo explicativo del circuito: <br><br>
 
 Esta simulación muestra el comportamiento de un condensador de acoplo, en la que puede verse cómo elimina la componente continua (offset) de una señal. Así mismo se muestra el efecto en la señal con un condensador de desacoplo, en el que se permite el paso de la componente continua, pero se atenúa la componente alterna (en este caso una fuente de ruido).
 
-* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Condensador%20acoplo%20desacoplo%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2866w93k)
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Condensador%20acoplo%20desacoplo%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/225uxlk6)
 
 <p align="center">
-  <img width="850" src="https://github.com/user-attachments/assets/6f137cb7-a166-4521-8a95-eb62d43b9fe0">
+  <img width="650" src="https://github.com/user-attachments/assets/1089ff5c-43c3-4917-ad8c-5d90cb477516">
 </p>
 
 ***
+
 
 
 
