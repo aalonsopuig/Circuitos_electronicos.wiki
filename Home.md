@@ -5,7 +5,7 @@ Aquí encontrarás circuitos electrónicos, diseños de PCBs y simulaciones desa
 
 Los diseños aportados con fines educativos, complementan el libro del autor [Electrónica Analógica y Digital](https://publishes.bookmundo.com/site/?r=userwebsite/bookdetails&id=390567) [(COMPRAR)](https://publishes.bookmundo.com/site/?r=userwebsite/bookdetails&id=390567)
 
-También puedes acceder a la página de [correcciones y aclaraciones](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Erratas-y-aclaraciones) en la que puedes encontrar correcciones y aclaraciones sobre el contenido del libro identificadas posteriormente a su publicación.
+También puedes acceder a la página de [correcciones y aclaraciones](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Correcciones-y-aclaraciones) en la que puedes encontrar correcciones y aclaraciones sobre el contenido del libro identificadas posteriormente a su publicación.
 
 
 <p>
