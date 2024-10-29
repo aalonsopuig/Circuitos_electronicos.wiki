@@ -5,7 +5,6 @@ Aquí encontrarás circuitos electrónicos, diseños de PCBs y simulaciones desa
 
 Los diseños aportados con fines educativos, complementan el libro del autor [Electrónica Analógica y Digital](https://publishes.bookmundo.com/site/?r=userwebsite/bookdetails&id=390567) [(COMPRAR)](https://publishes.bookmundo.com/site/?r=userwebsite/bookdetails&id=390567)
 
-También puedes acceder a la página de [correcciones y aclaraciones](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Correcciones-y-aclaraciones) en la que puedes encontrar correcciones y aclaraciones sobre el contenido del libro identificadas posteriormente a su publicación.
 
 
 <p>
@@ -28,6 +27,8 @@ También puedes acceder a la página de [correcciones y aclaraciones](https://gi
       * Circuitos integrados de uso común
 
 Incluye acceso a simulaciones y circuitos prácticos, además de actualizaciones. Este libro está diseñado como una guía de estudio y manual de campo, directo al grano y enfocado en lo esencial para aprender y aplicar.<BR><BR>
+También puedes acceder a la página de [correcciones y aclaraciones](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Correcciones-y-aclaraciones) en la que puedes encontrar correcciones y aclaraciones sobre el contenido del libro identificadas posteriormente a su publicación.
+<BR>
 _**Sobre el autor**: [Alejandro Alonso Puig](https://alejandroalonsopuig.com/) es experto en robótica, con una extensa carrera profesional en empresas como Honeywell, IBM, ABB, IXION Industria y Aeroespacio, Infinium Robotics y Quark Robotics, en España y Singapur. Ha trabajado como docente en el Instituto de Empresa, Universidad Alfonso X el Sabio y Universidad Antonio de Nebrija, impartiendo clases de Electrónica, Programación y Gestión en grados de ingeniería y másters de posgrado. Es autor de dos libros sobre drones profesionales y el Framework de Robótica ROS._
 
 
