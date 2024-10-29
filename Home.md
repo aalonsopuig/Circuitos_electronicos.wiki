@@ -3,7 +3,7 @@ por: Alejandro Alonso Puig
 
 Aquí encontrarás circuitos electrónicos, diseños de PCBs y simulaciones desarrolladas con [LTSpice](https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html), [Falstad](https://www.falstad.com/circuit/), [Kicad](https://www.kicad.org/), [Logic Circuit](https://www.logiccircuit.org/), [CircuitVerse](https://circuitverse.org/)  y otros simuladores y EDA<br>
 
-Los diseños aportados con fines educativos, complementan el libro del autor [Electrónica Analógica y Digital](https://publishes.bookmundo.com/site/?r=userwebsite/bookdetails&id=390567) [(COMPRAR Online)](https://publishes.bookmundo.com/site/?r=userwebsite/bookdetails&id=390567)
+Los diseños aportados con fines educativos, complementan el libro del autor [Electrónica Analógica y Digital](https://publishes.bookmundo.com/site/?r=userwebsite/bookdetails&id=390567) [(COMPRAR)](https://publishes.bookmundo.com/site/?r=userwebsite/bookdetails&id=390567)
 
 También puedes acceder a la página de [correcciones y aclaraciones](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Erratas-y-aclaraciones) en la que puedes encontrar correcciones y aclaraciones sobre el contenido del libro identificadas posteriormente a su publicación.
 
