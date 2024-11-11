@@ -9,7 +9,7 @@ En esta wiki encontrarás circuitos electrónicos, diseños de PCBs y simulacion
 
 <p>
   <img src="https://github.com/user-attachments/assets/3e27b9ed-c991-46d7-86e0-905c25c97d9d" alt="Descripción de la imagen" width="400" align="left" style="margin-right: 10px;">
-  **Sobre el libro:** Este libro abarca tanto la electrónica analógica clásica como la digital, mostrándolas como áreas complementarias en los circuitos mixtos que sustentan la tecnología actual. Con un enfoque visual y práctico, facilita la comprensión de conceptos y aplicaciones clave a través de los siguientes capítulos:
+  Sobre el libro: Este libro abarca tanto la electrónica analógica clásica como la digital, mostrándolas como áreas complementarias en los circuitos mixtos que sustentan la tecnología actual. Con un enfoque visual y práctico, facilita la comprensión de conceptos y aplicaciones clave a través de los siguientes capítulos:
 
       * Conceptos de electricidad
       * Resistencias y conductores
