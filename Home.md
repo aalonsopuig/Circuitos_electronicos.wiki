@@ -8,7 +8,7 @@ Los diseños aportados con fines educativos, complementan el libro _Electrónica
 
 
 <p>
-  <img src="https://github.com/user-attachments/assets/3e27b9ed-c991-46d7-86e0-905c25c97d9d" alt="Descripción de la imagen" width="400" align="left" style="margin-right: 10px;">
+  <img src="https://github.com/user-attachments/assets/3e27b9ed-c991-46d7-86e0-905c25c97d9d" alt="Descripción de la imagen" width="400" align="left" style="margin-right: 10px;">(https://youtube.com/shorts/P-HWPYMzOFI) [(COMPRAR)](https://publishes.bookmundo.com/alejandroalonsopuig)
   Este libro abarca tanto la electrónica analógica clásica como la digital, mostrándolas como áreas complementarias en los circuitos mixtos que sustentan la tecnología actual. Con un enfoque visual y práctico, facilita la comprensión de conceptos y aplicaciones clave a través de los siguientes capítulos:
 
       * Conceptos de electricidad
