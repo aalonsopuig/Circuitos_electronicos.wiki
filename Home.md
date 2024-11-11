@@ -1,9 +1,9 @@
 # Electrónica Analógica y Digital
 por: Alejandro Alonso Puig
 
-Aquí encontrarás circuitos electrónicos, diseños de PCBs y simulaciones desarrolladas con [LTSpice](https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html), [Falstad](https://www.falstad.com/circuit/), [Kicad](https://www.kicad.org/), [Logic Circuit](https://www.logiccircuit.org/), [CircuitVerse](https://circuitverse.org/)  y otros simuladores y EDA<br>
+Esta wiki complementa el libro _Electrónica Analógica y Digital_ [(Ojear)](https://youtube.com/shorts/P-HWPYMzOFI) [(COMPRAR)](https://publishes.bookmundo.com/alejandroalonsopuig) [(Link alternativo)](https://publishes.bookmundo.com/site/?r=userwebsite/index&id=alejandroalonsopuig/bookdetails/390567)
 
-Los diseños aportados con fines educativos, complementan el libro _Electrónica Analógica y Digital_ [(Ojear)](https://youtube.com/shorts/P-HWPYMzOFI) [(COMPRAR)](https://publishes.bookmundo.com/alejandroalonsopuig) [(Link alternativo)](https://publishes.bookmundo.com/site/?r=userwebsite/index&id=alejandroalonsopuig/bookdetails/390567)
+En esta wiki encontrarás circuitos electrónicos, diseños de PCBs y simulaciones desarrolladas con [LTSpice](https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html), [Falstad](https://www.falstad.com/circuit/), [Kicad](https://www.kicad.org/), [Logic Circuit](https://www.logiccircuit.org/), [CircuitVerse](https://circuitverse.org/)  y otros simuladores y EDA<br> 
 
 
 
