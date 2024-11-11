@@ -1,7 +1,7 @@
 # Electrónica Analógica y Digital
 por: Alejandro Alonso Puig
 
-Esta wiki complementa el libro _Electrónica Analógica y Digital_ [(Ojear)](https://youtube.com/shorts/P-HWPYMzOFI) [(COMPRAR)](https://publishes.bookmundo.com/alejandroalonsopuig) [(Link alternativo)](https://publishes.bookmundo.com/site/?r=userwebsite/index&id=alejandroalonsopuig/bookdetails/390567)
+Esta wiki complementa el libro _**Electrónica Analógica y Digital**_ [(Ojear)](https://youtube.com/shorts/P-HWPYMzOFI) [(COMPRAR)](https://publishes.bookmundo.com/alejandroalonsopuig) [(Link alternativo)](https://publishes.bookmundo.com/site/?r=userwebsite/index&id=alejandroalonsopuig/bookdetails/390567)
 
 En esta wiki encontrarás circuitos electrónicos, diseños de PCBs y simulaciones desarrolladas con [LTSpice](https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html), [Falstad](https://www.falstad.com/circuit/), [Kicad](https://www.kicad.org/), [Logic Circuit](https://www.logiccircuit.org/), [CircuitVerse](https://circuitverse.org/)  y otros simuladores y EDA<br> 
 
@@ -9,7 +9,7 @@ En esta wiki encontrarás circuitos electrónicos, diseños de PCBs y simulacion
 
 <p>
   <img src="https://github.com/user-attachments/assets/3e27b9ed-c991-46d7-86e0-905c25c97d9d" alt="Descripción de la imagen" width="400" align="left" style="margin-right: 10px;">
-  Sobre el libro: Este libro abarca tanto la electrónica analógica clásica como la digital, mostrándolas como áreas complementarias en los circuitos mixtos que sustentan la tecnología actual. Con un enfoque visual y práctico, facilita la comprensión de conceptos y aplicaciones clave a través de los siguientes capítulos:
+  **Sobre el libro**: Este libro abarca tanto la electrónica analógica clásica como la digital, mostrándolas como áreas complementarias en los circuitos mixtos que sustentan la tecnología actual. Con un enfoque visual y práctico, facilita la comprensión de conceptos y aplicaciones clave a través de los siguientes capítulos:
 
       * Conceptos de electricidad
       * Resistencias y conductores
