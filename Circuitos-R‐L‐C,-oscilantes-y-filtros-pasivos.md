@@ -23,6 +23,14 @@ Simulación del efecto en frecuencia de un filtro paso bajo, que permite pasar b
 
 Disponemos además de un vídeo explicativo:<br><br>
 [![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/c2d2a1ea-1b96-490e-89f3-1d8d4417a92c)](https://www.youtube.com/watch?v=Kla_IE8XZGo)
+<BR>
+
+En la siguiente simulación mostramos una señal original sobre la que se suma una señal de ruido de alta frecuencia (modificable). Esta señal resultante (señal a filtrar) es la que pasamos por el filtro y podemos observar a su salida el efecto de filtrado.<BR>
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RC%20paso%20bajo%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2ctvzsf7)
+<BR>
+
+![image](https://github.com/user-attachments/assets/0fa7cca9-083e-4238-b1cd-db1183d49600)
+
 
 ***
 # Filtro RC paso banda
