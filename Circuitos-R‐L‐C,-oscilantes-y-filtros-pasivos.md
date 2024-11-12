@@ -26,10 +26,11 @@ Disponemos además de un vídeo explicativo:<br><br>
 <BR>
 
 En la siguiente simulación mostramos una señal original sobre la que se suma una señal de ruido de alta frecuencia (modificable). Esta señal resultante (señal a filtrar) es la que pasamos por el filtro y podemos observar a su salida el efecto de filtrado.<BR>
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RC%20paso%20bajo%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2ctvzsf7)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RC%20paso%20bajo%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2yblrrqr)
 <BR>
 
-![image](https://github.com/user-attachments/assets/0fa7cca9-083e-4238-b1cd-db1183d49600)
+![image](https://github.com/user-attachments/assets/ebb4ea8a-7686-41d6-9d31-a8b654247ea2)
+
 
 
 ***
