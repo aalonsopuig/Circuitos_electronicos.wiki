@@ -161,6 +161,9 @@ Simulando el filtro de paso alto obtenemos las gráficas de respuesta en frecuen
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/f45db648-3ee3-4446-94f5-8b877e172a87)
 
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20Sallen%20Key%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2akj7pvs)
+
+![image](https://github.com/user-attachments/assets/e191d2ad-105d-40d4-8f96-5837bb63da3c)
 
 
 
