@@ -33,6 +33,17 @@ Circuito montado sobre protoboard:
 
 ***
 
+# Amplificador no inversor basado en opamp
+
+Esta simulación permite modificar el valor de la resistencia de la derecha para aumentar o disminuir la ganancia del amplificador de señal.
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Opamp%20amplificador%20no%20inversor%20%5BFalstad%5D).Accede directamente a la simulación [AQUÍ](https://tinyurl.com/26kxpc94)
+
+
+![image](https://github.com/user-attachments/assets/a998dd75-a2eb-4e85-b346-8fbecf45cb88)
+
+***
+
 # Acondicionamiento de niveles de un sensor
 
 El amplificador operacional puede utilizarse, por ejemplo, para acondicionar la salida de un sensor y aprovechar al máximo la resolución del convertidor A/D. En este ejercicio se aborda este asunto con un simulador de circuitos.
