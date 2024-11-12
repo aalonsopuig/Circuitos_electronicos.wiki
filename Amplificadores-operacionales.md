@@ -163,6 +163,7 @@ Como puede verse en la simulación, hay una pérdida en la amplitud de la señal
 <BR>
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20Sallen%20Key%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2c87hyjc)<BR>
 <BR>
+
 ![image](https://github.com/user-attachments/assets/6cb9ded8-8e60-4595-93e5-2404fe33835a)
 
 <BR>
