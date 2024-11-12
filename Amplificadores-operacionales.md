@@ -144,11 +144,22 @@ Para ello conectaríamos la salida del sensor en V2 y se utilizaría un divisor 
 
 Un filtro de Sallen Key o célula de Sallen Key es un tipo de filtro electrónico activo particularmente valioso por su simplicidad.
 
-El circuito produce un filtro de segundo orden y ganancia uno usando dos resistencias, dos condensadores y un opamp. Para obtener un filtro de orden mayor se pueden poner en cascada varias etapas.
+El circuito produce un filtro de segundo orden usando dos resistencias, dos condensadores y un opamp. Para obtener un filtro de orden mayor se pueden poner en cascada varias etapas.
+
+## Filtro de paso bajo
 
 Ejemplo de filtro de paso bajo con frecuencia de corte 15.9kHz y Q=1/2:
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/0933acbf-361f-4054-aa8f-a64d5dcce941)
+<BR>
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20Sallen%20Key%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/22x4berz)<BR>
+En esta simulación se muestra una señal original a la que se añade una señal externa (ruido) de una frecuencia concreta. El filtro ha de eliminar esa señal indeseable. En este caso la frecuencia de corte es 250 Hz.
+<BR>
+
+![image](https://github.com/user-attachments/assets/720702bf-1093-4a0d-bfc6-0c8f1cc4a7f2)
+<BR>
+## Filtro de paso alto
 
 Ejemplo de filtro de paso alto, con una frecuencia de corte de 72Hz y Q=1/2:
 
