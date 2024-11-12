@@ -158,6 +158,7 @@ Ejemplo de filtro de paso alto, con una frecuencia de corte de 72Hz y Q=1/2:
 Simulando el filtro de paso alto obtenemos las gráficas de respuesta en frecuencia (azul) y desfase (azul punteada)
 
 * [Versión LTSpice](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20Sallen%20Key%20%5BLTSpice%5D)
+En esta simulación se muestra una señal original a la que se añade una señal externa (ruido) de una frecuencia concreta. El filtro ha de eliminar esa señal indeseable.
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/f45db648-3ee3-4446-94f5-8b877e172a87)
 
