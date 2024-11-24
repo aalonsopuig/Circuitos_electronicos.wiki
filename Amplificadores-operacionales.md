@@ -214,3 +214,17 @@ Este amplificador realiza la función opuesta al integrador, entregando un volta
 
 ![image](https://github.com/user-attachments/assets/3a83f69f-42f4-445e-9d1c-1fc348d6e613)
 
+***
+
+# Comparador de voltaje
+
+Los comparadores de voltaje usan la misma simbología que los OpAmps, pero están diseñados para comparar dos voltajes y cambiar rápidamente la salida según cuál sea mayor. La salida, normalmente en colector abierto, requiere una resistencia de pull-up para generar un pulso alto o bajo. Operan con alimentación única, siendo ideales para detección de umbrales.
+
+
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Comparador%20de%20voltaje%20%5BFalstad%5D).Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2dpkymfc)
+
+
+* Video corto explicativo [AQUÍ](https://youtube.com/shorts/r_CNHODbbFg)
+
+![image](https://github.com/user-attachments/assets/8dc5dd90-5f33-4a3c-90e5-8499a8823703)
