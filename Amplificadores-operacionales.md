@@ -40,6 +40,8 @@ Esta simulación permite modificar el valor de la resistencia de la derecha para
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Opamp%20amplificador%20no%20inversor%20%5BFalstad%5D).Accede directamente a la simulación [AQUÍ](https://tinyurl.com/26kxpc94)
 
 
+* Video corto explicativo [AQUÍ](https://youtube.com/shorts/dUXMZ60-PEg)
+
 ![image](https://github.com/user-attachments/assets/a998dd75-a2eb-4e85-b346-8fbecf45cb88)
 
 ***
