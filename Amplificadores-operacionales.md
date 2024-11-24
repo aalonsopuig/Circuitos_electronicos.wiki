@@ -200,4 +200,17 @@ En esta simulación se muestra una señal original a la que se añade una señal
 ![image](https://github.com/user-attachments/assets/e191d2ad-105d-40d4-8f96-5837bb63da3c)
 
 
+***
+
+# Opamp diferenciador
+
+Este amplificador realiza la función opuesta al integrador, entregando un voltaje en su salida proporcional a la tasa de cambio de la señal de entrada. Es útil en aplicaciones donde se necesita obtener la derivada de una señal, como en el procesamiento de señales para detectar cambios rápidos en una entrada.
+
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Opamp%20diferenciador%20%5BFalstad%5D).Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2dpkymfc)
+
+
+* Video corto explicativo [AQUÍ](https://youtube.com/shorts/r3NtjuxtpRM)
+
+![image](https://github.com/user-attachments/assets/3a83f69f-42f4-445e-9d1c-1fc348d6e613)
 
