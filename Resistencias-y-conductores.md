@@ -49,7 +49,7 @@ Para la simulación estamos considerando un cable AWG24 de 40 metros. Como puede
 
 Disponemos de una simulación realizada con Falstad de un circuito con dos mallas. El circuito se muestra con la resolución de estas por teoremas de Kirchhoff para obtener las corrientes de mallas (I1, I2, e I3)
 
-* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Mallas%20Kirchhoff%20%5BFalstad%5D)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Mallas%20Kirchhoff%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/28uuqujt)
 
 <p align="center">
   <img width="750" src="https://github.com/user-attachments/assets/d67e28b2-0041-47fc-afbe-7c90c0c1af35">
