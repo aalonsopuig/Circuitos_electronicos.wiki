@@ -58,6 +58,9 @@ Simulación del efecto en frecuencia de un filtro RC paso banda, que permite pas
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/d25a52eb-c637-4495-a043-cf0ba1b61cee)
 
 * [Versión LTSpice](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RC%20paso%20banda%20%5BLTSpice%5D)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RC%20paso%20banda%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2c5gync7)
+
+![image](https://github.com/user-attachments/assets/5f8756fb-9267-489a-95a3-45f7471f3c03)
 
 
 ***
