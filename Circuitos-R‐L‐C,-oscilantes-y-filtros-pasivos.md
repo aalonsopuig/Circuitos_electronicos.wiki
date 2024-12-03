@@ -37,6 +37,20 @@ En la siguiente simulación mostramos una señal original sobre la que se suma u
 
 
 ***
+# Filtro RL paso alto
+
+Simulación del efecto en frecuencia de un filtro paso alto, que permite pasar altas frecuencias y atenúa bajas frecuencias. En este caso disponemos de un filtro cuya frecuencia de corte es 350Hz, que es donde se produce una atenuación de 3dB. En la simulación es posible variar la frecuencia del generador de señal senoidal para comparar la amplitud a la salida con la de entrada al variar la frecuencia de esta.
+
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RL%20paso%20alto%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2cvps5ng)
+
+
+
+![image](https://github.com/user-attachments/assets/f9376783-2ef8-4af0-a7bc-f6f0358436ce)
+
+
+
+***
 # Filtro RC paso banda
 
 Simulación del efecto en frecuencia de un filtro RC paso banda, que permite pasar una banda entre dos frecuencias de corte y atenúa las frecuencias que están fuera de esta banda. Este filtro está formado por un filtro paso alto de 9,94kHz de frecuencia de corte en serie con un filtro paso bajo de 795,775KHz de frecuencia de corte. La gráfica azul muestra la relación en dB entre la señal de entrada y la de salida, mientras que la gráfica en azul clarito (punteado) muestra el desfase de la señal de salida respecto de la de entrada.
