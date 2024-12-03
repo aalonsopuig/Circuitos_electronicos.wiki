@@ -17,7 +17,7 @@ Utilizando librería de potenciómetro importada en LTSpice, se realiza una simu
 
 
 <p align="center">
-  <img width="550" src="https://github.com/aalonsopuig/LTSpice_Circuitos/assets/57196844/08e298e9-af9d-4b19-8c72-03388f9b1056">
+  <img width="850" src="https://github.com/aalonsopuig/LTSpice_Circuitos/assets/57196844/08e298e9-af9d-4b19-8c72-03388f9b1056">
 </p>
 
 * [Versión LTSpice](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Divisor%20de%20tensi%C3%B3n%20con%20potenci%C3%B3metro%20%5BLTSpice%5D)
@@ -30,7 +30,7 @@ Utilizando librería de potenciómetro importada en LTSpice, se realiza una simu
 Con el fin de ver el impacto de utilizar largos cables, esta simulación permite visualizar la caída de tensión que se produce en un cable al alimentar un motor DC que pide una corriente de unos pocos amperios. 
 
 <p align="center">
-  <img width="450" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/8e1562ed-479c-4524-8472-213212cd5d0b">
+  <img width="650" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/8e1562ed-479c-4524-8472-213212cd5d0b">
 </p>
 
 Las resistencias del cable de ida y vuelta debieran configurarse iguales. Para entender la resistencia adecuada del cable se puede utilizar una tabla de cables AWG en la que relacione la sección y longitud del cable con su resistencia (ver abajo).<br>
@@ -39,7 +39,7 @@ Para la simulación estamos considerando un cable AWG24 de 40 metros. Como puede
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Caida%20de%20tensi%C3%B3n%20en%20cable%20%5BFalstad%5D)
 
 <p align="center">
-  <img width="350" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/2e5e3df5-a0dc-4aae-b41e-f4647fdeb8d0">
+  <img width="450" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/2e5e3df5-a0dc-4aae-b41e-f4647fdeb8d0">
 </p>
 
 
@@ -52,6 +52,6 @@ Disponemos de una simulación realizada con Falstad de un circuito con dos malla
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Mallas%20Kirchhoff%20%5BFalstad%5D)
 
 <p align="center">
-  <img width="550" src="https://github.com/user-attachments/assets/d67e28b2-0041-47fc-afbe-7c90c0c1af35">
+  <img width="750" src="https://github.com/user-attachments/assets/d67e28b2-0041-47fc-afbe-7c90c0c1af35">
 </p>
 
