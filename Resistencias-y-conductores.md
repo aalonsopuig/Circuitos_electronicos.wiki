@@ -36,7 +36,8 @@ Con el fin de ver el impacto de utilizar largos cables, esta simulación permite
 Las resistencias del cable de ida y vuelta debieran configurarse iguales. Para entender la resistencia adecuada del cable se puede utilizar una tabla de cables AWG en la que relacione la sección y longitud del cable con su resistencia (ver abajo).<br>
 Para la simulación estamos considerando un cable AWG24 de 40 metros. Como puede verse la caída de tensión en muy grande y la corriente es alta para la especificación del cable, por lo que podríamos sobrecalentarlo y dañarlo.
 
-* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Caida%20de%20tensi%C3%B3n%20en%20cable%20%5BFalstad%5D)
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Caida%20de%20tensi%C3%B3n%20en%20cable%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/27sxeuwt)
 
 <p align="center">
   <img width="450" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/2e5e3df5-a0dc-4aae-b41e-f4647fdeb8d0">
