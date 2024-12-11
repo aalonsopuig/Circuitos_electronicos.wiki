@@ -222,7 +222,7 @@ Los comparadores de voltaje usan la misma simbología que los OpAmps, pero está
 
 
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Comparador%20de%20voltaje%20%5BFalstad%5D).Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2dpkymfc)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Comparador%20de%20voltaje%20%5BFalstad%5D).Accede directamente a la simulación [AQUÍ](https://tinyurl.com/28vbpst8)
 
 
 * Video corto explicativo [AQUÍ](https://youtube.com/shorts/r_CNHODbbFg)
