@@ -30,7 +30,8 @@ En el circuito RC en serie que se muestra a continuación, la tensión en la res
 
 Puede reproducirse el experimento en laboratorio conectando el circuito a un osciloscopio de doble canal, asegurando que la toma de masa de ambas sondas se conecta al mismo punto y la señal de voltaje correspondiente a la resistencia, se configura invertida en el osciloscopio. Esto muestra el desfase entre las tensiones de resistencia y condensador. Puesto que la tensión de resistencia está en fase con la de corriente, se puede deducir el desfase entre tensión y corriente en el condensador.
 
-![image](https://github.com/user-attachments/assets/8a128096-41dd-4ff0-96d8-fbd4bfb3513a)
+![image](https://github.com/user-attachments/assets/8753e97c-a9fc-4819-9376-af255eb028bf)
+
 
 
 
