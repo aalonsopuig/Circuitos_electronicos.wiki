@@ -19,6 +19,22 @@ Disponemos así mismo de un vídeo explicativo del circuito: <br><br>
 [![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/c2d2a1ea-1b96-490e-89f3-1d8d4417a92c)](https://www.youtube.com/watch?v=1dRxIJUViVQ)
 ***
 
+# Desfase corriente/voltaje en condensador 
+
+En el circuito RC en serie que se muestra a continuación, la tensión en la resistencia está en fase con la corriente, mientras que en el condensador la tensión se retrasa respecto a la corriente en 90°, lo que refleja el comportamiento típico de los elementos capacitivos en corriente alterna. Esto provoca un desfase general en el circuito, donde la corriente adelanta a la tensión de la fuente en un ángulo determinado por la relación entre la resistencia y la reactancia capacitiva.
+
+![image](https://github.com/user-attachments/assets/35674947-0c7d-4943-b106-1fd09ad70952)
+
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/RC%20desfases%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/27oadmsk)
+
+Puede reproducirse el experimento en laboratorio conectando el circuito a un osciloscopio de doble canal, asegurando que la toma de masa de ambas sondas se conecta al mismo punto y la señal de voltaje correspondiente a la resistencia, se configura invertida en el osciloscopio. Esto muestra el desfase entre las tensiones de resistencia y condensador. Puesto que la tensión de resistencia está en fase con la de corriente, se puede deducir el desfase entre tensión y corriente en el condensador.
+
+![image](https://github.com/user-attachments/assets/cd6504a8-5983-483d-ae1d-7c1660a8f45a)
+
+
+***
+
 # Comportamiento de un condensador de acoplo y desacoplo
 
 Esta simulación muestra el comportamiento de un condensador de acoplo, en la que puede verse cómo elimina la componente continua (offset) de una señal. Así mismo se muestra el efecto en la señal con un condensador de desacoplo, en el que se permite el paso de la componente continua, pero se atenúa la componente alterna (en este caso una fuente de ruido).
