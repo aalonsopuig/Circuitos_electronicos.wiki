@@ -15,6 +15,6 @@ Esta simulación permite ver el comportamiento de la tensión alterna (AC) y con
 Esta simulación permite ver el comportamiento de una señal alterna senoidal en el dominio del tiempo y en el dominio de la frecuencia. Así mismo permite ver sus valores de voltaje máximo, mínimo, eficaz (RMS) y medio. Es posible alterar el valor máximo de tensión (Vmax), frecuencia y fase de la fuente alterna para ver cómo afecta a las mediciones. 
 
 * Video corto de explicación [AQUÍ](https://www.youtube.com/shorts/DAdyqQan3eo)
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Fuente%20alterna%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/yttnk6zk)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Fuente%20alterna%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/24lep4kb)
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/0f1f5809-c03c-4dda-b57f-d971c90f5f13)
