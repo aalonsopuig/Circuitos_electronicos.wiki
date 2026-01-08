@@ -1,3 +1,6 @@
+
+La Electricidad es el conjunto de fenómenos físicos asociados al movimiento de cargas eléctricas, a través de un conductor. Este flujo de cargas genera corrientes eléctricas que pueden utilizarse para alimentar dispositivos, transmitir energía o realizar trabajos mecánicos. En esta página veremos algunas simulaciones que complementan el libro [Electrónica Analógica y Digital](https://github.com/aalonsopuig/Circuitos_electronicos/wiki)
+
 # Efecto de tensión alterna y continua en resistencia
 
 La tensión eficaz de una señal alterna es el valor de tensión continua equivalente que produciría el mismo efecto eléctrico sobre una resistencia.
