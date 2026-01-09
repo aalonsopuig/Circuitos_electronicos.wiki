@@ -4,7 +4,7 @@ La Electricidad es el conjunto de fenómenos físicos asociados al movimiento de
 En esta página veremos algunas simulaciones que complementan el libro [Electrónica Analógica y Digital](https://github.com/aalonsopuig/Circuitos_electronicos/wiki)
 <BR><BR>
 
-# Pilas en serie y pilas en paralelo
+## Pilas en serie y pilas en paralelo
 
 Una pila real puede modelarse como una fuente de tensión ideal (fuerza electromotriz, FEM) en serie con una resistencia interna. 
 
