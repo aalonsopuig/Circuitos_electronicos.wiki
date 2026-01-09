@@ -17,7 +17,7 @@ En la otra posición del conmutador se conecta una resistencia de mayor valor, a
 
 La simulación permite además variar el valor de la resistencia interna Ri para observar cómo influye en la corriente suministrada y en la caída de tensión en bornas, mostrando de forma práctica la importancia de la resistencia interna en las fuentes reales de corriente continua.
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Plancha%20AC%20DC%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2cpcamyh)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Bateria). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2cpcamyh)
 
 * Video de cortocircuito de una batería [AQUÍ](https://youtu.be/LwfPaUd274E?si=XgyPzTgVMsXAVDFM)
 
