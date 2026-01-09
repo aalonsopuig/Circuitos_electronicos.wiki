@@ -50,7 +50,7 @@ Esta simulación permite ver el comportamiento de la tensión alterna (AC) y con
 
 * Video corto explicativo [AQUÍ](https://youtube.com/shorts/BdIGFqT3g6A?si=x8MpiwcUTiCvFnso)
 
-<img width="893" height="407" alt="image" src="https://github.com/user-attachments/assets/2741752f-6800-4065-b50b-014c811da7d6" />
+<img width="994" height="470" alt="image" src="https://github.com/user-attachments/assets/1e8c69dc-1f7c-4da6-b3da-6339d568060d" />
 <BR><BR>
 
 # Comportamiento de corriente alterna
