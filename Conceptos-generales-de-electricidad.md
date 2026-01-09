@@ -55,6 +55,20 @@ La resistencia interna de la fuente puede estimarse a partir de la caída de ten
 * Video corto explicativo [AQUÍ](https://youtube.com/shorts/i7pugMk6HAE)
 <BR><BR>
 
+## Comparación de señales continua y alterna en el dominio del tiempo
+
+Esta simulación muestra de forma simultánea la evolución temporal de una señal de tensión continua y de una señal de tensión alterna senoidal, permitiendo comparar directamente ambas formas de onda en el dominio del tiempo.
+
+La señal continua presenta un valor de tensión constante, mientras que la señal alterna varía periódicamente alrededor de un valor medio nulo. En la simulación es posible modificar el valor máximo de la señal alterna, su frecuencia y su fase, así como el valor de la tensión continua, para observar cómo cambian sus representaciones temporales y su relación entre sí.
+
+La superposición de ambas gráficas facilita la comprensión de las diferencias fundamentales entre tensión continua y alterna y prepara el terreno para el análisis posterior de señales en el dominio de la frecuencia.
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/440d517a722e8b784c04bacb2a56434fedfd236c/Circuitos/Alterna_vs_continua%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/252c3zrw)
+
+<img width="475" height="190" alt="image" src="https://github.com/user-attachments/assets/863090a8-c3bd-4e13-99b8-a48bced61322" />
+
+<BR><BR>
+
 ## Efecto de tensión alterna y continua en resistencia
 
 La tensión eficaz de una señal alterna es el valor de tensión continua equivalente que produciría el mismo efecto eléctrico sobre una resistencia.
