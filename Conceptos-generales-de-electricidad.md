@@ -46,11 +46,11 @@ La tensión eficaz de una señal alterna es el valor de tensión continua equiva
 
 Esta simulación permite ver el comportamiento de la tensión alterna (AC) y continua (DC) aplicada a una resistencia (en este caso una hipotética plancha en la que no se considera efecto inductivo). La simulación permite variar la tensión máxima de ambas fuentes y conmutar entre una y otra. Puede observarse que cuando la tensión eficaz (Vrms) de la fuente alterna es igual a la tensión de la fuente continua, la resistencia consume la misma corriente (eficaz, Arms, o continua).
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Plancha%20AC%20DC%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/yk8t9uop)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Plancha%20AC%20DC%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/29bbofwt)
 
 * Video corto explicativo [AQUÍ](https://youtube.com/shorts/BdIGFqT3g6A?si=x8MpiwcUTiCvFnso)
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/20a210ff-5b90-4594-acae-f81c6952793b)
+<img width="1187" height="560" alt="image" src="https://github.com/user-attachments/assets/82d91245-8f05-4efb-b73a-3d936110b708" />
 <BR><BR>
 
 # Comportamiento de corriente alterna
