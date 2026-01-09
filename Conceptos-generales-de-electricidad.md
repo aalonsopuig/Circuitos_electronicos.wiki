@@ -21,7 +21,7 @@ Mediante la simulación puede compararse el valor de la tensión, la corriente y
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/167933dfcc4664db4ec4f445186678d20fc7c4dc/Circuitos/Pilas_serie_paralelo%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2ca24wzl)
 <BR><BR>
 
-# Corriente continua y resistencia interna de una batería
+## Corriente continua y resistencia interna de una batería
 
 Una batería real puede modelarse como una fuente de tensión ideal (fuerza electromotriz, FEM) en serie con una resistencia interna. Este modelo permite entender por qué una misma batería puede suministrar corrientes extremadamente altas en unas condiciones y corrientes muy bajas en otras.
 
@@ -40,7 +40,7 @@ La simulación permite además variar el valor de la resistencia interna Ri para
 * Video de cortocircuito de una batería [AQUÍ](https://youtu.be/LwfPaUd274E?si=XgyPzTgVMsXAVDFM)
 <BR><BR>
 
-# Estimación de la resistencia interna de una fuente
+## Estimación de la resistencia interna de una fuente
 
 Una forma práctica de estimar la resistencia interna de una fuente de tensión consiste en medir su voltaje en vacío y comparar este valor con el voltaje y la corriente suministrados cuando se conecta una carga externa.
 
@@ -55,7 +55,7 @@ La resistencia interna de la fuente puede estimarse a partir de la caída de ten
 * Video corto explicativo [AQUÍ](https://youtube.com/shorts/i7pugMk6HAE)
 <BR><BR>
 
-# Efecto de tensión alterna y continua en resistencia
+## Efecto de tensión alterna y continua en resistencia
 
 La tensión eficaz de una señal alterna es el valor de tensión continua equivalente que produciría el mismo efecto eléctrico sobre una resistencia.
 
@@ -68,7 +68,7 @@ Esta simulación permite ver el comportamiento de la tensión alterna (AC) y con
 <img width="994" height="470" alt="image" src="https://github.com/user-attachments/assets/1e8c69dc-1f7c-4da6-b3da-6339d568060d" />
 <BR><BR>
 
-# Comportamiento de corriente alterna
+## Comportamiento de corriente alterna
 
 Una señal alterna puede analizarse observando cómo varía en el tiempo o estudiando cómo se distribuye su contenido en frecuencia.
 
