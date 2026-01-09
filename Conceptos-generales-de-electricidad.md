@@ -3,6 +3,26 @@ La Electricidad es el conjunto de fenómenos físicos asociados al movimiento de
 <BR><BR>
 En esta página veremos algunas simulaciones que complementan el libro [Electrónica Analógica y Digital](https://github.com/aalonsopuig/Circuitos_electronicos/wiki)
 
+# Corriente continua y resistencia interna de una batería
+
+Una batería real puede modelarse como una fuente de tensión ideal (fuerza electromotriz, FEM) en serie con una resistencia interna. Este modelo permite entender por qué una misma batería puede suministrar corrientes extremadamente altas en unas condiciones y corrientes muy bajas en otras.
+
+La simulación representa una batería de 12 V con una resistencia interna Ri ajustable. Se muestran dos medidas de tensión: la FEM de la batería y la tensión en bornas, que depende de la corriente suministrada y del valor de la resistencia interna.
+
+<img width="871" height="372" alt="image" src="https://github.com/user-attachments/assets/98467bc3-c4fb-42fc-8def-f9baf1633fd4" />
+
+Mediante un conmutador se puede elegir entre dos cargas conectadas a la batería. En una posición se conecta una resistencia muy baja (50 mΩ), que simula un pseudocortocircuito. En esta situación la corriente alcanza valores muy elevados, superiores a los cientos de amperios, y la tensión en bornas cae debido a la resistencia interna de la batería. Este caso ilustra lo que ocurre cuando se cortocircuita una batería de automóvil, como se muestra en el vídeo más abajo, donde una llave metálica llega a fundirse por el efecto térmico de la corriente.
+
+En la otra posición del conmutador se conecta una resistencia de mayor valor, ajustable, que permite simular cargas como el cuerpo humano. En este caso la corriente se reduce a valores del orden de miliamperios, ya que la resistencia de la carga limita el paso de corriente, motivo por el cual al tocar los bornes de una batería de 12 V no se percibe ningún efecto.
+
+La simulación permite además variar el valor de la resistencia interna Ri para observar cómo influye en la corriente suministrada y en la caída de tensión en bornas, mostrando de forma práctica la importancia de la resistencia interna en las fuentes reales de corriente continua.
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Plancha%20AC%20DC%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2cpcamyh)
+
+* Video de cortocircuito de una batería [AQUÍ](https://youtu.be/LwfPaUd274E?si=XgyPzTgVMsXAVDFM)
+
+
+
 # Efecto de tensión alterna y continua en resistencia
 
 La tensión eficaz de una señal alterna es el valor de tensión continua equivalente que produciría el mismo efecto eléctrico sobre una resistencia.
