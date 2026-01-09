@@ -40,6 +40,21 @@ La simulación permite además variar el valor de la resistencia interna Ri para
 * Video de cortocircuito de una batería [AQUÍ](https://youtu.be/LwfPaUd274E?si=XgyPzTgVMsXAVDFM)
 <BR><BR>
 
+# Estimación de la resistencia interna de una fuente
+
+Una forma práctica de estimar la resistencia interna de una fuente de tensión consiste en medir su voltaje en vacío y comparar este valor con el voltaje y la corriente suministrados cuando se conecta una carga externa.
+
+En el vídeo y en la simulación siguientes se mide primero la tensión en bornas de la fuente sin carga conectada, obteniendo el valor de tensión en vacío. A continuación se conecta una resistencia externa y se miden tanto la tensión en bornas como la corriente que circula por la carga.
+
+La resistencia interna de la fuente puede estimarse a partir de la caída de tensión producida al conectar la carga y del valor de la corriente suministrada, mostrando de forma sencilla cómo una fuente real se desvía del comportamiento ideal.
+
+<img width="535" height="415" alt="image" src="https://github.com/user-attachments/assets/a7864651-fee5-4bf6-8d3f-53d8c1d0d2bf" />
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/838886fadb10b0da370f7a8a47c2825a1f77347c/Circuitos/Resistencia_interna_fuente%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2yucwaxe)
+
+* Video corto explicativo [AQUÍ](https://youtube.com/shorts/i7pugMk6HAE)
+<BR><BR>
+
 # Efecto de tensión alterna y continua en resistencia
 
 La tensión eficaz de una señal alterna es el valor de tensión continua equivalente que produciría el mismo efecto eléctrico sobre una resistencia.
