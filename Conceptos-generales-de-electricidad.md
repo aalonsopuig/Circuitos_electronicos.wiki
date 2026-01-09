@@ -9,7 +9,7 @@ Una pila real puede modelarse como una fuente de tensión ideal (fuerza electrom
 
 Esta simulación permite analizar el comportamiento de varias pilas conectadas en serie y en paralelo utilizando un modelo realista, en el que cada pila se representa mediante una fuente de tensión con su correspondiente resistencia interna.
 
-<img width="632" height="335" alt="image" src="https://github.com/user-attachments/assets/332a1f53-11a6-4bb0-95a2-e51c5ede37db" />
+<img width="643" height="349" alt="image" src="https://github.com/user-attachments/assets/6a12125e-5bdd-4a04-8403-40b51f3be00a" />
 
 En la conexión en serie, las tensiones de las pilas se suman, mientras que la resistencia interna equivalente también aumenta. Esta configuración se utiliza cuando se necesita una mayor tensión en bornas para alimentar una carga. La simulación permite observar cómo el incremento de tensión se traduce en un aumento de la corriente suministrada a la carga, siempre limitado por la resistencia total del circuito.
 
@@ -17,7 +17,7 @@ En la conexión en paralelo, la tensión en bornas se mantiene igual a la de una
 
 Mediante la simulación puede compararse el valor de la tensión, la corriente y la caída de tensión en bornas en ambas configuraciones, ayudando a entender por qué las pilas se conectan en serie o en paralelo según las necesidades del circuito.
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/167933dfcc4664db4ec4f445186678d20fc7c4dc/Circuitos/Pilas_serie_paralelo%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2aetz76f)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/167933dfcc4664db4ec4f445186678d20fc7c4dc/Circuitos/Pilas_serie_paralelo%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2ca24wzl)
 <BR><BR>
 
 # Corriente continua y resistencia interna de una batería
@@ -37,7 +37,6 @@ La simulación permite además variar el valor de la resistencia interna Ri para
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Bateria%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2cpcamyh)
 
 * Video de cortocircuito de una batería [AQUÍ](https://youtu.be/LwfPaUd274E?si=XgyPzTgVMsXAVDFM)
-
 <BR><BR>
 
 # Efecto de tensión alterna y continua en resistencia
@@ -51,7 +50,6 @@ Esta simulación permite ver el comportamiento de la tensión alterna (AC) y con
 * Video corto explicativo [AQUÍ](https://youtube.com/shorts/BdIGFqT3g6A?si=x8MpiwcUTiCvFnso)
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/20a210ff-5b90-4594-acae-f81c6952793b)
-
 <BR><BR>
 
 # Comportamiento de corriente alterna
