@@ -1,4 +1,9 @@
-# Caída de tensión en resistencia
+Las resistencias son componentes electrónicos que se oponen al paso de la corriente eléctrica en un circuito. Se miden en ohmios (Ω) y se utilizan de forma sistemática para limitar la corriente, establecer niveles de tensión mediante divisores, polarizar componentes activos y proteger elementos sensibles frente a sobrecorrientes. Según su comportamiento, pueden clasificarse en resistencias fijas, variables y dependientes de otras magnitudes físicas.
+<BR><BR>
+En esta página veremos algunas simulaciones que complementan el libro [Electrónica Analógica y Digital](https://github.com/aalonsopuig/Circuitos_electronicos/wiki)
+<BR><BR>
+
+## Caída de tensión en resistencia
 
 Esta simulación muestra de forma sencilla cómo se mide la caída de tensión en una resistencia utilizando un voltímetro, o multímetro en modo de medición de voltaje. 
 
