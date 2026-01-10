@@ -13,7 +13,6 @@ Se asume que el voltímetro tiene una impedancia muy alta, por lo que su conexi�
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Caida%20de%20tensi%C3%B3n%20en%20resistencia%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2alrbszp)
 
-
 <p align="center">
   <img width="350" src="https://github.com/user-attachments/assets/076019da-642e-457f-92e5-a2173b09b459">
 </p>
