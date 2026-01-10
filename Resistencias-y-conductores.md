@@ -16,7 +16,7 @@ Esta simulación muestra de forma sencilla cómo se mide la caída de tensión e
 
 ***
 
-# Divisor de tensión con potenciómetro
+## Divisor de tensión con potenciómetro
 
 Utilizando librería de potenciómetro importada en LTSpice, se realiza una simulación con wip automático (cambio del valor del dial) del potenciómetro para mostrar cómo la tensión a su salida va variando con el cambio de la posición del dial del potenciómetro.<br><br>
 
@@ -30,7 +30,7 @@ Utilizando librería de potenciómetro importada en LTSpice, se realiza una simu
 
 ***
 
-# Caída de tensión en cable
+## Caída de tensión en cable
 
 Con el fin de ver el impacto de utilizar largos cables, esta simulación permite visualizar la caída de tensión que se produce en un cable al alimentar un motor DC que pide una corriente de unos pocos amperios. 
 
@@ -51,7 +51,7 @@ Para la simulación estamos considerando un cable AWG24 de 40 metros. Como puede
 
 ***
 
-# Aplicación de Kirchhoff a la resolución de mallas
+## Aplicación de Kirchhoff a la resolución de mallas
 
 Disponemos de una simulación realizada con Falstad de un circuito con dos mallas. El circuito se muestra con la resolución de estas por teoremas de Kirchhoff para obtener las corrientes de mallas (I1, I2, e I3)
 
