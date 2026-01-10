@@ -9,7 +9,7 @@ En esta página veremos algunas simulaciones que complementan el libro [Electró
 En estos dos circuitos se muestra una fuente de corriente continua alimentando una bombilla, diferenciándose únicamente en el sentido en el que se representa la corriente.
 
 <p align="center">
-  <img width="500" alt="sentido de la corriente" src="https://github.com/user-attachments/assets/151ca6e1-af81-47b8-81ac-913be7cd1c0a">
+  <img width="400" alt="sentido de la corriente" src="https://github.com/user-attachments/assets/151ca6e1-af81-47b8-81ac-913be7cd1c0a">
 </p>
 
 El sentido real de la corriente corresponde al movimiento físico de los electrones, que se desplazan desde el terminal negativo de la fuente hacia el terminal positivo a través del circuito externo. Este es el comportamiento que ocurre a nivel microscópico en los conductores metálicos.
