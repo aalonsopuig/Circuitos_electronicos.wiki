@@ -119,7 +119,7 @@ Dado que la fuente es senoidal pura, en el dominio de la frecuencia la señal ap
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Fuente%20alterna%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/24lep4kb)
 
 <p align="center">
-  <img width="800" src="https://github.com/user-attachments/assets/75010db9-d2dd-43a9-b946-b6582c7b8b49">
+  <img width="700" src="https://github.com/user-attachments/assets/75010db9-d2dd-43a9-b946-b6582c7b8b49">
 </p>
 <BR><BR>
 
