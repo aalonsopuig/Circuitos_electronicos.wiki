@@ -94,3 +94,15 @@ Dado que la fuente es senoidal pura, en el dominio de la frecuencia la señal ap
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Fuente%20alterna%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/24lep4kb)
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/0f1f5809-c03c-4dda-b57f-d971c90f5f13)
+<BR><BR>
+
+## Representación fasorial de señales senoidales
+
+Cuando se trabaja con señales senoidales de la misma frecuencia, resulta útil representarlas mediante fasores. Un fasor es un vector que gira a velocidad angular constante y cuya proyección sobre un eje representa el valor instantáneo de la señal en el dominio del tiempo.
+
+En la animación se muestran varias señales senoidales con distinta amplitud y desfase, junto con sus fasores equivalentes. La longitud de cada fasor representa la amplitud de la señal, mientras que su ángulo indica su fase relativa respecto a una referencia común.
+
+La representación fasorial permite visualizar de forma sencilla el desfase entre señales y simplifica el análisis de circuitos en régimen sinusoidal, ya que transforma la evolución temporal de las señales en relaciones geométricas entre vectores.
+
+![fasores](https://github.com/user-attachments/assets/08a09f7c-3eff-48a8-9220-257c0ef40245)
+
