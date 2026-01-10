@@ -5,7 +5,11 @@ En esta página veremos algunas simulaciones que complementan el libro [Electró
 
 ## Caída de tensión en resistencia
 
-Esta simulación muestra de forma sencilla cómo se mide la caída de tensión en una resistencia utilizando un voltímetro, o multímetro en modo de medición de voltaje. 
+Esta simulación muestra cómo se mide la caída de tensión en una resistencia utilizando un voltímetro, o un multímetro configurado en modo de medición de voltaje.
+
+El circuito está formado por una batería ideal de 30 V y dos resistencias conectadas en serie, de 25 kΩ y 5 kΩ. El voltímetro se conecta en paralelo con la resistencia de 5 kΩ para medir la tensión que cae en ella.
+
+Se asume que el voltímetro tiene una impedancia muy alta, por lo que su conexión no altera el funcionamiento del circuito. La simulación permite comprobar que la caída de tensión en cada resistencia depende de su valor y de la corriente que circula por el circuito, de acuerdo con la ley de Ohm.
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Caida%20de%20tensi%C3%B3n%20en%20resistencia%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2alrbszp)
 
@@ -13,8 +17,7 @@ Esta simulación muestra de forma sencilla cómo se mide la caída de tensión e
 <p align="center">
   <img width="350" src="https://github.com/user-attachments/assets/076019da-642e-457f-92e5-a2173b09b459">
 </p>
-
-***
+<BR><BR>
 
 ## Divisor de tensión con potenciómetro
 
@@ -26,9 +29,7 @@ Utilizando librería de potenciómetro importada en LTSpice, se realiza una simu
 </p>
 
 * [Versión LTSpice](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Divisor%20de%20tensi%C3%B3n%20con%20potenci%C3%B3metro%20%5BLTSpice%5D)
-
-
-***
+<BR><BR>
 
 ## Caída de tensión en cable
 
@@ -47,9 +48,7 @@ Para la simulación estamos considerando un cable AWG24 de 40 metros. Como puede
 <p align="center">
   <img width="450" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/2e5e3df5-a0dc-4aae-b41e-f4647fdeb8d0">
 </p>
-
-
-***
+<BR><BR>
 
 ## Aplicación de Kirchhoff a la resolución de mallas
 
