@@ -4,6 +4,19 @@ La Electricidad es el conjunto de fenómenos físicos asociados al movimiento de
 En esta página veremos algunas simulaciones que complementan el libro [Electrónica Analógica y Digital](https://github.com/aalonsopuig/Circuitos_electronicos/wiki)
 <BR><BR>
 
+## Sentido real y sentido convencional de la corriente
+
+En estos dos circuitos se muestra una fuente de corriente continua alimentando una bombilla, diferenciándose únicamente en el sentido en el que se representa la corriente.
+
+<img width="774" height="410" alt="sentido de la corriente" src="https://github.com/user-attachments/assets/151ca6e1-af81-47b8-81ac-913be7cd1c0a" />
+
+El sentido real de la corriente corresponde al movimiento físico de los electrones, que se desplazan desde el terminal negativo de la fuente hacia el terminal positivo a través del circuito externo. Este es el comportamiento que ocurre a nivel microscópico en los conductores metálicos.
+
+El sentido convencional de la corriente es una convención histórica que considera que la corriente circula desde el terminal positivo hacia el negativo de la fuente. Aunque no coincide con el movimiento real de los electrones, esta convención se adoptó antes de conocer la naturaleza del electrón y se mantiene por coherencia y simplicidad en el análisis de circuitos.
+
+En la práctica, todas las leyes, esquemas, símbolos y hojas de datos utilizan el sentido convencional de la corriente, por lo que es el que se emplea de forma sistemática en electrónica, independientemente del tipo de portadores de carga que existan en el material.
+<BR><BR>
+
 ## Pilas en serie y pilas en paralelo
 
 Una pila real puede modelarse como una fuente de tensión ideal (fuerza electromotriz, FEM) en serie con una resistencia interna. 
