@@ -25,7 +25,9 @@ Una pila real puede modelarse como una fuente de tensión ideal (fuerza electrom
 
 Esta simulación permite analizar el comportamiento de varias pilas conectadas en serie y en paralelo utilizando un modelo realista, en el que cada pila se representa mediante una fuente de tensión con su correspondiente resistencia interna.
 
-<img width="643" height="349" alt="image" src="https://github.com/user-attachments/assets/6a12125e-5bdd-4a04-8403-40b51f3be00a" />
+<p align="center">
+  <img width="643" src="https://github.com/user-attachments/assets/6a12125e-5bdd-4a04-8403-40b51f3be00a">
+</p>
 
 En la conexión en serie, las tensiones de las pilas se suman, mientras que la resistencia interna equivalente también aumenta. Esta configuración se utiliza cuando se necesita una mayor tensión en bornas para alimentar una carga. La simulación permite observar cómo el incremento de tensión se traduce en un aumento de la corriente suministrada a la carga, siempre limitado por la resistencia total del circuito.
 
@@ -42,7 +44,9 @@ Una batería real puede modelarse como una fuente de tensión ideal (fuerza elec
 
 La simulación representa una batería de 12 V con una resistencia interna Ri ajustable. Se muestran dos medidas de tensión: la FEM de la batería y la tensión en bornas, que depende de la corriente suministrada y del valor de la resistencia interna.
 
-<img width="871" height="372" alt="image" src="https://github.com/user-attachments/assets/98467bc3-c4fb-42fc-8def-f9baf1633fd4" />
+<p align="center">
+  <img width="871" src="https://github.com/user-attachments/assets/98467bc3-c4fb-42fc-8def-f9baf1633fd4">
+</p>
 
 Mediante un conmutador se puede elegir entre dos cargas conectadas a la batería. En una posición se conecta una resistencia muy baja (50 mΩ), que simula un pseudocortocircuito. En esta situación la corriente alcanza valores muy elevados, superiores a los cientos de amperios, y la tensión en bornas cae debido a la resistencia interna de la batería. Este caso ilustra lo que ocurre cuando se cortocircuita una batería de automóvil, como se muestra en el vídeo más abajo, donde una llave metálica llega a fundirse por el efecto térmico de la corriente.
 
@@ -63,7 +67,9 @@ En el vídeo y en la simulación siguientes se mide primero la tensión en borna
 
 La resistencia interna de la fuente puede estimarse a partir de la caída de tensión producida al conectar la carga y del valor de la corriente suministrada, mostrando de forma sencilla cómo una fuente real se desvía del comportamiento ideal.
 
-<img width="535" height="415" alt="image" src="https://github.com/user-attachments/assets/a7864651-fee5-4bf6-8d3f-53d8c1d0d2bf" />
+<p align="center">
+  <img width="535" src="https://github.com/user-attachments/assets/a7864651-fee5-4bf6-8d3f-53d8c1d0d2bf">
+</p>
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/838886fadb10b0da370f7a8a47c2825a1f77347c/Circuitos/Resistencia_interna_fuente%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2yucwaxe)
 
@@ -80,7 +86,9 @@ La superposición de ambas gráficas facilita la comprensión de las diferencias
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/440d517a722e8b784c04bacb2a56434fedfd236c/Circuitos/Alterna_vs_continua%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/252c3zrw)
 
-<img width="475" height="190" alt="image" src="https://github.com/user-attachments/assets/863090a8-c3bd-4e13-99b8-a48bced61322" />
+<p align="center">
+  <img width="475" src="https://github.com/user-attachments/assets/863090a8-c3bd-4e13-99b8-a48bced61322">
+</p>
 
 <BR><BR>
 
@@ -94,7 +102,9 @@ Esta simulación permite ver el comportamiento de la tensión alterna (AC) y con
 
 * Video corto explicativo [AQUÍ](https://youtube.com/shorts/BdIGFqT3g6A?si=x8MpiwcUTiCvFnso)
 
-<img width="994" height="470" alt="image" src="https://github.com/user-attachments/assets/1e8c69dc-1f7c-4da6-b3da-6339d568060d" />
+<p align="center">
+  <img width="994" src="https://github.com/user-attachments/assets/1e8c69dc-1f7c-4da6-b3da-6339d568060d">
+</p>
 <BR><BR>
 
 ## Comportamiento de corriente alterna
@@ -108,7 +118,9 @@ Dado que la fuente es senoidal pura, en el dominio de la frecuencia la señal ap
 * Video corto de explicación [AQUÍ](https://www.youtube.com/shorts/DAdyqQan3eo)
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Fuente%20alterna%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/24lep4kb)
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/0f1f5809-c03c-4dda-b57f-d971c90f5f13)
+<p align="center">
+  <img width="600" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/0f1f5809-c03c-4dda-b57f-d971c90f5f13">
+</p>
 <BR><BR>
 
 ## Representación fasorial de señales senoidales
@@ -119,5 +131,7 @@ En la animación se muestran varias señales senoidales con distinta amplitud y 
 
 La representación fasorial permite visualizar de forma sencilla el desfase entre señales y simplifica el análisis de circuitos en régimen sinusoidal, ya que transforma la evolución temporal de las señales en relaciones geométricas entre vectores.
 
-![fasores](https://github.com/user-attachments/assets/08a09f7c-3eff-48a8-9220-257c0ef40245)
+<p align="center">
+  <img width="604" src="https://github.com/user-attachments/assets/08a09f7c-3eff-48a8-9220-257c0ef40245">
+</p>
 
