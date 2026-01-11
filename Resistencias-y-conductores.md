@@ -18,6 +18,23 @@ Se asume que el voltímetro tiene una impedancia muy alta, por lo que su conexi�
 </p>
 <BR><BR>
 
+## Divisor de tensión resistivo con y sin carga
+
+Esta simulación muestra el funcionamiento de un divisor de tensión resistivo y el efecto que produce la conexión de una carga en su salida.
+
+El circuito está formado por una fuente de tensión continua de 30 V y dos resistencias iguales de 10 kΩ conectadas en serie (R1 y R2). En ausencia de carga, la tensión de salida del divisor es de 15 V, valor que se mide mediante un voltímetro conectado a la salida.
+
+Mediante un interruptor puede conectarse una resistencia de carga en la salida del divisor. Esta resistencia queda en paralelo con R2, reduciendo el valor de la resistencia equivalente de la rama inferior del divisor. Como consecuencia, al conectar la carga la tensión de salida disminuye respecto al valor ideal sin carga.
+
+La simulación permite modificar el valor de la resistencia de carga para observar cómo su influencia depende de su magnitud y entender por qué los divisores de tensión solo funcionan correctamente cuando la carga tiene una resistencia mucho mayor que R2.
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/c42eefe857ed39d36e31538052051d8f051f5f7d/Circuitos/Divisor_tension_con_sin_carga%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/23gzll5f)
+
+<p align="center">
+  <img width="620" src="https://github.com/user-attachments/assets/b3712c57-516c-48ed-87c0-e13c0b6f65c0">
+</p>
+<BR><BR>
+
 ## Divisor de tensión con potenciómetro
 
 Utilizando librería de potenciómetro importada en LTSpice, se realiza una simulación con wip automático (cambio del valor del dial) del potenciómetro para mostrar cómo la tensión a su salida va variando con el cambio de la posición del dial del potenciómetro.<br><br>
