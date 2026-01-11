@@ -35,15 +35,25 @@ La simulación permite modificar el valor de la resistencia de carga para observ
 
 ## Divisor de tensión con potenciómetro
 
-Utilizando librería de potenciómetro importada en LTSpice, se realiza una simulación con wip automático (cambio del valor del dial) del potenciómetro para mostrar cómo la tensión a su salida va variando con el cambio de la posición del dial del potenciómetro.<br><br>
+Estas simulaciones muestran el uso de un potenciómetro como divisor de tensión para obtener un voltaje de salida ajustable.
 
+En la simulación realizada con LTspice se utiliza un modelo de potenciómetro importado desde una librería externa. El cursor del potenciómetro se desplaza de forma automática (wip automático), simulando el cambio continuo de la posición del dial y permitiendo observar cómo varía la tensión de salida en función de dicha posición en una gráfica.
+
+* [Versión LTSpice](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Divisor%20de%20tensi%C3%B3n%20con%20potenci%C3%B3metro%20%5BLTSpice%5D)
 
 <p align="center">
   <img width="850" src="https://github.com/aalonsopuig/LTSpice_Circuitos/assets/57196844/08e298e9-af9d-4b19-8c72-03388f9b1056">
 </p>
 
-* [Versión LTSpice](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Divisor%20de%20tensi%C3%B3n%20con%20potenci%C3%B3metro%20%5BLTSpice%5D)
-<BR><BR>
+En la simulación con Falstad, el potenciómetro se utiliza también como divisor de tensión, pero en este caso el ajuste se realiza de forma manual. Un voltímetro conectado a la salida permite visualizar directamente el valor de la tensión obtenida para cada posición del potenciómetro.
+
+Ambas simulaciones ilustran cómo el potenciómetro permite seleccionar un nivel de tensión intermedio entre los terminales de alimentación de forma sencilla y controlada.
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/4d6eb48c6e1b09f4609d7e1f5b51927972aa42ed/Circuitos/Divisor%20de%20tensi%C3%B3n%20con%20potenci%C3%B3metro%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2ywsjdzw)
+
+<p align="center">
+  <img width="350" src="https://github.com/user-attachments/assets/2968e7a9-d8fd-427f-a3ba-a8815203bfb9">
+</p>
 
 ## Caída de tensión en cable
 
