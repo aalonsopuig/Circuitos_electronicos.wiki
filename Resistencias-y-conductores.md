@@ -16,7 +16,6 @@ Se asume que el voltímetro tiene una impedancia muy alta, por lo que su conexi�
 <p align="center">
   <img width="350" src="https://github.com/user-attachments/assets/076019da-642e-457f-92e5-a2173b09b459">
 </p>
-<BR><BR>
 
 ## Divisor de tensión resistivo con y sin carga
 
@@ -31,9 +30,8 @@ La simulación permite modificar el valor de la resistencia de carga para observ
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/c42eefe857ed39d36e31538052051d8f051f5f7d/Circuitos/Divisor_tension_con_sin_carga%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/23gzll5f)
 
 <p align="center">
-  <img width="620" src="https://github.com/user-attachments/assets/b3712c57-516c-48ed-87c0-e13c0b6f65c0">
+  <img width="400" src="https://github.com/user-attachments/assets/b3712c57-516c-48ed-87c0-e13c0b6f65c0">
 </p>
-<BR><BR>
 
 ## Divisor de tensión con potenciómetro
 
