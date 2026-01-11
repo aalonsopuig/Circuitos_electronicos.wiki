@@ -90,6 +90,19 @@ Este tipo de configuración se utiliza de forma habitual para convertir variacio
   <img width="750" src="https://github.com/user-attachments/assets/b502db59-0afa-401c-adfd-ed25798317da">
 </p>
 
+## Efecto de una fuente alterna en una resistencia
+
+Esta simulación muestra el comportamiento de una resistencia conectada a una fuente de tensión alterna.
+
+El circuito está formado por una fuente senoidal y una resistencia de 1 kΩ. Se representan de forma simultánea las gráficas de la tensión (en verde) y de la corriente (en marrón) en el dominio del tiempo.
+
+Puede observarse que ambas señales están en fase, lo que indica que en una resistencia ideal la corriente varía de forma instantánea con la tensión aplicada, sin desfase entre ambas magnitudes.
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/40d4b069a6c2c77afb9c225c3e5cd1a28555b216/Circuitos/Resistencia_en_alterna%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/223kmrpc)
+
+<p align="center">
+  <img width="650" src="https://github.com/user-attachments/assets/ada2a48d-8630-460f-8b2f-2246221bbfd8">
+</p>
 
 ## Aplicación de Kirchhoff a la resolución de mallas
 
