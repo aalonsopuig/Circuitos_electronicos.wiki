@@ -104,6 +104,23 @@ Puede observarse que ambas señales están en fase, lo que indica que en una res
   <img width="650" src="https://github.com/user-attachments/assets/ada2a48d-8630-460f-8b2f-2246221bbfd8">
 </p>
 
+## Puente de Wheatstone y medición de variaciones de resistencia
+
+El puente de Wheatstone es un circuito clásico utilizado para convertir pequeñas variaciones de resistencia en una señal de tensión diferencial. Se emplea especialmente en aplicaciones que requieren buena inmunidad al ruido (mejor rechazo de interferencias comunes que un divisor de tensión simple) y la posibilidad de ajustar el punto de equilibrio del circuito en torno a una referencia conocida.
+
+El puente está formado por cuatro resistencias dispuestas en una configuración en forma de cuadrado. Cuando el puente se encuentra equilibrado, la diferencia de potencial entre los nodos de salida es nula. Cualquier variación en una de las resistencias, como la producida por un sensor, rompe ese equilibrio y genera una tensión diferencial proporcional al cambio.
+
+La simulación presenta dos circuitos para comparar ambos enfoques. En el circuito de la izquierda se utiliza un divisor de tensión convencional formado por una resistencia fija de 1 kΩ y un sensor PT100 (sensor de temperatura), midiendo la tensión en un único nodo. En el circuito de la derecha se emplea un puente de Wheatstone que incorpora también un PT100, midiendo la tensión diferencial entre dos puntos del puente.
+
+En ambos casos es posible modificar la temperatura percibida por el sensor y observar el voltaje de salida. 
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/a24edb1346d4eef530d58777c21113a01268429c/Circuitos/Puente_Wheatstone_vs_Divisor%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2dn5q77z)
+
+<p align="center">
+  <img width="750" src="https://github.com/user-attachments/assets/548ccb17-767f-4eaa-8950-9d9880ef673e">
+</p>
+
+
 ## Aplicación de Kirchhoff a la resolución de mallas
 
 Disponemos de una simulación realizada con Falstad de un circuito con dos mallas. El circuito se muestra con la resolución de estas por teoremas de Kirchhoff para obtener las corrientes de mallas (I1, I2, e I3)
