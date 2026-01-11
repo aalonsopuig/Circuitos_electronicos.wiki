@@ -74,6 +74,23 @@ Para la simulación estamos considerando un cable AWG24 de 40 metros. Como puede
 </p>
 <BR><BR>
 
+## Divisor de tensión con LDR
+
+Esta simulación muestra dos divisores de tensión en los que una de las resistencias es una LDR, cuyo valor disminuye al aumentar el nivel de iluminación.
+
+En el circuito de la izquierda, la LDR se encuentra en la parte inferior del divisor. En esta configuración, al aumentar la luz la resistencia de la LDR disminuye y la tensión de salida medida con el voltímetro se reduce.
+
+En el circuito de la derecha, la LDR se sitúa en la parte superior del divisor. En este caso, al aumentar la iluminación la resistencia de la LDR disminuye y la tensión de salida aumenta.
+
+Este tipo de configuración se utiliza de forma habitual para convertir variaciones de resistencia de sensores en variaciones de tensión, facilitando su lectura y procesamiento por circuitos electrónicos posteriores.
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/768818313e2477aeb362a2b49170f7da3af7d4e5/Circuitos/Divisor%20de%20tensi%C3%B3n%20con%20LDR%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/29tck26y)
+
+<p align="center">
+  <img width="750" src="https://github.com/user-attachments/assets/b502db59-0afa-401c-adfd-ed25798317da">
+</p>
+
+
 ## Aplicación de Kirchhoff a la resolución de mallas
 
 Disponemos de una simulación realizada con Falstad de un circuito con dos mallas. El circuito se muestra con la resolución de estas por teoremas de Kirchhoff para obtener las corrientes de mallas (I1, I2, e I3)
