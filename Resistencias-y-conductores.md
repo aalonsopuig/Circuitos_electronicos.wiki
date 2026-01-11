@@ -33,6 +33,20 @@ La simulación permite modificar el valor de la resistencia de carga para observ
   <img width="400" src="https://github.com/user-attachments/assets/b3712c57-516c-48ed-87c0-e13c0b6f65c0">
 </p>
 
+## Algoritmo evolutivo para cálculo de componentes de un divisor
+
+El siguiente Jupyter notebook muestra un ejemplo educativo de algoritmos evolutivos en Python, aplicados al diseño de un divisor de tensión resistivo que debe alcanzar un valor de salida concreto sin superar un límite de corriente. El problema es sencillo y puede resolverse también mediante búsqueda exhaustiva, incluida en el propio notebook para comparar resultados.
+
+El objetivo principal es ilustrar cómo funcionan los algoritmos evolutivos (representación de individuos, selección, cruce, mutación y elitismo) en un caso práctico del ámbito de la electrónica, usando resistencias de la serie E12.
+
+El notebook contiene:
+- Una implementación completa con algoritmos evolutivos.
+- Una solución equivalente mediante fuerza bruta.
+- Comparación de resultados entre ambos métodos.
+
+* [Jupyter Notebook](https://github.com/aalonsopuig/InteligenciaArtificial/tree/eab2bce99db532bd31aee36c6897a4366dd7572e/Evolutivos_Divisor)
+<BR><BR>
+
 ## Divisor de tensión con potenciómetro
 
 Estas simulaciones muestran el uso de un potenciómetro como divisor de tensión para obtener un voltaje de salida ajustable.
@@ -55,6 +69,38 @@ Ambas simulaciones ilustran cómo el potenciómetro permite seleccionar un nivel
   <img width="350" src="https://github.com/user-attachments/assets/2968e7a9-d8fd-427f-a3ba-a8815203bfb9">
 </p>
 
+## Divisor de tensión con LDR
+
+Esta simulación muestra dos divisores de tensión en los que una de las resistencias es una LDR, cuyo valor disminuye al aumentar el nivel de iluminación.
+
+En el circuito de la izquierda, la LDR se encuentra en la parte inferior del divisor. En esta configuración, al aumentar la luz la resistencia de la LDR disminuye y la tensión de salida medida con el voltímetro se reduce.
+
+En el circuito de la derecha, la LDR se sitúa en la parte superior del divisor. En este caso, al aumentar la iluminación la resistencia de la LDR disminuye y la tensión de salida aumenta.
+
+Este tipo de configuración se utiliza de forma habitual para convertir variaciones de resistencia de sensores en variaciones de tensión, facilitando su lectura y procesamiento por circuitos electrónicos posteriores.
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/768818313e2477aeb362a2b49170f7da3af7d4e5/Circuitos/Divisor%20de%20tensi%C3%B3n%20con%20LDR%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/29tck26y)
+
+<p align="center">
+  <img width="750" src="https://github.com/user-attachments/assets/b502db59-0afa-401c-adfd-ed25798317da">
+</p>
+
+## Puente de Wheatstone y medición de variaciones de resistencia
+
+El puente de Wheatstone es un circuito clásico utilizado para convertir pequeñas variaciones de resistencia en una señal de tensión diferencial. Se emplea especialmente en aplicaciones que requieren buena inmunidad al ruido (mejor rechazo de interferencias comunes que un divisor de tensión simple) y la posibilidad de ajustar el punto de equilibrio del circuito en torno a una referencia conocida.
+
+El puente está formado por cuatro resistencias dispuestas en una configuración en forma de cuadrado. Cuando el puente se encuentra equilibrado, la diferencia de potencial entre los nodos de salida es nula. Cualquier variación en una de las resistencias, como la producida por un sensor, rompe ese equilibrio y genera una tensión diferencial proporcional al cambio.
+
+La simulación presenta dos circuitos para comparar ambos enfoques. En el circuito de la izquierda se utiliza un divisor de tensión convencional formado por una resistencia fija de 1 kΩ y un sensor PT100 (sensor de temperatura), midiendo la tensión en un único nodo. En el circuito de la derecha se emplea un puente de Wheatstone que incorpora también un PT100, midiendo la tensión diferencial entre dos puntos del puente.
+
+En ambos casos es posible modificar la temperatura percibida por el sensor y observar el voltaje de salida. 
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/a24edb1346d4eef530d58777c21113a01268429c/Circuitos/Puente_Wheatstone_vs_Divisor%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2dn5q77z)
+
+<p align="center">
+  <img width="750" src="https://github.com/user-attachments/assets/548ccb17-767f-4eaa-8950-9d9880ef673e">
+</p>
+
 ## Caída de tensión en cable
 
 Con el fin de ver el impacto de utilizar largos cables, esta simulación permite visualizar la caída de tensión que se produce en un cable al alimentar un motor DC que pide una corriente de unos pocos amperios. 
@@ -74,22 +120,6 @@ Para la simulación estamos considerando un cable AWG24 de 40 metros. Como puede
 </p>
 <BR><BR>
 
-## Divisor de tensión con LDR
-
-Esta simulación muestra dos divisores de tensión en los que una de las resistencias es una LDR, cuyo valor disminuye al aumentar el nivel de iluminación.
-
-En el circuito de la izquierda, la LDR se encuentra en la parte inferior del divisor. En esta configuración, al aumentar la luz la resistencia de la LDR disminuye y la tensión de salida medida con el voltímetro se reduce.
-
-En el circuito de la derecha, la LDR se sitúa en la parte superior del divisor. En este caso, al aumentar la iluminación la resistencia de la LDR disminuye y la tensión de salida aumenta.
-
-Este tipo de configuración se utiliza de forma habitual para convertir variaciones de resistencia de sensores en variaciones de tensión, facilitando su lectura y procesamiento por circuitos electrónicos posteriores.
-
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/768818313e2477aeb362a2b49170f7da3af7d4e5/Circuitos/Divisor%20de%20tensi%C3%B3n%20con%20LDR%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/29tck26y)
-
-<p align="center">
-  <img width="750" src="https://github.com/user-attachments/assets/b502db59-0afa-401c-adfd-ed25798317da">
-</p>
-
 ## Efecto de una fuente alterna en una resistencia
 
 Esta simulación muestra el comportamiento de una resistencia conectada a una fuente de tensión alterna.
@@ -103,23 +133,6 @@ Puede observarse que ambas señales están en fase, lo que indica que en una res
 <p align="center">
   <img width="650" src="https://github.com/user-attachments/assets/ada2a48d-8630-460f-8b2f-2246221bbfd8">
 </p>
-
-## Puente de Wheatstone y medición de variaciones de resistencia
-
-El puente de Wheatstone es un circuito clásico utilizado para convertir pequeñas variaciones de resistencia en una señal de tensión diferencial. Se emplea especialmente en aplicaciones que requieren buena inmunidad al ruido (mejor rechazo de interferencias comunes que un divisor de tensión simple) y la posibilidad de ajustar el punto de equilibrio del circuito en torno a una referencia conocida.
-
-El puente está formado por cuatro resistencias dispuestas en una configuración en forma de cuadrado. Cuando el puente se encuentra equilibrado, la diferencia de potencial entre los nodos de salida es nula. Cualquier variación en una de las resistencias, como la producida por un sensor, rompe ese equilibrio y genera una tensión diferencial proporcional al cambio.
-
-La simulación presenta dos circuitos para comparar ambos enfoques. En el circuito de la izquierda se utiliza un divisor de tensión convencional formado por una resistencia fija de 1 kΩ y un sensor PT100 (sensor de temperatura), midiendo la tensión en un único nodo. En el circuito de la derecha se emplea un puente de Wheatstone que incorpora también un PT100, midiendo la tensión diferencial entre dos puntos del puente.
-
-En ambos casos es posible modificar la temperatura percibida por el sensor y observar el voltaje de salida. 
-
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/a24edb1346d4eef530d58777c21113a01268429c/Circuitos/Puente_Wheatstone_vs_Divisor%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2dn5q77z)
-
-<p align="center">
-  <img width="750" src="https://github.com/user-attachments/assets/548ccb17-767f-4eaa-8950-9d9880ef673e">
-</p>
-
 
 ## Aplicación de Kirchhoff a la resolución de mallas
 
