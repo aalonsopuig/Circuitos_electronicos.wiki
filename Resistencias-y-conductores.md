@@ -44,6 +44,8 @@ El notebook contiene:
 - Una solución equivalente mediante fuerza bruta.
 - Comparación de resultados entre ambos métodos.
 
+Puede ejecutarse desde [Google Colab](https://colab.research.google.com/) o desde un IDE tipo [VsCode](https://code.visualstudio.com/).
+
 * [Jupyter Notebook](https://github.com/aalonsopuig/InteligenciaArtificial/tree/eab2bce99db532bd31aee36c6897a4366dd7572e/Evolutivos_Divisor)
 <BR><BR>
 
