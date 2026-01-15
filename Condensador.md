@@ -5,47 +5,63 @@ En esta página veremos algunas simulaciones y desarrollos que complementan el l
 
 ## Carga y descarga condensador 
 
-Simulación de carga y descarga de un condensador, con visualización de voltaje y corriente<br><br>
-![image](https://github.com/aalonsopuig/LTSpice_Circuitos/assets/57196844/c52100f1-2a7b-4efb-939e-0836342b2530)
+Esta simulación muestra el proceso de carga y descarga de un condensador a través de una resistencia, así como la evolución temporal de la tensión y de la corriente.
 
-Un generador de onda cuadrada genera una onda de 1Hz, de modo que cada 500msg está on y carga el condensador y cada 500msg está off y lo descarga a través de la resistencia de 1K. El voltaje en el condensador (curva azul) va aumentando según se carga. A la vez la corriente (línea roja) es alta al principio (condensador descargado) y v disminuyendo según se carga el condensador. En la descarga es el comportamiento opuesto.
+Un generador de onda cuadrada de 1 Hz alimenta el circuito, de modo que cada 500 ms la señal se encuentra en nivel alto y el condensador se carga, y durante los siguientes 500 ms la señal pasa a nivel bajo y el condensador se descarga a través de una resistencia de 1 kΩ.
+<br><br>
+
+<p align="center">
+  <img width="800" src="https://github.com/aalonsopuig/LTSpice_Circuitos/assets/57196844/c52100f1-2a7b-4efb-939e-0836342b2530">
+</p>
+
+Durante la carga, la tensión en el condensador (curva azul) aumenta progresivamente, mientras que la corriente (línea roja) es máxima al inicio, cuando el condensador está descargado, y va disminuyendo a medida que se aproxima a su tensión final. Durante la descarga se observa el comportamiento inverso: la tensión desciende y la corriente cambia de sentido, disminuyendo en valor absoluto con el tiempo.
 
 * [Versión LTSpice](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Carga%20condensador%20%5BLTSpice%5D)
 * [Versión Kicad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Carga%20condensador%20%5BKicad%5D)
 
 A continuación tenemos otra simulación, en este caso con Falstad, en la que podemos variar los valores de frecuencia, capacitancia y resistencia.
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/49ef172a-f262-48fe-ad7a-4cfd6039d470)
-
+<p align="center">
+  <img width="600" src="https://github.com/user-attachments/assets/e65838d9-2e6e-4ec3-beb0-31e2b5b3e68d">
+</p>
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Carga%20condensador%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/2cz8btnb)
+* Video explicativo [AQUÍ](https://www.youtube.com/watch?v=1dRxIJUViVQ)
+<BR><BR>
 
-Disponemos así mismo de un vídeo explicativo del circuito: <br><br>
-[![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/c2d2a1ea-1b96-490e-89f3-1d8d4417a92c)](https://www.youtube.com/watch?v=1dRxIJUViVQ)
 
+## Desfase entre corriente y tensión en un condensador
 
-## Desfase corriente/voltaje en condensador 
+En el circuito RC en serie que se muestra en la simulación, la corriente es común a todos los elementos del circuito. La tensión en la resistencia está en fase con la corriente, mientras que en el condensador la tensión se retrasa respecto a la corriente en 90°, lo que refleja el comportamiento característico de los elementos capacitivos en corriente alterna.
 
-En el circuito RC en serie que se muestra a continuación, la tensión en la resistencia está en fase con la corriente, mientras que en el condensador la tensión se retrasa respecto a la corriente en 90°, lo que refleja el comportamiento típico de los elementos capacitivos en corriente alterna. Esto provoca un desfase general en el circuito, donde la corriente adelanta a la tensión de la fuente en un ángulo determinado por la relación entre la resistencia y la reactancia capacitiva.
+Como consecuencia, aparece un desfase global entre la tensión de la fuente y la corriente del circuito, en el que la corriente adelanta a la tensión un ángulo que depende de la relación entre la resistencia y la reactancia capacitiva del condensador.
 
-![image](https://github.com/user-attachments/assets/35674947-0c7d-4943-b106-1fd09ad70952)
+<p align="center">
+  <img width="600" src="https://github.com/user-attachments/assets/35674947-0c7d-4943-b106-1fd09ad70952">
+</p>
 
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/RC%20desfases%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/27oadmsk)
 
-Puede reproducirse el experimento en laboratorio conectando el circuito a un osciloscopio de doble canal, asegurando que la toma de masa de ambas sondas se conecta al mismo punto y la señal de voltaje correspondiente a la resistencia, se configura invertida en el osciloscopio. Esto muestra el desfase entre las tensiones de resistencia y condensador. Puesto que la tensión de resistencia está en fase con la de corriente, se puede deducir el desfase entre tensión y corriente en el condensador.
+Este comportamiento puede reproducirse en laboratorio conectando el circuito a un osciloscopio de doble canal. Es importante que la toma de masa de ambas sondas se conecte al mismo punto del circuito y que la señal de tensión correspondiente a la resistencia se configure invertida en el osciloscopio. De este modo se visualiza directamente el desfase entre las tensiones en la resistencia y en el condensador. Dado que la tensión en la resistencia está en fase con la corriente, puede deducirse a partir de esta medida el desfase entre la corriente y la tensión en el condensador.
 
-![image](https://github.com/user-attachments/assets/902a49f8-95c7-4ae4-9012-197c7da80ae8)
+<p align="center">
+  <img width="300" src="https://github.com/user-attachments/assets/902a49f8-95c7-4ae4-9012-197c7da80ae8">
+</p>
 
 
-## Comportamiento de un condensador de acoplo y desacoplo
+## Comportamiento de un condensador de acoplo y de desacoplo
 
-Esta simulación muestra el comportamiento de un condensador de acoplo, en la que puede verse cómo elimina la componente continua (offset) de una señal. Así mismo se muestra el efecto en la señal con un condensador de desacoplo, en el que se permite el paso de la componente continua, pero se atenúa la componente alterna (en este caso una fuente de ruido).
+Esta simulación muestra el comportamiento de un condensador de acoplo y de un condensador de desacoplo en un circuito.
+
+En el caso del condensador de acoplo, puede observarse cómo se elimina la componente continua de una señal, permitiendo únicamente el paso de la componente alterna. Este tipo de configuración se utiliza habitualmente para aislar etapas de continua sin afectar a la señal útil.
+
+Asimismo, se muestra el efecto de un condensador de desacoplo, que permite el paso de la componente continua hacia la carga mientras atenúa la componente alterna superpuesta, representada en este caso como una fuente de ruido. Este uso es habitual para estabilizar tensiones de alimentación y reducir perturbaciones no deseadas.
 
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Condensador%20acoplo%20desacoplo%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/225uxlk6)
 
 <p align="center">
-  <img width="550" src="https://github.com/user-attachments/assets/1089ff5c-43c3-4917-ad8c-5d90cb477516">
+  <img width="550" src="https://github.com/user-attachments/assets/9afcc477-f37a-4bc7-9c89-63248da4b905">
 </p>
 
 
