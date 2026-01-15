@@ -126,7 +126,6 @@ Además, la corriente que atraviesa el cable puede superar la corriente máxima 
 <p align="center">
   <img width="450" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/2e5e3df5-a0dc-4aae-b41e-f4647fdeb8d0">
 </p>
-<BR><BR>
 
 ## Efecto de una fuente alterna en una resistencia
 
