@@ -65,15 +65,20 @@ Asimismo, se muestra el efecto de un condensador de desacoplo, que permite el pa
 </p>
 
 
-## Comportamiento en frecuencia y fase de un condensador de acoplo 
+## Filtro paso alto RC: comportamiento en frecuencia y fase 
 
-Simulación de comportamiento en frecuencia y fase de condensador de acoplo, mostrando el efecto de filtro de paso alto (eliminando por tanto componente continua) y que el desfase entre la señal antes y después del condensador es variable en función de la frecuencia.<br><br>
-![image](https://github.com/user-attachments/assets/b460a28b-68e7-4010-8c23-8249c8fc0ebe)
-<br>
-En las curvas de arriba se muestra el comportamiento en el dominio de la frecuencia entre 1Hz y 10KHz.<br> 
-La línea verde muestra el efecto de filtro paso alto.<br>
-La línea azul muestra la fase de la señal de entrada (Vin), que permanece constante.<br>
-La línea morada muestra el desfase de la salida (Vout) respecto de la entrada (Vin), que como puede verse varía con la frecuencia, de -90 a 0 grados
+Esta simulación muestra la respuesta en frecuencia y en fase de un filtro paso alto RC, formado por una resistencia y un condensador en serie, con la salida tomada sobre la resistencia.
+<br><br>
+
+<p align="center">
+  <img width="800" src="https://github.com/user-attachments/assets/b460a28b-68e7-4010-8c23-8249c8fc0ebe">
+</p>
+
+En la parte superior se representan las curvas en el dominio de la frecuencia para un barrido comprendido entre 1 Hz y 10 kHz. La curva de ganancia, representada en color verde, muestra el comportamiento típico de un filtro paso alto, en el que las bajas frecuencias se atenúan y las frecuencias altas se transmiten con una ganancia aproximadamente constante. Este comportamiento implica la eliminación de la componente continua de la señal.
+
+La curva de fase de la señal de entrada (Vin), representada en color azul, permanece constante a lo largo de todo el barrido de frecuencia. La curva de fase de la señal de salida (Vout), representada en color morado, muestra el desfase introducido por el filtro. A bajas frecuencias, la salida presenta un desfase cercano a −90°, mientras que a altas frecuencias el desfase tiende a 0°. En la frecuencia de corte, el desfase toma un valor intermedio.
+
+La simulación permite relacionar de forma visual el comportamiento en amplitud y fase del filtro con su estructura RC, sentando las bases para el estudio de filtros pasivos en el dominio de la frecuencia.
 <br> 
 
 * [Versión Kicad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Condensador%20en%20AC%20%5BKicad%5D)
