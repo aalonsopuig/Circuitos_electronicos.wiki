@@ -110,14 +110,18 @@ Esta simulación permite analizar la caída de tensión que se produce en un cab
 El circuito está formado por una fuente de tensión ajustable, con un voltímetro conectado en paralelo para medir la tensión de alimentación. El cable se modela mediante dos resistencias ajustables que representan el conductor de ida y el de vuelta. Al otro extremo del cable se conecta un motor de corriente continua, con un voltímetro en paralelo que permite medir la tensión que realmente llega a la carga. La simulación muestra también la corriente que circula por el cable.
 
 <p align="center">
-  <img width="650" src="https://github.com/user-attachments/assets/0fdf7ac8-fa7c-4090-ac4b-60b42817773b">
+  <img width="800" src="https://github.com/user-attachments/assets/0fdf7ac8-fa7c-4090-ac4b-60b42817773b">
 </p>
 
-En la simulación se considera un cable AWG24 con una longitud de 40 metros por conductor. Dado que este calibre presenta una resistencia aproximada de 8,7 Ω por cada 100 m, la resistencia total del cable (ida y vuelta, 80 m) es de aproximadamente 7 Ω, repartida entre ambos conductores.
-
-Esta resistencia provoca una caída de tensión elevada cuando circula corriente hacia la carga. Además, la corriente que atraviesa el cable puede superar la corriente máxima recomendada para este calibre, del orden de 0,577 A, lo que puede dar lugar a sobrecalentamiento y posibles daños. La simulación pone de manifiesto la importancia de seleccionar correctamente la sección del cable en función de la distancia y de la corriente requerida por la carga.
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Caida%20de%20tensi%C3%B3n%20en%20cable%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/25d5flua)
+
+En la simulación se considera un cable AWG24 con una longitud de 40 metros por conductor. Dado que este calibre presenta una resistencia aproximada de 8,7 Ω por cada 100 m, la resistencia total del cable (ida y vuelta, 80 m) es de aproximadamente 7 Ω, repartida entre ambos conductores. Esta resistencia provoca una caída de tensión elevada cuando circula corriente hacia la carga. 
+
+La tabla incluida a continuación muestra la relación entre los distintos calibres AWG, el diámetro del conductor, la corriente máxima recomendada y la resistencia por unidad de longitud, lo que permite seleccionar el calibre adecuado en función de la corriente y de la distancia de alimentación.
+
+Además, la corriente que atraviesa el cable puede superar la corriente máxima recomendada para este calibre, del orden de 0,577 A, lo que puede dar lugar a sobrecalentamiento y posibles daños. La simulación pone de manifiesto la importancia de seleccionar correctamente la sección del cable en función de la distancia y de la corriente requerida por la carga.
+
 
 <p align="center">
   <img width="450" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/2e5e3df5-a0dc-4aae-b41e-f4647fdeb8d0">
@@ -140,7 +144,11 @@ Puede observarse que ambas señales están en fase, lo que indica que en una res
 
 ## Aplicación de Kirchhoff a la resolución de mallas
 
-Disponemos de una simulación realizada con Falstad de un circuito con dos mallas. El circuito se muestra con la resolución de estas por teoremas de Kirchhoff para obtener las corrientes de mallas (I1, I2, e I3)
+La resolución de mallas mediante las leyes de Kirchhoff es un método sistemático para analizar circuitos eléctricos complejos, basado en la aplicación de la ley de tensiones a cada lazo cerrado del circuito con el objetivo de calcular las corrientes que circulan por él.
+
+Disponemos de una simulación realizada con Falstad de un circuito con dos mallas. El circuito se muestra junto con la resolución de las ecuaciones obtenidas aplicando las leyes de Kirchhoff, lo que permite calcular las corrientes de malla (I1, I2 e I3).
+
+La simulación facilita la comprensión del procedimiento de planteamiento y resolución de mallas, así como la interpretación de las corrientes resultantes en cada rama del circuito.
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Mallas%20Kirchhoff%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/28uuqujt)
 
