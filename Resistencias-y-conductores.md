@@ -105,17 +105,19 @@ En ambos casos es posible modificar la temperatura percibida por el sensor y obs
 
 ## Caída de tensión en cable
 
-Con el fin de ver el impacto de utilizar largos cables, esta simulación permite visualizar la caída de tensión que se produce en un cable al alimentar un motor DC que pide una corriente de unos pocos amperios. 
+Esta simulación permite analizar la caída de tensión que se produce en un cable de alimentación al suministrar corriente a una carga situada a cierta distancia, como un motor de corriente continua.
+
+El circuito está formado por una fuente de tensión ajustable, con un voltímetro conectado en paralelo para medir la tensión de alimentación. El cable se modela mediante dos resistencias ajustables que representan el conductor de ida y el de vuelta. Al otro extremo del cable se conecta un motor de corriente continua, con un voltímetro en paralelo que permite medir la tensión que realmente llega a la carga. La simulación muestra también la corriente que circula por el cable.
 
 <p align="center">
-  <img width="650" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/8e1562ed-479c-4524-8472-213212cd5d0b">
+  <img width="650" src="https://github.com/user-attachments/assets/0fdf7ac8-fa7c-4090-ac4b-60b42817773b">
 </p>
 
-Las resistencias del cable de ida y vuelta debieran configurarse iguales. Para entender la resistencia adecuada del cable se puede utilizar una tabla de cables AWG en la que relacione la sección y longitud del cable con su resistencia (ver abajo).<br>
-Para la simulación estamos considerando un cable AWG24 de 40 metros. Como puede verse la caída de tensión en muy grande y la corriente es alta para la especificación del cable, por lo que podríamos sobrecalentarlo y dañarlo.
+En la simulación se considera un cable AWG24 con una longitud de 40 metros por conductor. Dado que este calibre presenta una resistencia aproximada de 8,7 Ω por cada 100 m, la resistencia total del cable (ida y vuelta, 80 m) es de aproximadamente 7 Ω, repartida entre ambos conductores.
 
+Esta resistencia provoca una caída de tensión elevada cuando circula corriente hacia la carga. Además, la corriente que atraviesa el cable puede superar la corriente máxima recomendada para este calibre, del orden de 0,577 A, lo que puede dar lugar a sobrecalentamiento y posibles daños. La simulación pone de manifiesto la importancia de seleccionar correctamente la sección del cable en función de la distancia y de la corriente requerida por la carga.
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Caida%20de%20tensi%C3%B3n%20en%20cable%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/27sxeuwt)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Caida%20de%20tensi%C3%B3n%20en%20cable%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/25d5flua)
 
 <p align="center">
   <img width="450" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/2e5e3df5-a0dc-4aae-b41e-f4647fdeb8d0">
