@@ -20,7 +20,8 @@ Las gráficas de tensión y corriente permiten visualizar este comportamiento ca
 </p>
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Carga%20bobina%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/24ntdwwu)
-<BR>
+<BR><BR>
+
 ## Desfase entre corriente y tensión en una bobina
 
 Esta simulación compara el comportamiento de una bobina y de una resistencia cuando se alimentan con una fuente de tensión alterna, mostrando las relaciones de fase entre la tensión y la corriente en cada caso.
