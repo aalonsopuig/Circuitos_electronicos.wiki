@@ -1,8 +1,18 @@
-# Función como diodo de flyback
+## Relé con transistor y diodo de flyback
 
-Simulación del comportamiento de un relé, activado por un transistor. El diodo de flyback asegura que las sobretensiones producidas por el bobinado del relé en el momento del corte generado por el transistor, no afecten a este, asegurando un camino de vuelta adecuado.
+Un relé es un dispositivo electromecánico que permite controlar una carga eléctrica mediante el accionamiento de un electroimán. Este electroimán está formado por una bobina que, al ser alimentada, genera un campo magnético capaz de mover un conjunto de contactos mecánicos.
 
-[Enlace](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Bobinados-y-cargas-inductivas#rel%C3%A9-con-transistor-y-diodo-de-flyback)
+Esta simulación muestra el funcionamiento de un relé accionado mediante un transistor, una configuración habitual cuando se controla una carga inductiva desde una señal digital, como la procedente de un microcontrolador.
+
+El interruptor simula la señal de control que activa o desactiva el transistor, permitiendo el paso de corriente por el bobinado del relé. Cuando el transistor conduce, el relé se energiza y conmuta sus contactos. Al cortar la conducción, el bobinado del relé tiende a mantener la corriente, generando una sobretensión elevada.
+
+El diodo de flyback proporciona un camino de circulación para esa corriente en el momento del corte, limitando la sobretensión generada por la bobina y protegiendo al transistor de posibles daños. La simulación permite visualizar la importancia del diodo de protección en circuitos que incorporan cargas inductivas.
+
+![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/96c89a05-f788-4a7f-976a-f1882242818a)
+
+
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Rele%20con%20transistor%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/2yctekme)
+* Short de vídeo explicativo [AQUÍ](https://youtube.com/shorts/NVGFrNJNJF4?si=u71XH7yapiSMj_4W)
 
 
 ***
