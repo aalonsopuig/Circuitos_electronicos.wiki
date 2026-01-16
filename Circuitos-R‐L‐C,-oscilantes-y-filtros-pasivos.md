@@ -125,5 +125,5 @@ La simulación facilita la comprensión del comportamiento resonante de los circ
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Oscilador%20LC%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/yrbku3sq)
 
 <p align="center">
-  <img width="600" src="https://github.com/user-attachments/assets/6474981b-0ab9-4a61-a534-d9c67880887e">
+  <img width="550" src="https://github.com/user-attachments/assets/6474981b-0ab9-4a61-a534-d9c67880887e">
 </p>
