@@ -5,12 +5,15 @@ En esta página veremos algunas simulaciones y desarrollos que complementan el l
 
 ## Circuito R-L-C
 
-Simulación que muestra el desfase en voltaje de un circuito serie RLC ante una tensión alterna. <br>
-- V(a,b) que es el voltaje de R1 está en fase, <br>
-- V(b,c) que es el voltaje de L1 se adelanta 90 grados y <br>
-- V(c), que es el voltaje de C1 se atrasa 90 grados.
+Esta simulación muestra el comportamiento de un circuito RLC en serie alimentado por una fuente de tensión alterna, poniendo de manifiesto el desfase entre las tensiones en cada uno de sus elementos.
 
-![image](https://github.com/aalonsopuig/LTSpice_Circuitos/assets/57196844/15cd5a1b-963c-4252-a2b2-0031f767f1cf)
+La tensión en la resistencia R1, V(a,b), se encuentra en fase con la corriente del circuito. La tensión en la bobina L1, V(b,c), se adelanta 90° respecto a la corriente, reflejando el comportamiento inductivo. Por su parte, la tensión en el condensador C1, V(c), se retrasa 90° respecto a la corriente, mostrando el comportamiento característico de los elementos capacitivos.
+
+La simulación permite visualizar cómo, aun circulando la misma corriente por todos los elementos al estar conectados en serie, las tensiones presentan distintos desfases en función de la naturaleza resistiva, inductiva o capacitiva de cada componente.
+
+<p align="center">
+  <img width="800" src="https://github.com/aalonsopuig/LTSpice_Circuitos/assets/57196844/15cd5a1b-963c-4252-a2b2-0031f767f1cf">
+</p>
 <br>
 
 * [Versión LTSpice](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/RLC%20%5BLTSpice%5D)
