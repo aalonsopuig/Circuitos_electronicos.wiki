@@ -13,9 +13,24 @@ Cuando la alimentación se interrumpe, la bobina tiende a mantener la corriente 
 
 Las gráficas de tensión y corriente permiten visualizar este comportamiento característico de los elementos inductivos en el dominio del tiempo.
 <br><br>
-![image](https://github.com/aalonsopuig/LTSpice_Circuitos/assets/57196844/f9e3ef71-b78a-4d5d-a46c-4605737df9c4)
+
+<p align="center">
+  <img width="800" src="https://github.com/aalonsopuig/LTSpice_Circuitos/assets/57196844/f9e3ef71-b78a-4d5d-a46c-4605737df9c4">
+</p>
 
 * [Versión LTSpice](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Carga%20bobina%20%5BLTSpice%5D)
+
+A continuación tenemos otra simulación, en este caso con Falstad, en la que podemos variar los valores de inductancia, resistencia y cargar a voluntad con un interruptor.
+
+<p align="center">
+  <img width="600" src="https://github.com/user-attachments/assets/caf81c13-2428-4b82-9cca-f244a4ae79e7">
+</p>
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Carga%20bobina%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/24ntdwwu)
+
+<p align="center">
+  <img width="800" src="https://github.com/user-attachments/assets/7e5c02cf-681a-4b42-bf6a-468fd88f3bf3">
+</p>
 
 
 ## Relé con transistor y diodo de flyback
