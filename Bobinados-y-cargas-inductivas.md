@@ -28,10 +28,6 @@ A continuación tenemos otra simulación, en este caso con Falstad, en la que po
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Carga%20bobina%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/24ntdwwu)
 
-<p align="center">
-  <img width="800" src="https://github.com/user-attachments/assets/7e5c02cf-681a-4b42-bf6a-468fd88f3bf3">
-</p>
-
 
 ## Relé con transistor y diodo de flyback
 
