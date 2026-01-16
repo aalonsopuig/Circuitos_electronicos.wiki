@@ -34,6 +34,21 @@ La simulación permite observar cómo la señal alterna de entrada se transforma
 * Video corto explicativo [AQUÍ](https://youtube.com/shorts/LWSc08TTnlQ?feature=share)
 <BR><BR>
 
+## Diodo de flyback en una carga inductiva
+
+Esta simulación muestra el uso de un diodo de flyback para proteger un circuito cuando se alimenta una carga inductiva, como una bobina, mediante un interruptor.
+
+Al cerrar el interruptor, la corriente circula por la bobina y se establece un campo magnético en su interior. Cuando el interruptor se abre y se interrumpe la alimentación, la bobina tiende a mantener la corriente que circulaba por ella, generando una tensión elevada de polaridad opuesta.
+
+El diodo de flyback proporciona un camino de descarga para esa corriente en el momento del corte, permitiendo que la energía almacenada en el campo magnético se disipe de forma controlada a través de la bobina y del propio diodo. La simulación permite observar cómo el diodo limita la sobretensión generada y evita picos de tensión elevados en el circuito.
+
+<p align="center">
+  <img width="500" src="https://github.com/user-attachments/assets/b4d5a644-2ae2-4879-a4dd-df4184eb16ba">
+</p>
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Diodo_flyback%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/23fdg9lm)
+<BR><BR>
+
 ## Relé con transistor y diodo de flyback
 
 Un relé es un dispositivo electromecánico que permite controlar una carga eléctrica mediante el accionamiento de un electroimán. Este electroimán está formado por una bobina que, al ser alimentada, genera un campo magnético capaz de mover un conjunto de contactos mecánicos.
