@@ -41,7 +41,9 @@ La simulación permite observar de forma visual la diferencia fundamental entre 
 
 ## Funcionamiento de un relé
 
-Esta simulación muestra el funcionamiento básico de un relé accionado mediante un interruptor conectado a una fuente de 5 V.
+Un relé es un dispositivo electromecánico que permite controlar una carga eléctrica mediante el accionamiento de un electroimán. Este electroimán está formado por una bobina que, al ser alimentada, genera un campo magnético capaz de mover un conjunto de contactos mecánicos.
+
+Esta simulación muestra el funcionamiento básico de un relé accionado mediante un interruptor conectado a una fuente DC.
 
 Al cerrar el interruptor, la corriente circula por la bobina del relé, generando un campo magnético que acciona el mecanismo interno y conmuta los contactos. Estos contactos permiten alimentar una bombilla conectada a una fuente de 220 V rms, ilustrando el uso del relé como elemento de control y aislamiento entre un circuito de baja tensión y una carga de mayor tensión.
 
