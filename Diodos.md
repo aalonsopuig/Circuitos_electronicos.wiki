@@ -1,3 +1,39 @@
+Un diodo es un componente semiconductor que permite el paso de corriente en un único sentido y la bloquea en el sentido contrario. Este comportamiento no lineal lo convierte en un elemento fundamental para funciones como la rectificación, la protección frente a polaridades incorrectas, la limitación de tensiones y el tratamiento básico de señales en numerosos circuitos electrónicos.
+<BR><BR>
+En esta página veremos algunas simulaciones y desarrollos que complementan el libro [Electrónica Analógica y Digital](https://github.com/aalonsopuig/Circuitos_electronicos/wiki)
+<BR><BR>
+
+## Rectificación de media onda
+
+Esta simulación muestra el funcionamiento de un rectificador de media onda mediante un diodo y una resistencia de carga.
+
+Se representan las gráficas en el dominio del tiempo de la tensión y la corriente tanto en la fuente alterna como en la resistencia de carga. Durante los semiciclos en los que el diodo está polarizado directamente, la corriente circula y aparece tensión en la carga. En los semiciclos opuestos, el diodo queda polarizado inversamente, bloqueando el paso de corriente y anulando la tensión en la resistencia.
+
+La simulación permite observar cómo la señal alterna de entrada se transforma en una señal pulsante de una sola polaridad en la carga, así como la relación entre tensión y corriente en cada punto del circuito durante el proceso de rectificación.
+
+<p align="center">
+  <img width="600" src="https://github.com/user-attachments/assets/7fe81858-6d9c-4c79-8bb0-02bd7104157d">
+</p>
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Rectificacion_media_onda%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2a4k2x3s)
+<BR><BR>
+
+## Puente de Graetz (rectificación de onda completa)
+
+El puente de Graetz, o puente rectificador de diodos, permite realizar una rectificación de onda completa a partir de una señal de tensión alterna.
+
+En esta simulación se visualizan las corrientes que circulan a través de los distintos diodos del puente, así como las señales de tensión y de corriente antes y después del proceso de rectificación. Durante cada semiciclo de la señal de entrada, un par de diodos conduce mientras el otro permanece bloqueado, de modo que la corriente en la carga mantiene siempre el mismo sentido.
+
+La simulación permite observar cómo la señal alterna de entrada se transforma en una señal pulsante de doble alternancia en la carga, así como el reparto de corrientes en los diodos que componen el puente.
+
+<p align="center">
+  <img width="500" src="https://github.com/user-attachments/assets/b6b36623-0c82-4dd1-a053-97b497f91055">
+</p>
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Puente%20de%20Graetz%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ysurfng6)
+* Video corto explicativo [AQUÍ](https://youtube.com/shorts/LWSc08TTnlQ?feature=share)
+<BR><BR>
+
 ## Relé con transistor y diodo de flyback
 
 Un relé es un dispositivo electromecánico que permite controlar una carga eléctrica mediante el accionamiento de un electroimán. Este electroimán está formado por una bobina que, al ser alimentada, genera un campo magnético capaz de mover un conjunto de contactos mecánicos.
@@ -13,10 +49,9 @@ El diodo de flyback proporciona un camino de circulación para esa corriente en 
 
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Rele%20con%20transistor%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/2yctekme)
 * Short de vídeo explicativo [AQUÍ](https://youtube.com/shorts/NVGFrNJNJF4?si=u71XH7yapiSMj_4W)
+<BR><BR>
 
-
-***
-# Regulación con zener
+## Regulación con zener
 
 El zener permite fijar una tensión (tensión zener) entre sus extremos, permitiendo recortar tensiones más altas o poco estables. Para ello el zener requiere una resistencia entre la alimentación y el propio zener que le permita quemar la energía sobrante tras el recorte. 
 
@@ -35,24 +70,9 @@ Otra opción es utilizar un zener con un transistor en modo seguidor de tensión
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Regulaci%C3%B3n%20con%20zener%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ynw95syf)
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/d35031b1-9d2f-4071-afd8-29c78b9a2942)
+<BR><BR>
 
-
-***
-
-# Puente de Graetz
-
-El puente de Graetz o puente de diodos rectificadores permite hacer una rectificación de onda completa. La siguiente simulación permite visualizar las corrientes a través de los diferentes diodos, así como la señal antes y después del puente, tanto en tensión como en corriente.
-
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Puente%20de%20Graetz%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ysurfng6)
-* Video corto explicativo [AQUÍ](https://youtube.com/shorts/LWSc08TTnlQ?feature=share)
-
-
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/1fdfe895-bcac-4385-9c79-3c0919af6fa4)
-
-
-***
-
-# Clamper positivo
+## Clamper positivo
 
 El clamper positivo es un circuito que permite "desplazar" una señal con valores negativos y positivos al lado positivo. El condensador se carga con un tensión que se suma en siguientes ciclos a la señal de entrada para conseguir desplazar la tensión en la salida sin perder la forma de la señal.
 Los valores de condensador y resistencia son importante para asegurar que el condensador no se descarga demasiado pronto alterando la forma de la señal. Como regla general, cuanto mayor el valor del condensador y resistencia mejor. La salida podría alimentar un circuito de alta impedancia, como un conversor A/D, un opamp, un MOSFET,...
@@ -69,10 +89,9 @@ Este tipo de circuito se utiliza entre otras cosas para:
 * **Aplicaciones de Sensores y ADC** (Convertidores Analógico a Digital): En algunos casos, las señales de sensores pueden necesitar ser desplazadas hacia arriba para ser correctamente leídas por un ADC.
 
 * **Circuitos de Protección**: En ciertos contextos, los clamper positivos pueden ser usados para prevenir que voltajes negativos dañen componentes sensibles.
+<BR><BR>
 
-***
-
-# Diodos clamp de protección
+## Diodos clamp de protección
 
 Es habitual utilizar diodos Schottky de bajo Vf para asegurar que una señal no excede los límites de entrada de un dispositivo. Por ejemplo, si se utilizan conversores analógicos-digitales (ADC) que tengan un rango de 0 a 5v, su rango máximo absoluto es de -0.5 a 5.5v. Con dos diodos de este tipo se eliminaría el riesgo de que una sobretensión o una señal de amplitud superior pueda dañar el dispositivo.
 
@@ -88,10 +107,9 @@ Otra opción es sustituir el clamp superior por un zener del valor que queremos 
 
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/e80787d8-2669-45c2-9381-75a97a4300e0)
+<BR><BR>
 
-***
-
-# Clipping con zener
+## Clipping con zener
 
 Una combinación de dos diodos zener enfrentados permiten hacer un clipping (recorte) en valores positivos y negativos en el valor de aproximadamente Vz + Vf, dependiendo del valor de R y del voltaje de la señal de entrada.  
 
