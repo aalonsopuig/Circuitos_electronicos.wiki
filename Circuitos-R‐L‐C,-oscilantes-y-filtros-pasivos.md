@@ -1,4 +1,9 @@
-# Circuito R-L-C
+Los circuitos R-L-C combinan resistencias, bobinas y condensadores para dar lugar a comportamientos eléctricos dependientes de la frecuencia y del régimen de funcionamiento. A partir de estas combinaciones surgen fenómenos como la resonancia, la selección de frecuencia y el filtrado pasivo, que constituyen la base de numerosos sistemas electrónicos, desde circuitos de señal y audio hasta aplicaciones de radiofrecuencia y potencia.
+<BR><BR>
+En esta página veremos algunas simulaciones y desarrollos que complementan el libro [Electrónica Analógica y Digital](https://github.com/aalonsopuig/Circuitos_electronicos/wiki)
+<BR><BR>
+
+## Circuito R-L-C
 
 Simulación que muestra el desfase en voltaje de un circuito serie RLC ante una tensión alterna. <br>
 - V(a,b) que es el voltaje de R1 está en fase, <br>
@@ -11,8 +16,8 @@ Simulación que muestra el desfase en voltaje de un circuito serie RLC ante una 
 * [Versión LTSpice](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/RLC%20%5BLTSpice%5D)
 * [Fichero Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/RLC%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ymg7v97l)
 
+<BR><BR>
 
-***
 ## Filtro paso alto RC: comportamiento en frecuencia y fase 
 
 Esta simulación muestra la respuesta en frecuencia y en fase de un filtro paso alto RC, formado por una resistencia y un condensador en serie, con la salida tomada sobre la resistencia.
@@ -30,8 +35,9 @@ La simulación permite relacionar de forma visual el comportamiento en amplitud 
 <br> 
 
 * [Versión Kicad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Condensador%20en%20AC%20%5BKicad%5D)
+<BR><BR>
 
-# Filtro RC paso bajo
+## Filtro RC paso bajo
 
 Simulación del efecto en frecuencia de un filtro paso bajo, que permite pasar bajas frecuencias y atenúa altas frecuencias. En este caso disponemos de un filtro cuya frecuencia de corte es 15,915kHz, que es donde se produce una atenuación de 3dB. La gráfica azul muestra la relación en dB entre la señal de entrada y la de salida, mientras que la gráfica en azul clarito (punteado) muestra el desfase de la señal de salida respecto de la de entrada.
 
@@ -51,11 +57,9 @@ En la siguiente simulación mostramos una señal original sobre la que se suma u
 <BR>
 
 ![image](https://github.com/user-attachments/assets/ebb4ea8a-7686-41d6-9d31-a8b654247ea2)
+<BR><BR>
 
-
-
-***
-# Filtro RL paso alto
+## Filtro RL paso alto
 
 Simulación del efecto en frecuencia de un filtro paso alto, que permite pasar altas frecuencias y atenúa bajas frecuencias. En este caso disponemos de un filtro cuya frecuencia de corte es 350Hz, que es donde se produce una atenuación de 3dB. En la simulación es posible variar la frecuencia del generador de señal senoidal para comparar la amplitud a la salida con la de entrada al variar la frecuencia de esta.
 
@@ -66,10 +70,9 @@ Simulación del efecto en frecuencia de un filtro paso alto, que permite pasar a
 
 ![image](https://github.com/user-attachments/assets/f9376783-2ef8-4af0-a7bc-f6f0358436ce)
 
+<BR><BR>
 
-
-***
-# Filtro RC paso banda
+## Filtro RC paso banda
 
 Simulación del efecto en frecuencia de un filtro RC paso banda, que permite pasar una banda entre dos frecuencias de corte y atenúa las frecuencias que están fuera de esta banda. Este filtro está formado por un filtro paso alto de 9,94kHz de frecuencia de corte en serie con un filtro paso bajo de 795,775KHz de frecuencia de corte. La gráfica azul muestra la relación en dB entre la señal de entrada y la de salida, mientras que la gráfica en azul clarito (punteado) muestra el desfase de la señal de salida respecto de la de entrada.
 
@@ -79,10 +82,9 @@ Simulación del efecto en frecuencia de un filtro RC paso banda, que permite pas
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RC%20paso%20banda%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2c5gync7)
 
 ![image](https://github.com/user-attachments/assets/5f8756fb-9267-489a-95a3-45f7471f3c03)
+<BR><BR>
 
-
-***
-# Oscilador paralelo LC
+## Oscilador paralelo LC
 En este tipo de osciladores o circuitos resonantes ocurre que cuando la frecuencia del generador es la misma que la de resonancia, L y C se anulan, comportándose como si tuviesen una impedancia infinita (ideal).
 
 La simulación siguiente permite alterar la frecuencia del generador así como el valor del condensador, viéndose en la gráfica de correinte que hay junto al generador que al acercarse a la frecuencia de resonancia, la corriente pasa a ser prácticamente nula, porque el circuito presenta una impedancia muy alta.
