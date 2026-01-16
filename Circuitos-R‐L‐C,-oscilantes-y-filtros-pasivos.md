@@ -22,7 +22,7 @@ La simulación permite visualizar cómo, aun circulando la misma corriente por t
 
 <BR><BR>
 
-## Filtro RC paso bajo: filtrado de ruido de alta frecuencia
+## Filtro RC paso bajo: Filtrado de ruido de alta frecuencia
 
 En esta simulación se muestra el uso de un filtro RC paso bajo para atenuar el ruido de alta frecuencia presente en una señal.
 
@@ -31,7 +31,7 @@ La señal de entrada está formada por una señal original a la que se le suma u
 A la salida del filtro puede observarse el efecto del filtrado, donde la componente de alta frecuencia se atenúa mientras se conserva la forma general de la señal original. El filtro utilizado presenta una frecuencia de corte de 15,915 kHz, a partir de la cual la atenuación del ruido se hace significativa.
 
 <p align="center">
-  <img width="900" src="https://github.com/user-attachments/assets/63912fc0-f800-4df7-b34c-be268884ec8e">
+  <img width="750" src="https://github.com/user-attachments/assets/63912fc0-f800-4df7-b34c-be268884ec8e">
 </p>
 
 
