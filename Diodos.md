@@ -58,7 +58,9 @@ Para que el diodo Zener funcione correctamente es necesaria una resistencia en s
 
 ### Regulación solo con Zener
 
-En esta simulación se utiliza únicamente un diodo Zener para obtener una tensión estabilizada de 12 V. Es posible variar el voltaje de la fuente y el valor de la carga conectada a la salida, observando cómo la tensión se mantiene aproximadamente constante dentro de los límites de funcionamiento del Zener.
+En esta simulación se utiliza únicamente un diodo Zener para obtener una tensión estabilizada de 12 V. Es posible variar el voltaje de la fuente y el valor de la carga conectada a la salida, observando cómo la tensión se mantiene aproximadamente constante dentro de los límites de funcionamiento del Zener.En esta simulación se utiliza únicamente un diodo Zener para obtener una tensión estabilizada. El Zener empleado presenta una tensión Zener (Vf) de 12,1 V, por lo que la tensión de salida se sitúa aproximadamente en ese valor. Es posible variar el voltaje de la fuente y el valor de la carga conectada a la salida, observando cómo la tensión se mantiene próxima a la tensión Zener dentro de los límites de funcionamiento del circuito.
+
+En este tipo de regulación, la corriente disponible para la carga suele estar limitada a valores del orden de decenas de miliamperios, dependiendo del modelo de Zener y valor de resistencia.
 
 <p align="center">
   <img width="400" src="https://github.com/user-attachments/assets/db02b944-2520-4013-b031-b64cdbecb17b">
@@ -69,15 +71,19 @@ En esta simulación se utiliza únicamente un diodo Zener para obtener una tensi
 
 ### Regulación con Zener y transistor
 
-En esta segunda simulación se emplea un diodo Zener junto con un transistor configurado como seguidor de tensión. En esta disposición, el Zener fija la tensión de referencia y el transistor permite suministrar una corriente mayor a la carga, reduciendo el esfuerzo sobre el diodo Zener.
+En esta segunda simulación se emplea un diodo Zener junto con un transistor configurado como seguidor de tensión. El Zener utilizado tiene una tensión Zener (Vf) de 5,6 V, que actúa como referencia.
+
+La tensión de salida es aproximadamente igual a la tensión del Zener menos la caída base-emisor del transistor. En este caso, al restar una caída típica de unos 0,7 V, la tensión de salida resulta de aproximadamente 4,9 V.
+
+En esta configuración, el transistor se encarga de suministrar la corriente a la carga, permitiendo entregar corrientes considerablemente mayores, del orden de cientos de miliamperios o incluso algunos amperios, dependiendo del transistor empleado.
 
 <p align="center">
-  <img width="400" src="https://github.com/user-attachments/assets/68dff2c9-7dd3-462b-b2ee-a90373027c89">
+  <img width="600" src="https://github.com/user-attachments/assets/68dff2c9-7dd3-462b-b2ee-a90373027c89">
 </p>
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Regulaci%C3%B3n%20con%20zener%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ynw95syf)
 
-La comparación entre ambas simulaciones permite apreciar las ventajas y limitaciones de la regulación simple con Zener frente a la regulación asistida por transistor.
+La comparación entre ambas simulaciones permite apreciar las diferencias entre la regulación simple con Zener y la regulación asistida por transistor, tanto en capacidad de corriente como en nivel de tensión de salida.
 <BR><BR>
 
 ## Clamper positivo
