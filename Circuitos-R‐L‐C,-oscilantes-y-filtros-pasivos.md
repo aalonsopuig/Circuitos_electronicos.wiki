@@ -22,6 +22,24 @@ La simulación permite visualizar cómo, aun circulando la misma corriente por t
 
 <BR><BR>
 
+## Filtro RC paso bajo: filtrado de ruido de alta frecuencia
+
+En esta simulación se muestra el uso de un filtro RC paso bajo para atenuar el ruido de alta frecuencia presente en una señal.
+
+La señal de entrada está formada por una señal original a la que se le suma una señal de ruido externo de alta frecuencia, cuyo valor puede modificarse. Esta señal compuesta se aplica a la entrada del filtro y constituye la señal a filtrar.
+
+A la salida del filtro puede observarse el efecto del filtrado, donde la componente de alta frecuencia se atenúa mientras se conserva la forma general de la señal original. El filtro utilizado presenta una frecuencia de corte de 15,915 kHz, a partir de la cual la atenuación del ruido se hace significativa.
+
+<p align="center">
+  <img width="900" src="https://github.com/user-attachments/assets/63912fc0-f800-4df7-b34c-be268884ec8e">
+</p>
+
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RC%20paso%20bajo%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/26bq5trr)
+
+
+* Video corto explicativo [AQUÍ](https://youtube.com/shorts/A4GTVALlKZU)
+<BR><BR>
 ## Filtro paso alto RC: Comportamiento en frecuencia y fase 
 
 Esta simulación muestra la respuesta en frecuencia y en fase de un filtro paso alto RC, formado por una resistencia y un condensador en serie, con la salida tomada sobre la resistencia.
@@ -55,18 +73,7 @@ La gráfica en azul claro, representada de forma punteada, muestra el desfase de
 </p>
 
 * [Versión LTSpice](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RC%20paso%20bajo%20%5BLTSpice%5D)
-
 * Video explicativo [AQUÍ](https://www.youtube.com/watch?v=Kla_IE8XZGo)
-<BR><BR>
-
-En la siguiente simulación mostramos una señal original sobre la que se suma una señal de ruido de alta frecuencia (modificable). Esta señal resultante (señal a filtrar) es la que pasamos por el filtro y podemos observar a su salida el efecto de filtrado.<BR>
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RC%20paso%20bajo%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2yblrrqr)
-
-
-* Video corto explicativo [AQUÍ](https://youtube.com/shorts/A4GTVALlKZU)
-<BR>
-
-![image](https://github.com/user-attachments/assets/ebb4ea8a-7686-41d6-9d31-a8b654247ea2)
 <BR><BR>
 
 ## Filtro RL paso alto
