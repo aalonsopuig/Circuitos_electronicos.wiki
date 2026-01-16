@@ -30,7 +30,7 @@ La simulación permite observar cómo la señal alterna de entrada se transforma
   <img width="700" src="https://github.com/user-attachments/assets/b6b36623-0c82-4dd1-a053-97b497f91055">
 </p>
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Puente%20de%20Graetz%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ysurfng6)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Puente%20de%20Graetz%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/286u7rmv)
 * Video corto explicativo [AQUÍ](https://youtube.com/shorts/LWSc08TTnlQ?feature=share)
 <BR><BR>
 
