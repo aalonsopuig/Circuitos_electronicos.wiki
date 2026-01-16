@@ -36,27 +36,7 @@ A la salida del filtro puede observarse el efecto del filtrado, donde la compone
 
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RC%20paso%20bajo%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/26bq5trr)
-
-
 * Video corto explicativo [AQUÍ](https://youtube.com/shorts/A4GTVALlKZU)
-<BR><BR>
-## Filtro paso alto RC: Comportamiento en frecuencia y fase 
-
-Esta simulación muestra la respuesta en frecuencia y en fase de un filtro paso alto RC, formado por una resistencia y un condensador en serie, con la salida tomada sobre la resistencia.
-<br><br>
-
-<p align="center">
-  <img width="900" src="https://github.com/user-attachments/assets/b460a28b-68e7-4010-8c23-8249c8fc0ebe">
-</p>
-
-En la parte superior se representan las curvas en el dominio de la frecuencia para un barrido comprendido entre 1 Hz y 10 kHz. La curva de ganancia, representada en color verde, muestra el comportamiento típico de un filtro paso alto, en el que las bajas frecuencias se atenúan y las frecuencias altas se transmiten con una ganancia aproximadamente constante. Este comportamiento implica la eliminación de la componente continua de la señal.
-
-La curva de fase de la señal de entrada (Vin), representada en color azul, permanece constante a lo largo de todo el barrido de frecuencia. La curva de fase de la señal de salida (Vout), representada en color morado, muestra el desfase introducido por el filtro. A bajas frecuencias, la salida presenta un desfase cercano a −90°, mientras que a altas frecuencias el desfase tiende a 0°. En la frecuencia de corte, el desfase toma un valor intermedio.
-
-La simulación permite relacionar de forma visual el comportamiento en amplitud y fase del filtro con su estructura RC, sentando las bases para el estudio de filtros pasivos en el dominio de la frecuencia.
-<br> 
-
-* [Versión Kicad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Condensador%20en%20AC%20%5BKicad%5D)
 <BR><BR>
 
 ## Filtro RC paso bajo: Comportamiento en frecuencia y fase
@@ -76,10 +56,33 @@ La gráfica en azul claro, representada de forma punteada, muestra el desfase de
 * Video explicativo [AQUÍ](https://www.youtube.com/watch?v=Kla_IE8XZGo)
 <BR><BR>
 
+## Filtro paso alto RC: Comportamiento en frecuencia y fase 
+
+Esta simulación muestra la respuesta en frecuencia y en fase de un filtro paso alto RC, formado por una resistencia y un condensador en serie, con la salida tomada sobre la resistencia.
+<br><br>
+
+<p align="center">
+  <img width="900" src="https://github.com/user-attachments/assets/b460a28b-68e7-4010-8c23-8249c8fc0ebe">
+</p>
+
+En la parte superior se representan las curvas en el dominio de la frecuencia para un barrido comprendido entre 1 Hz y 10 kHz. La curva de ganancia, representada en color verde, muestra el comportamiento típico de un filtro paso alto, en el que las bajas frecuencias se atenúan y las frecuencias altas se transmiten con una ganancia aproximadamente constante. Este comportamiento implica la eliminación de la componente continua de la señal.
+
+La curva de fase de la señal de entrada (Vin), representada en color azul, permanece constante a lo largo de todo el barrido de frecuencia. La curva de fase de la señal de salida (Vout), representada en color morado, muestra el desfase introducido por el filtro. A bajas frecuencias, la salida presenta un desfase cercano a −90°, mientras que a altas frecuencias el desfase tiende a 0°. En la frecuencia de corte, el desfase toma un valor intermedio.
+
+La simulación permite relacionar de forma visual el comportamiento en amplitud y fase del filtro con su estructura RC, sentando las bases para el estudio de filtros pasivos en el dominio de la frecuencia.
+<br> 
+
+* [Versión Kicad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Condensador%20en%20AC%20%5BKicad%5D)
+<BR><BR>
+
 ## Filtro RL paso alto
 
 Simulación del efecto en frecuencia de un filtro paso alto, que permite pasar altas frecuencias y atenúa bajas frecuencias. En este caso disponemos de un filtro cuya frecuencia de corte es 350Hz, que es donde se produce una atenuación de 3dB. En la simulación es posible variar la frecuencia del generador de señal senoidal para comparar la amplitud a la salida con la de entrada al variar la frecuencia de esta.
+<br><br>
 
+<p align="center">
+  <img width="600" src="https://github.com/user-attachments/assets/fe821777-88d3-4405-b34f-3c768a70a674">
+</p>
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RL%20paso%20alto%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2cvps5ng)
 
