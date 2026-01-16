@@ -56,7 +56,7 @@ La gráfica en azul claro, representada de forma punteada, muestra el desfase de
 * Video explicativo [AQUÍ](https://www.youtube.com/watch?v=Kla_IE8XZGo)
 <BR><BR>
 
-## Filtro paso alto RC: Comportamiento en frecuencia y fase 
+## Filtro RC paso alto: Comportamiento en frecuencia y fase 
 
 Esta simulación muestra la respuesta en frecuencia y en fase de un filtro paso alto RC, formado por una resistencia y un condensador en serie, con la salida tomada sobre la resistencia.
 <br><br>
@@ -85,16 +85,17 @@ Simulación del efecto en frecuencia de un filtro paso alto, que permite pasar a
 </p>
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RL%20paso%20alto%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2cvps5ng)
-
-
-
-![image](https://github.com/user-attachments/assets/f9376783-2ef8-4af0-a7bc-f6f0358436ce)
-
 <BR><BR>
 
 ## Filtro RC paso banda
 
-Simulación del efecto en frecuencia de un filtro RC paso banda, que permite pasar una banda entre dos frecuencias de corte y atenúa las frecuencias que están fuera de esta banda. Este filtro está formado por un filtro paso alto de 9,94kHz de frecuencia de corte en serie con un filtro paso bajo de 795,775KHz de frecuencia de corte. La gráfica azul muestra la relación en dB entre la señal de entrada y la de salida, mientras que la gráfica en azul clarito (punteado) muestra el desfase de la señal de salida respecto de la de entrada.
+Esta simulación muestra el comportamiento en frecuencia de un filtro RC paso banda, que permite el paso de una banda de frecuencias comprendida entre dos frecuencias de corte y atenúa las frecuencias situadas fuera de dicha banda.
+
+El filtro está formado por un filtro paso alto con una frecuencia de corte de 9,94 kHz conectado en serie con un filtro paso bajo cuya frecuencia de corte es de 795,775 kHz. De este modo, solo las frecuencias situadas entre ambos valores se transmiten con menor atenuación.
+
+La gráfica en azul representa la ganancia del filtro en decibelios, mostrando la relación entre la amplitud de la señal de entrada y la de salida en función de la frecuencia. La gráfica en azul claro, representada de forma punteada, muestra el desfase de la señal de salida respecto a la señal de entrada.
+
+La simulación permite visualizar simultáneamente el comportamiento en amplitud y en fase de un filtro paso banda RC.
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/d25a52eb-c637-4495-a043-cf0ba1b61cee)
 
