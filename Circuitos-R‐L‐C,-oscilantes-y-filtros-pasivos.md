@@ -10,18 +10,19 @@ Esta simulación muestra el comportamiento de un circuito RLC en serie alimentad
 La tensión en la resistencia R1, V(a,b), se encuentra en fase con la corriente del circuito. La tensión en la bobina L1, V(b,c), se adelanta 90° respecto a la corriente, reflejando el comportamiento inductivo. Por su parte, la tensión en el condensador C1, V(c), se retrasa 90° respecto a la corriente, mostrando el comportamiento característico de los elementos capacitivos.
 
 La simulación permite visualizar cómo, aun circulando la misma corriente por todos los elementos al estar conectados en serie, las tensiones presentan distintos desfases en función de la naturaleza resistiva, inductiva o capacitiva de cada componente.
+<br><br>
 
 <p align="center">
-  <img width="800" src="https://github.com/aalonsopuig/LTSpice_Circuitos/assets/57196844/15cd5a1b-963c-4252-a2b2-0031f767f1cf">
+  <img width="900" src="https://github.com/aalonsopuig/LTSpice_Circuitos/assets/57196844/15cd5a1b-963c-4252-a2b2-0031f767f1cf">
 </p>
-<br>
+
 
 * [Versión LTSpice](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/RLC%20%5BLTSpice%5D)
 * [Fichero Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/RLC%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ymg7v97l)
 
 <BR><BR>
 
-## Filtro paso alto RC: comportamiento en frecuencia y fase 
+## Filtro paso alto RC: Comportamiento en frecuencia y fase 
 
 Esta simulación muestra la respuesta en frecuencia y en fase de un filtro paso alto RC, formado por una resistencia y un condensador en serie, con la salida tomada sobre la resistencia.
 <br><br>
@@ -40,17 +41,23 @@ La simulación permite relacionar de forma visual el comportamiento en amplitud 
 * [Versión Kicad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Condensador%20en%20AC%20%5BKicad%5D)
 <BR><BR>
 
-## Filtro RC paso bajo
+## Filtro RC paso bajo: Comportamiento en frecuencia y fase
 
-Simulación del efecto en frecuencia de un filtro paso bajo, que permite pasar bajas frecuencias y atenúa altas frecuencias. En este caso disponemos de un filtro cuya frecuencia de corte es 15,915kHz, que es donde se produce una atenuación de 3dB. La gráfica azul muestra la relación en dB entre la señal de entrada y la de salida, mientras que la gráfica en azul clarito (punteado) muestra el desfase de la señal de salida respecto de la de entrada.
+Esta simulación muestra el comportamiento en frecuencia de un filtro RC paso bajo, cuya función es permitir el paso de las bajas frecuencias y atenuar las altas frecuencias.
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/216afefc-f759-4894-a58a-e9df3c822b3b)
+El filtro presentado tiene una frecuencia de corte de 15,915 kHz, punto en el que la señal de salida presenta una atenuación de 3 dB respecto a la señal de entrada. La gráfica en azul representa la ganancia del filtro en decibelios, mostrando la relación entre la amplitud de la señal de entrada y la de salida en función de la frecuencia.
+
+La gráfica en azul claro, representada de forma punteada, muestra el desfase de la señal de salida respecto a la señal de entrada. Puede observarse cómo el desfase aumenta a medida que se incrementa la frecuencia, reflejando el comportamiento característico de los filtros paso bajo RC.
+<br><br>
+
+<p align="center">
+  <img width="900" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/216afefc-f759-4894-a58a-e9df3c822b3b">
+</p>
 
 * [Versión LTSpice](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RC%20paso%20bajo%20%5BLTSpice%5D)
 
-Disponemos además de un vídeo explicativo:<br><br>
-[![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/c2d2a1ea-1b96-490e-89f3-1d8d4417a92c)](https://www.youtube.com/watch?v=Kla_IE8XZGo)
-<BR>
+* Video explicativo [AQUÍ](https://www.youtube.com/watch?v=Kla_IE8XZGo)
+<BR><BR>
 
 En la siguiente simulación mostramos una señal original sobre la que se suma una señal de ruido de alta frecuencia (modificable). Esta señal resultante (señal a filtrar) es la que pasamos por el filtro y podemos observar a su salida el efecto de filtrado.<BR>
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RC%20paso%20bajo%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2yblrrqr)
