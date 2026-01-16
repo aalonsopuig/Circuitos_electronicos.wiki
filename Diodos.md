@@ -75,6 +75,8 @@ En esta segunda simulación se emplea un diodo Zener junto con un transistor con
 
 La tensión de salida es aproximadamente igual a la tensión del Zener menos la caída base-emisor del transistor. En este caso, al restar una caída típica de unos 0,7 V, la tensión de salida resulta de aproximadamente 4,9 V.
 
+Esta simulación permite seleccionar entre una fuente de alimentación continua estable de 12 V y una fuente de 10,8 V con fluctuaciones de tensión (ripple), simulando el comportamiento de una fuente de alimentación no regulada. De este modo puede observarse cómo el conjunto Zener-transistor atenúa las variaciones de la tensión de entrada y proporciona una salida más estable.
+
 En esta configuración, el transistor se encarga de suministrar la corriente a la carga, permitiendo entregar corrientes considerablemente mayores, del orden de cientos de miliamperios o incluso algunos amperios, dependiendo del transistor empleado.
 
 <p align="center">
