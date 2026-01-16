@@ -21,13 +21,20 @@ Las gráficas de tensión y corriente permiten visualizar este comportamiento ca
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Carga%20bobina%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/24ntdwwu)
 
+## Desfase entre corriente y tensión en una bobina
 
-## Relé con transistor y diodo de flyback
+Esta simulación compara el comportamiento de una bobina y de una resistencia cuando se alimentan con una fuente de tensión alterna, mostrando las relaciones de fase entre la tensión y la corriente en cada caso.
 
-Simulación del comportamiento de un relé, activado por un transistor. El interruptor podría simular una señal digital procedente de un microcontrolador. El diodo de flyback asegura que las sobretensiones producidas por el bobinado del relé en el momento del corte generado por el transistor, no afecten a este, asegurando un camino de vuelta adecuado.
+En el circuito con resistencia, las gráficas de tensión (verde) y corriente (marrón) están en fase, lo que refleja el comportamiento resistivo ideal, en el que la corriente sigue instantáneamente a la tensión aplicada.
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/96c89a05-f788-4a7f-976a-f1882242818a)
+En el circuito con bobina, la corriente (marrón) se retrasa respecto a la tensión (verde), mostrando el desfase característico de los elementos inductivos en corriente alterna. Este desfase es consecuencia de la oposición de la bobina a los cambios de corriente y depende del valor de la inductancia y de la frecuencia de la señal aplicada.
+
+La simulación permite observar de forma visual la diferencia fundamental entre cargas resistivas e inductivas en el dominio del tiempo.
+
+<p align="center">
+  <img width="600" src="https://github.com/user-attachments/assets/f140fe27-8225-4aa8-9fc7-83ac4ab52096">
+</p>
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/RL%20desfases%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2cqfpgmf)
 
 
-* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Rele%20con%20transistor%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/2yctekme)
-* Short de vídeo explicativo [AQUÍ](https://youtube.com/shorts/NVGFrNJNJF4?si=u71XH7yapiSMj_4W)
