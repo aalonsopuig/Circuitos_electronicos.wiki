@@ -37,5 +37,19 @@ La simulación permite observar de forma visual la diferencia fundamental entre 
 </p>
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/RL%20desfases%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2cqfpgmf)
+<br><br>
 
+## Funcionamiento de un relé
+
+Esta simulación muestra el funcionamiento básico de un relé accionado mediante un interruptor conectado a una fuente de 5 V.
+
+Al cerrar el interruptor, la corriente circula por la bobina del relé, generando un campo magnético que acciona el mecanismo interno y conmuta los contactos. Estos contactos permiten alimentar una bombilla conectada a una fuente de 220 V rms, ilustrando el uso del relé como elemento de control y aislamiento entre un circuito de baja tensión y una carga de mayor tensión.
+
+Al abrir el interruptor, la corriente deja de circular por la bobina y el relé vuelve a su estado de reposo, desconectando la bombilla de la red. La simulación permite observar de forma clara el principio de funcionamiento de un relé y su aplicación como interfaz entre circuitos de distintas tensiones.
+
+<p align="center">
+  <img width="400" src="https://github.com/user-attachments/assets/92bc9110-da76-4a69-8975-23b18eff47f9">
+</p>
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Rele%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/276jj2nn)
 
