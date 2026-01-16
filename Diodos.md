@@ -49,42 +49,35 @@ El diodo de flyback proporciona un camino de descarga para esa corriente en el m
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Diodo_flyback%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/23fdg9lm)
 <BR><BR>
 
-## Relé con transistor y diodo de flyback
 
-Un relé es un dispositivo electromecánico que permite controlar una carga eléctrica mediante el accionamiento de un electroimán. Este electroimán está formado por una bobina que, al ser alimentada, genera un campo magnético capaz de mover un conjunto de contactos mecánicos.
+## Regulación de tensión con diodo Zener
 
-Esta simulación muestra el funcionamiento de un relé accionado mediante un transistor, una configuración habitual cuando se controla una carga inductiva desde una señal digital, como la procedente de un microcontrolador.
+El diodo Zener permite fijar una tensión aproximadamente constante entre sus terminales cuando trabaja en su zona de ruptura inversa. Este comportamiento se utiliza para estabilizar tensiones de alimentación, recortando variaciones de la fuente o pequeñas inestabilidades.
 
-El interruptor simula la señal de control que activa o desactiva el transistor, permitiendo el paso de corriente por el bobinado del relé. Cuando el transistor conduce, el relé se energiza y conmuta sus contactos. Al cortar la conducción, el bobinado del relé tiende a mantener la corriente, generando una sobretensión elevada.
+Para que el diodo Zener funcione correctamente es necesaria una resistencia en serie entre la fuente de alimentación y el propio Zener, que limite la corriente y disipe la energía sobrante tras el recorte de tensión.
 
-El diodo de flyback proporciona un camino de circulación para esa corriente en el momento del corte, limitando la sobretensión generada por la bobina y protegiendo al transistor de posibles daños. La simulación permite visualizar la importancia del diodo de protección en circuitos que incorporan cargas inductivas.
+### Regulación solo con Zener
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/96c89a05-f788-4a7f-976a-f1882242818a)
+En esta simulación se utiliza únicamente un diodo Zener para obtener una tensión estabilizada de 12 V. Es posible variar el voltaje de la fuente y el valor de la carga conectada a la salida, observando cómo la tensión se mantiene aproximadamente constante dentro de los límites de funcionamiento del Zener.
 
-
-* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Rele%20con%20transistor%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/2yctekme)
-* Short de vídeo explicativo [AQUÍ](https://youtube.com/shorts/NVGFrNJNJF4?si=u71XH7yapiSMj_4W)
-<BR><BR>
-
-## Regulación con zener
-
-El zener permite fijar una tensión (tensión zener) entre sus extremos, permitiendo recortar tensiones más altas o poco estables. Para ello el zener requiere una resistencia entre la alimentación y el propio zener que le permita quemar la energía sobrante tras el recorte. 
-
-**REGULACIÓN SOLO CON ZENER**
-
-La simulación siguiente permite alterar el voltaje de la fuente, como la carga a la que se quiere alimentar con la tensión zener, que en este caso es de 12v.
+<p align="center">
+  <img width="400" src="https://github.com/user-attachments/assets/db02b944-2520-4013-b031-b64cdbecb17b">
+</p>
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Regulaci%C3%B3n%20con%20zener%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ysg96vad)
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/a538a7f6-d7e7-4de6-934e-6c7089544ba6)
 
-**REGULACIÓN CON ZENER Y TRANSISTOR**
+### Regulación con Zener y transistor
 
-Otra opción es utilizar un zener con un transistor en modo seguidor de tensión, que permitirá entregar más corriente.
+En esta segunda simulación se emplea un diodo Zener junto con un transistor configurado como seguidor de tensión. En esta disposición, el Zener fija la tensión de referencia y el transistor permite suministrar una corriente mayor a la carga, reduciendo el esfuerzo sobre el diodo Zener.
+
+<p align="center">
+  <img width="400" src="https://github.com/user-attachments/assets/68dff2c9-7dd3-462b-b2ee-a90373027c89">
+</p>
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Regulaci%C3%B3n%20con%20zener%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ynw95syf)
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/d35031b1-9d2f-4071-afd8-29c78b9a2942)
+La comparación entre ambas simulaciones permite apreciar las ventajas y limitaciones de la regulación simple con Zener frente a la regulación asistida por transistor.
 <BR><BR>
 
 ## Clamper positivo
