@@ -67,7 +67,7 @@ Se representan las gráficas de tensión y corriente en el primario y en el secu
 La simulación permite comprobar de forma visual la relación entre tensiones y corrientes en un transformador ideal y entender cómo se adapta la energía suministrada a la carga manteniendo el equilibrio de potencia.
 
 <p align="center">
-  <img width="400" src="https://github.com/user-attachments/assets/ad489b58-f380-4995-90d4-426217083d6d">
+  <img width="700" src="https://github.com/user-attachments/assets/ad489b58-f380-4995-90d4-426217083d6d">
 </p>
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Transformador%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/22qsc22r)
