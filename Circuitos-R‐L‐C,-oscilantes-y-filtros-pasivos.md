@@ -81,7 +81,7 @@ Simulación del efecto en frecuencia de un filtro paso alto, que permite pasar a
 <br><br>
 
 <p align="center">
-  <img width="600" src="https://github.com/user-attachments/assets/fe821777-88d3-4405-b34f-3c768a70a674">
+  <img width="400" src="https://github.com/user-attachments/assets/fe821777-88d3-4405-b34f-3c768a70a674">
 </p>
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RL%20paso%20alto%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2cvps5ng)
@@ -97,19 +97,33 @@ La gráfica en azul representa la ganancia del filtro en decibelios, mostrando l
 
 La simulación permite visualizar simultáneamente el comportamiento en amplitud y en fase de un filtro paso banda RC.
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/d25a52eb-c637-4495-a043-cf0ba1b61cee)
+<p align="center">
+  <img width="900" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/d25a52eb-c637-4495-a043-cf0ba1b61cee">
+</p>
 
 * [Versión LTSpice](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RC%20paso%20banda%20%5BLTSpice%5D)
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RC%20paso%20banda%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2c5gync7)
+<BR><BR>
 
-![image](https://github.com/user-attachments/assets/5f8756fb-9267-489a-95a3-45f7471f3c03)
+En una simulación equivalente realizada con Falstad, el mismo filtro se analiza en el dominio del tiempo, aplicando a la entrada una señal cuyo contenido en frecuencia varía rápidamente. La comparación entre la señal de entrada y la de salida permite observar cómo el filtro atenúa las componentes fuera de la banda pasante
+
+<p align="center">
+  <img width="500" src="https://github.com/user-attachments/assets/f22d4aff-1730-407a-9819-322f29df26b7">
+</p>
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RC%20paso%20banda%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2c5gync7)
 <BR><BR>
 
 ## Oscilador paralelo LC
-En este tipo de osciladores o circuitos resonantes ocurre que cuando la frecuencia del generador es la misma que la de resonancia, L y C se anulan, comportándose como si tuviesen una impedancia infinita (ideal).
+Un circuito LC en paralelo presenta un comportamiento resonante en el que, para una frecuencia concreta llamada frecuencia de resonancia, los efectos inductivos y capacitivos se compensan entre sí. En condiciones ideales, el conjunto se comporta como si tuviera una impedancia muy elevada.
 
-La simulación siguiente permite alterar la frecuencia del generador así como el valor del condensador, viéndose en la gráfica de correinte que hay junto al generador que al acercarse a la frecuencia de resonancia, la corriente pasa a ser prácticamente nula, porque el circuito presenta una impedancia muy alta.
+En esta simulación se muestra un circuito LC en paralelo alimentado por un generador de señal. Es posible modificar tanto la frecuencia del generador como el valor del condensador, lo que permite desplazar la frecuencia de resonancia del circuito.
+
+La gráfica de corriente situada junto al generador permite observar que, al acercarse la frecuencia de la fuente a la frecuencia de resonancia, la corriente suministrada por el generador disminuye de forma significativa, llegando a ser prácticamente nula. Esto se debe a que, en resonancia, el circuito presenta una impedancia muy alta y apenas demanda corriente de la fuente.
+
+La simulación facilita la comprensión del comportamiento resonante de los circuitos LC en paralelo y su uso como circuitos selectivos de frecuencia.
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Oscilador%20LC%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/yrbku3sq)
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/09463eed-02fa-4552-b1ec-8e1d4307a5a5)
+<p align="center">
+  <img width="600" src="https://github.com/user-attachments/assets/6474981b-0ab9-4a61-a534-d9c67880887e">
+</p>
