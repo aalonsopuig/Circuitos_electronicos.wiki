@@ -3,9 +3,16 @@ Un bobinado o inductor es un componente electrónico que almacena energía en fo
 En esta página veremos algunas simulaciones y desarrollos que complementan el libro [Electrónica Analógica y Digital](https://github.com/aalonsopuig/Circuitos_electronicos/wiki)
 <BR><BR>
 
-## Carga y descarga bobina 
+## Carga y descarga de una bobina 
 
-Simulación de carga y descarga de un inductor, con visualización de voltaje y corriente<br><br>
+Esta simulación muestra el comportamiento de una bobina durante los procesos de establecimiento y desaparición de corriente, así como la evolución temporal de la tensión y de la corriente.
+
+Al aplicar una tensión a la bobina, la corriente no varía de forma instantánea, sino que aumenta progresivamente debido a la oposición de la bobina a los cambios de corriente. Durante este proceso aparece una tensión en la bobina asociada a dicha variación de corriente. A medida que la corriente se estabiliza, la tensión en la bobina disminuye.
+
+Cuando la alimentación se interrumpe, la bobina tiende a mantener la corriente que circulaba por ella. En esta fase, la corriente decrece progresivamente y la tensión en la bobina invierte su polaridad, reflejando la energía almacenada en el campo magnético que se libera hacia el circuito.
+
+Las gráficas de tensión y corriente permiten visualizar este comportamiento característico de los elementos inductivos en el dominio del tiempo.
+<br><br>
 ![image](https://github.com/aalonsopuig/LTSpice_Circuitos/assets/57196844/f9e3ef71-b78a-4d5d-a46c-4605737df9c4)
 
 * [Versión LTSpice](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Carga%20bobina%20%5BLTSpice%5D)
