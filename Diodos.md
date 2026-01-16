@@ -12,7 +12,7 @@ Se representan las gráficas en el dominio del tiempo de la tensión y la corrie
 La simulación permite observar cómo la señal alterna de entrada se transforma en una señal pulsante de una sola polaridad en la carga, así como la relación entre tensión y corriente en cada punto del circuito durante el proceso de rectificación.
 
 <p align="center">
-  <img width="600" src="https://github.com/user-attachments/assets/7fe81858-6d9c-4c79-8bb0-02bd7104157d">
+  <img width="700" src="https://github.com/user-attachments/assets/7fe81858-6d9c-4c79-8bb0-02bd7104157d">
 </p>
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Rectificacion_media_onda%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2a4k2x3s)
@@ -27,7 +27,7 @@ En esta simulación se visualizan las corrientes que circulan a través de los d
 La simulación permite observar cómo la señal alterna de entrada se transforma en una señal pulsante de doble alternancia en la carga, así como el reparto de corrientes en los diodos que componen el puente.
 
 <p align="center">
-  <img width="500" src="https://github.com/user-attachments/assets/b6b36623-0c82-4dd1-a053-97b497f91055">
+  <img width="700" src="https://github.com/user-attachments/assets/b6b36623-0c82-4dd1-a053-97b497f91055">
 </p>
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Puente%20de%20Graetz%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ysurfng6)
