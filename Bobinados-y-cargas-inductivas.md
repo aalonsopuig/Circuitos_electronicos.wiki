@@ -54,4 +54,22 @@ Al abrir el interruptor, la corriente deja de circular por la bobina y el relé 
 </p>
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Rele%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/276jj2nn)
+<br><br>
+
+## Transformador: relación de tensiones y corrientes
+
+Un transformador es un dispositivo electromagnético formado por dos bobinados acoplados magnéticamente que permite transferir energía eléctrica en corriente alterna entre dos circuitos, modificando los niveles de tensión y corriente sin conexión eléctrica directa entre ellos.
+
+Esta simulación muestra un transformador con una relación de espiras de 10:1, alimentado con una tensión alterna de 220 V rms en el primario. El secundario alimenta una resistencia de carga.
+
+Se representan las gráficas de tensión y corriente en el primario y en el secundario, permitiendo observar cómo la tensión se reduce en el secundario de acuerdo con la relación de transformación, mientras que la corriente aumenta en la proporción inversa. Asimismo, se muestran los valores de corriente eficaz en el primario y en el secundario.
+
+La simulación permite comprobar de forma visual la relación entre tensiones y corrientes en un transformador ideal y entender cómo se adapta la energía suministrada a la carga manteniendo el equilibrio de potencia.
+
+<p align="center">
+  <img width="400" src="https://github.com/user-attachments/assets/ad489b58-f380-4995-90d4-426217083d6d">
+</p>
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Transformador%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/22qsc22r)
+
 
