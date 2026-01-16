@@ -88,6 +88,21 @@ En esta configuración, el transistor se encarga de suministrar la corriente a l
 La comparación entre ambas simulaciones permite apreciar las diferencias entre la regulación simple con Zener y la regulación asistida por transistor, tanto en capacidad de corriente como en nivel de tensión de salida.
 <BR><BR>
 
+## LED con resistencia limitadora
+
+Esta simulación muestra el funcionamiento básico de un LED rojo alimentado a través de una resistencia limitadora de corriente, con una fuente de tensión continua ajustable.
+
+Tanto el valor de la tensión de la fuente como el valor de la resistencia pueden modificarse. Se incluyen voltímetros para medir la tensión en la fuente, en el LED y en la resistencia, lo que permite observar cómo se reparte la caída de tensión en el circuito.
+
+La simulación permite comprobar que la suma de la caída de tensión en el LED y de la caída de tensión en la resistencia es igual a la tensión suministrada por la fuente, de acuerdo con la segunda ley de Kirchhoff, que establece que la suma algebraica de las tensiones en una malla cerrada es cero.
+
+<p align="center">
+  <img width="400" src="https://github.com/user-attachments/assets/91200679-f47e-4311-9afa-41b3137c3d8c">
+</p>
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Diodo_Led%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2cbmycmj)
+<BR><BR>
+
 ## Clamper positivo
 
 El clamper positivo es un circuito que permite "desplazar" una señal con valores negativos y positivos al lado positivo. El condensador se carga con un tensión que se suma en siguientes ciclos a la señal de entrada para conseguir desplazar la tensión en la salida sin perder la forma de la señal.
