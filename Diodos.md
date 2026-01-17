@@ -133,7 +133,7 @@ Este tipo de circuito se utiliza habitualmente en:
 
 ### Comparación con elevación por divisor de tensión.
 
-Existen diferencias importantes entre el uso de un clamper y el empleo de un [divisor de tensión con condensador de acoplo](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Condensador#elevador-de-nivel-con-acoplo-capacitivo-y-divisor-de-tensi%C3%B3n).
+Existen diferencias importantes entre el uso de un clamper y el empleo de un [divisor de tensión con condensador de acoplo](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Condensador#elevador-de-nivel-con-acoplo-capacitivo-y-divisor-de-tensión).
 
 <p align="center">
   <img width="400" src="https://github.com/user-attachments/assets/29169ef9-e814-453b-abb8-cdb7e5899a8c">
