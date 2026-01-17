@@ -130,6 +130,20 @@ Este tipo de circuito se utiliza habitualmente en:
 * Interfaz con sensores y convertidores analógico-digital, cuando se requiere evitar tensiones negativas en la entrada.
 
 * Etapas de entrada de circuitos analógicos y digitales de alta impedancia, como amplificadores operacionales, entradas ADC o compuertas MOSFET.
+
+### Comparación con elevación por divisor de tensión.
+
+Existen diferencias importantes entre el uso de un clamper y el empleo de un divisor de tensión con condensador de acoplo.
+
+El clamper puede desplazar una señal prácticamente sin depender de su frecuencia, incluso a frecuencias muy bajas, siempre que la constante de tiempo RC sea suficientemente grande. En este caso, el condensador no actúa como un filtro paso alto clásico, sino como un elemento de almacenamiento de carga que mantiene el desplazamiento de nivel entre ciclos.
+
+Por el contrario, el uso de un divisor de tensión con un condensador de acoplo introduce necesariamente un comportamiento de filtro paso alto, lo que atenúa las componentes de baja frecuencia y puede distorsionar la señal si su frecuencia se aproxima a la frecuencia de corte del circuito.
+
+Además, el clamper conserva la forma de señales no senoidales, como señales cuadradas, mientras que en configuraciones basadas en divisores y acoplos capacitivos la forma de onda puede verse alterada, especialmente en los flancos y niveles de continua.
+
+En la práctica, aunque los clamper pueden utilizarse para desplazar señales, en la mayoría de entradas de amplificadores se emplea un divisor de tensión para fijar un punto de polarización estable. 
+
+Los clamper se utilizan principalmente en aplicaciones específicas de acondicionamiento de señal, cuando se desea desplazar una señal alterna sin modificar su forma y la carga presenta una impedancia elevada, como en ciertas etapas de procesado analógico o en la adaptación a entradas de ADC.
 <BR><BR>
 
 ## Diodos clamp de protección
