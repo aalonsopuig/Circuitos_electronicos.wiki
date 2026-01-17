@@ -103,23 +103,33 @@ La simulación permite comprobar que la suma de la caída de tensión en el LED 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Diodo_Led%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2cbmycmj)
 <BR><BR>
 
-## Clamper positivo
+## Clamper positivo (fijador positivo)
 
-El clamper positivo es un circuito que permite "desplazar" una señal con valores negativos y positivos al lado positivo. El condensador se carga con un tensión que se suma en siguientes ciclos a la señal de entrada para conseguir desplazar la tensión en la salida sin perder la forma de la señal.
-Los valores de condensador y resistencia son importante para asegurar que el condensador no se descarga demasiado pronto alterando la forma de la señal. Como regla general, cuanto mayor el valor del condensador y resistencia mejor. La salida podría alimentar un circuito de alta impedancia, como un conversor A/D, un opamp, un MOSFET,...
+El clamper positivo es un circuito que permite desplazar una señal alterna de forma que sus valores queden situados mayoritariamente en el lado positivo del eje de tensiones, manteniendo prácticamente intacta la forma de la señal original. A diferencia de un rectificador, el clamper no elimina semiciclos, sino que añade un desplazamiento en continua.
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Clamper%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/yrsd2kmy)
+El circuito está formado por un condensador, un diodo y una resistencia. Su funcionamiento se basa en la carga del condensador durante uno de los semiciclos de la señal de entrada y en la suma de la tensión almacenada en el condensador a la señal en los semiciclos siguientes.
 
+Durante el semiciclo negativo de la señal de entrada, el diodo entra en conducción y permite que el condensador se cargue hasta un valor próximo al valor pico de la señal de entrada, teniendo en cuenta la caída de tensión del diodo. En la práctica, el nivel mínimo de la señal de salida queda próximo a 0 V (o ligeramente por debajo, dependiendo del diodo utilizado).
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/46f9f7f0-860a-458b-8081-32f576ca2ebc)
+En el semiciclo positivo, el diodo queda bloqueado y el condensador mantiene su carga. La tensión almacenada en el condensador se suma a la señal de entrada, provocando que toda la señal quede desplazada hacia valores positivos. De este modo, la señal conserva su forma, pero su nivel medio se incrementa.
 
-Este tipo de circuito se utiliza entre otras cosas para:
+<p align="center">
+  <img width="750" src="https://github.com/user-attachments/assets/56f0edd6-5fc9-42e2-9b3b-21cd1d30579d">
+</p>
 
-* **Acondicionamiento de Señales en Circuitos Electrónicos**: En circuitos donde se necesitan niveles de voltaje específicos, los clamper positivos pueden ajustar señales de entrada para que encajen dentro de los rangos de voltaje necesarios para otros componentes del circuito.
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Clamper%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/24czgte6)
 
-* **Aplicaciones de Sensores y ADC** (Convertidores Analógico a Digital): En algunos casos, las señales de sensores pueden necesitar ser desplazadas hacia arriba para ser correctamente leídas por un ADC.
+Para que este comportamiento sea correcto, es fundamental que la constante de tiempo del circuito RC sea suficientemente grande (τ = R·C). El condensador no debe descargarse de forma apreciable entre semiciclos, ya que esto provocaría una distorsión de la señal. Como regla práctica, la constante de tiempo debe ser al menos unas diez veces mayor que el período de la señal de entrada. La resistencia debe ser suficientemente grande para no descargar el condensador entre ciclos, pero no excesivamente alta si se desea que el circuito responda adecuadamente a variaciones lentas de la amplitud de la señal de entrada.
 
-* **Circuitos de Protección**: En ciertos contextos, los clamper positivos pueden ser usados para prevenir que voltajes negativos dañen componentes sensibles.
+Por ejemplo, para una señal de 40 Hz, cuyo período es de 25 ms, se puede elegir una constante de tiempo del orden de 250 ms o superior. Con una resistencia de por ejemplo 1 MΩ, esto conduce a un valor de condensador del orden de 250 nF, que garantiza que el condensador mantenga su carga entre ciclos y que la señal de salida conserve su forma.
+
+Este tipo de circuito se utiliza habitualmente en:
+
+* Acondicionamiento de señales, para adaptar señales alternas a rangos de tensión compatibles con otros circuitos.
+
+* Interfaz con sensores y convertidores analógico-digital, cuando se requiere evitar tensiones negativas en la entrada.
+
+* Etapas de entrada de circuitos analógicos y digitales de alta impedancia, como amplificadores operacionales, entradas ADC o compuertas MOSFET.
 <BR><BR>
 
 ## Diodos clamp de protección
