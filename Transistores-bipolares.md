@@ -1,3 +1,8 @@
+Un transistor bipolar es un dispositivo semiconductor de tres terminales capaz de controlar una corriente elevada mediante una corriente mucho menor. Gracias a este principio, los transistores bipolares se utilizan tanto como amplificadores de señal como interruptores electrónicos, constituyendo uno de los elementos fundamentales de la electrónica analógica y de potencia.
+<BR><BR>
+En esta página veremos algunas simulaciones y desarrollos que complementan el libro [Electrónica Analógica y Digital](https://github.com/aalonsopuig/Circuitos_electronicos/wiki)
+<BR><BR>
+
 ## Relé con transistor y diodo de flyback
 
 Un relé es un dispositivo electromecánico que permite controlar una carga eléctrica mediante el accionamiento de un electroimán. Este electroimán está formado por una bobina que, al ser alimentada, genera un campo magnético capaz de mover un conjunto de contactos mecánicos.
@@ -8,8 +13,9 @@ El interruptor simula la señal de control que activa o desactiva el transistor,
 
 El diodo de flyback proporciona un camino de circulación para esa corriente en el momento del corte, limitando la sobretensión generada por la bobina y protegiendo al transistor de posibles daños. La simulación permite visualizar la importancia del diodo de protección en circuitos que incorporan cargas inductivas.
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/96c89a05-f788-4a7f-976a-f1882242818a)
-
+<p align="center">
+  <img width="400" src="https://github.com/user-attachments/assets/15359e29-7547-4765-bbe4-ac9488837d92">
+</p>
 
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Rele%20con%20transistor%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/2yctekme)
 * Short de vídeo explicativo [AQUÍ](https://youtube.com/shorts/NVGFrNJNJF4?si=u71XH7yapiSMj_4W)
