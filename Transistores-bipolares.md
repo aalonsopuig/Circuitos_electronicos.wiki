@@ -3,6 +3,24 @@ Un transistor bipolar es un dispositivo semiconductor de tres terminales capaz d
 En esta página veremos algunas simulaciones y desarrollos que complementan el libro [Electrónica Analógica y Digital](https://github.com/aalonsopuig/Circuitos_electronicos/wiki)
 <BR><BR>
 
+## Transistor bipolar como conmutador
+
+Esta simulación muestra el uso de un transistor bipolar como conmutador, tanto en configuración NPN como en configuración PNP, observando la transición entre los estados de corte y saturación.
+
+Cuando la señal de entrada no polariza adecuadamente la unión base-emisor, el transistor permanece en corte y no conduce, por lo que la carga no recibe corriente. Cuando la señal de entrada supera el umbral de conducción, el transistor entra en conducción y puede saturarse, actuando como un interruptor cerrado.
+
+En ambos montajes, la señal de salida queda invertida respecto a la señal de entrada, ya que el transistor conmuta la carga desde el lado alto o el lado bajo del circuito según la configuración elegida.
+
+La simulación permite variar la tensión máxima de los pulsos de entrada para ver cómo afecta al paso entre corte, conducción y saturación en transistores NPN y PNP.
+
+<p align="center">
+  <img width="850" src="https://github.com/user-attachments/assets/dd2d8f6e-30d1-4fdb-bc64-4115821ad360">
+</p>
+
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20como%20conmutador%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2xk7chtj)
+* Vídeo explicativo [AQUÍ](https://youtu.be/EqQOYnDLu1M)
+<BR><BR>
+
 ## Relé con transistor y diodo de flyback
 
 Un relé es un dispositivo electromecánico que permite controlar una carga eléctrica mediante el accionamiento de un electroimán. Este electroimán está formado por una bobina que, al ser alimentada, genera un campo magnético capaz de mover un conjunto de contactos mecánicos.
@@ -21,61 +39,37 @@ El diodo de flyback proporciona un camino de circulación para esa corriente en 
 * Short de vídeo explicativo [AQUÍ](https://youtube.com/shorts/NVGFrNJNJF4?si=u71XH7yapiSMj_4W)
 <BR><BR>
 
-***
+## Transistor bipolar como seguidor de tensión
 
-# Transistor bipolar como conmutador
+Esta simulación muestra el comportamiento de un transistor bipolar en configuración de seguidor de tensión, tanto con transistor NPN como con transistor PNP.
 
-Muestra tanto con transistor NPN como con transistor PNP el efecto de conmutación, pasando entre los estados de corte y saturación. En ambos casos la señal de salida está invertida respecto de la de entrada. El simulador permite variar la tensión máxima de los pulsos de entrada.
+En esta configuración, la tensión de salida sigue a la tensión de entrada, manteniendo prácticamente la misma forma, pero desplazada aproximadamente una caída base-emisor del transistor. En el caso de un transistor NPN, la tensión de salida es ligeramente inferior a la de entrada, mientras que en el caso de un transistor PNP la relación es equivalente con la polaridad correspondiente.
 
-* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20como%20conmutador%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2xk7chtj)
-* Vídeo explicativo [AQUÍ](https://youtu.be/EqQOYnDLu1M)
+El simulador permite variar la tensión de entrada y observar cómo la tensión de salida se adapta a ella, evidenciando que el transistor no amplifica tensión, sino que actúa como un adaptador de impedancias capaz de suministrar más corriente a la carga.
 
 <p align="center">
-  <img width="850" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/3c2d7c9a-1c75-47df-8038-497f4e6bdc40">
+  <img width="850" src="https://github.com/user-attachments/assets/8a1715ad-c0f9-4189-8385-50200cde962d">
 </p>
-
-***
-
-# Transistor bipolar como seguidor de tensión
-
-Muestra tanto con transistor NPN como con transistor PNP el efecto de la configuración en modo seguidor de tensión, en el que la tensión de salida sigue a la de entrada (más o menos la caída interna del transistor) El simulador permite variar la tensión de entrada.
 
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20como%20seguidor%20de%20tensi%C3%B3n%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/28ph7nf9)
+<BR><BR>
 
-<p align="center">
-  <img width="850" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/5b504960-4676-4c0c-9e33-cabe1bbdb136">
-</p>
+## Transistor bipolar para adaptación de niveles lógicos
 
+Esta simulación muestra cómo utilizar un transistor bipolar NPN para adaptar niveles lógicos entre circuitos que operan a distintas tensiones, en este caso entre 3,3 V y 5 V, permitiendo la comunicación bidireccional.
 
-En el caso de utilizar un transistor PNP, es posible conseguir un valor de seguimiento más cercano al de entrada colocando un par de diodos de silicio en serie, para provocar la caída necesaria de tensión que asemeje más la entrada a la salida.
+El circuito aprovecha el comportamiento del transistor como elemento de conmutación y su capacidad para conducir corriente en uno u otro sentido según el estado de las señales. De este modo, una señal lógica procedente de un circuito a 3,3 V puede accionar correctamente un circuito a 5 V, y viceversa, sin someter a ninguno de los dos a tensiones fuera de su rango de funcionamiento.
 
-Accede directamente a la simulación [AQUÍ](https://tinyurl.com/29ypbx4m)
-
-<p align="center">
-  <img width="600" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/90164487-13e2-4ef2-9519-7a1bcefbd123">
-</p>
-
-
-
-***
-
-# Transistor bipolar para adaptación de niveles lógicos
-
-Muestra con transistor NPN cómo implementar un adaptador de niveles lógicos 3.3v - 5v bidireccional.
+La simulación permite observar cómo los niveles lógicos se traducen de un dominio de tensión al otro manteniendo la integridad de la señal, lo que resulta especialmente útil en la interconexión de microcontroladores y dispositivos digitales con distintas tensiones de alimentación.
 
 <p align="center">
   <img width="400" src="https://github.com/user-attachments/assets/d87d46d0-0baf-4dac-9474-bcf38bf91a08">
 </p>
 
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20como%20adaptador%20de%20niveles%20logicos%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/295achd2)
+<BR><BR>
 
-<p align="center">
-  <img width="600" src="https://github.com/user-attachments/assets/1409281b-8311-4586-9e2b-0308e0fd4c9f">
-</p>
-
-
-***
-# Tester de transistor bipolar en emisor común
+## Tester de transistor bipolar en emisor común
 
 Circuito simulador para pruebas sobre transistor BJT NPN en Emisor Común. Interesante para entender y explicar el funcionamiento de los transistores bipolares.
 
@@ -90,9 +84,9 @@ Vídeo explicativo de su uso:
 
 [![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/2e2f9104-c849-43c8-a7ac-36955e877f88)](https://www.youtube.com/watch?v=Us1msHZIksM)
 
+<BR><BR>
 
-***
-# Amplificador con transistor bipolar en Emisor Común
+## Amplificador con transistor bipolar en Emisor Común
 
 Un clásico de la electrónica básica es el ejemplo de un transistor bipolar en modo emisor común para amplificar pequeñas señales, como en la imagen siguiente.
 
@@ -136,10 +130,9 @@ Puedes acceder a todos los ficheros del proyecto (Esquemático, PCB, BOM, Gerber
   <img width="600" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/aae3d7c8-8177-4946-8363-0d7146babd8a">
 </p>
 
+<BR><BR>
 
-***
-
-# Interruptor crepuscular basado en transistor NPN
+## Interruptor crepuscular basado en transistor NPN
 
 Interruptor crepuscular con transistor NPN. cuando la luz baja, el divisor de tensión entrega más de 700mV a la base del transistor y lo polariza, permitiendo la activación del relé. Con el relé podríamos activar una lámpara grande.
 
@@ -167,9 +160,9 @@ Interruptor crepuscular con transistor NPN. cuando la luz baja, el divisor de te
 - Diodo rectificador 1N4004
 - Bombilla (o bien LED + Resistencia 1k para demostrador)
 
-***
+<BR><BR>
 
-# Alternancia de leds con dos transistores BJT
+## Alternancia de leds con dos transistores BJT
 
 Esta simulación muestra un circuito que utiliza un divisor de voltaje o un pulso TTL (dependiendo de la posición del switch) para manejar dos LEDs (L1 y L2) a través de dos transistores BJT (Q1 y Q2). Dependiendo del nivel de voltaje en el punto A, que es ajustado por el divisor de voltaje (o el pulso TTL), el transistor Q1 puede activarse (saturación) o desactivarse (corte). Si Q1 se activa, el LED L1 se enciende. Simultáneamente, Q2 tendrá un comportamiento inverso a Q1, desactivándose (corte) cuando Q1 está activado (saturación) y viceversa. Esto hace que L2 se encienda solo cuando Q1 está desactivado (corte) y Q1 activado (saturación). El sistema podría ser utilizado para indicar si una señal está por encima o por debajo de un umbral determinado.
 
@@ -180,9 +173,9 @@ Esta simulación muestra un circuito que utiliza un divisor de voltaje o un puls
   <img width="640" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/95d663e1-c0a9-4e28-83b3-8690fd8e3fe5">
 </p>
 
-***
+<BR><BR>
 
-# Transistor bipolar en sus tres modos EC, BC y CC
+## Transistor bipolar en sus tres modos EC, BC y CC
 
 Muestra el transistor NPN en sus modos Emisor Común (EC), Base Común (BC) y Colector Común (CC)
 
@@ -193,6 +186,3 @@ Muestra el transistor NPN en sus modos Emisor Común (EC), Base Común (BC) y Co
   <img width="850" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/ca656f68-3ecd-48c8-b357-40da4cd6fb41">
 </p>
 
-
-
-***
