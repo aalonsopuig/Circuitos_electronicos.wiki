@@ -171,7 +171,7 @@ De este modo puede observarse cómo los diodos clamp protegen la entrada del cir
 Otra opción es sustituir el clamp superior por un zener del valor que queremos recortar. El zener por el solo podría hacer el recorte inferior y superior, pero mantenemos el diodo schottky, porque la Vf es menor y el recorte inferior es más cercano al cero.
 
 <p align="center">
-  <img width="700" src="https://github.com/user-attachments/assets/bbed5e12-643e-47f7-bc3c-1b3b491d2340">
+  <img width="700" src="https://github.com/user-attachments/assets/f47961ee-f69a-4093-88f5-e08c8d5635e9">
 </p>
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/e80787d8-2669-45c2-9381-75a97a4300e0). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ylsp9gsz)
