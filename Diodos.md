@@ -152,20 +152,29 @@ Los clamper se utilizan principalmente en aplicaciones específicas de acondicio
 
 ## Diodos clamp de protección
 
-Es habitual utilizar diodos Schottky de bajo Vf para asegurar que una señal no excede los límites de entrada de un dispositivo. Por ejemplo, si se utilizan conversores analógicos-digitales (ADC) que tengan un rango de 0 a 5v, su rango máximo absoluto es de -0.5 a 5.5v. Con dos diodos de este tipo se eliminaría el riesgo de que una sobretensión o una señal de amplitud superior pueda dañar el dispositivo.
+Los diodos Schottky son diodos semiconductores caracterizados por una baja caída de tensión directa (Vf) y una conmutación rápida. Estas propiedades los hacen especialmente adecuados para la protección de entradas de circuitos electrónicos frente a sobretensiones.
 
-En la simulación siguiente puede jugarse con varios parámetros para entender cómo una señal de entrada se ve recortada en la salida.
+En muchas aplicaciones, como en las entradas de convertidores analógico–digitales o amplificadores operacionales, la señal de entrada solo puede mantenerse dentro de un rango de tensión determinado. Por ejemplo, un ADC con alimentación de 0 a 5 V suele admitir tensiones de entrada comprendidas aproximadamente entre −0,5 V y 5,5 V como valores máximos absolutos.
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Diodos%20Clamp%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ympho3j3)
+La utilización de dos diodos Schottky conectados a los niveles de referencia superior (Vsup) e inferior (Vinf) permite limitar la señal de entrada a ese rango seguro. Cuando la señal supera alguno de estos niveles, el diodo correspondiente entra en conducción y recorta la señal, evitando que alcance valores peligrosos. El nivel exacto de recorte depende de la tensión directa Vf del diodo utilizado.
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/b881aaac-36d9-4da5-afd0-b3b99f48ffa4)
+La simulación permite modificar los valores de Vsup y Vinf, así como seleccionar entre una señal de entrada senoidal o cuadrada con frecuencia configurable. En el dominio del tiempo se muestran tanto la señal de entrada como la señal de salida, indicando sus valores máximos y mínimos de tensión.
+
+De este modo puede observarse cómo los diodos clamp protegen la entrada del circuito limitando la amplitud de la señal y cómo el nivel de recorte está directamente relacionado con la caída de tensión directa de los diodos Schottky empleados.
+
+<p align="center">
+  <img width="700" src="https://github.com/user-attachments/assets/041940ea-7ae7-49b5-8369-3b22f4e386ee">
+</p>
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Diodos%20Clamp%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/22owdaku)
 
 Otra opción es sustituir el clamp superior por un zener del valor que queremos recortar. El zener por el solo podría hacer el recorte inferior y superior, pero mantenemos el diodo schottky, porque la Vf es menor y el recorte inferior es más cercano al cero.
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Diodos%20Clamp%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ylsp9gsz)
+<p align="center">
+  <img width="700" src="https://github.com/user-attachments/assets/bbed5e12-643e-47f7-bc3c-1b3b491d2340">
+</p>
 
-
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/e80787d8-2669-45c2-9381-75a97a4300e0)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/e80787d8-2669-45c2-9381-75a97a4300e0). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ylsp9gsz)
 <BR><BR>
 
 ## Clipping con zener
