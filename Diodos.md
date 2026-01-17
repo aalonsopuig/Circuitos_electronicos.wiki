@@ -133,7 +133,11 @@ Este tipo de circuito se utiliza habitualmente en:
 
 ### Comparación con elevación por divisor de tensión.
 
-Existen diferencias importantes entre el uso de un clamper y el empleo de un divisor de tensión con condensador de acoplo.
+Existen diferencias importantes entre el uso de un clamper y el empleo de un [divisor de tensión con condensador de acoplo](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Condensador#elevador-de-nivel-con-acoplo-capacitivo-y-divisor-de-tensi%C3%B3n).
+
+<p align="center">
+  <img width="400" src="https://github.com/user-attachments/assets/29169ef9-e814-453b-abb8-cdb7e5899a8c">
+</p>
 
 El clamper puede desplazar una señal prácticamente sin depender de su frecuencia, incluso a frecuencias muy bajas, siempre que la constante de tiempo RC sea suficientemente grande. En este caso, el condensador no actúa como un filtro paso alto clásico, sino como un elemento de almacenamiento de carga que mantiene el desplazamiento de nivel entre ciclos.
 
