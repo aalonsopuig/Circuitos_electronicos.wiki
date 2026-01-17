@@ -150,7 +150,7 @@ En la práctica, aunque los clamper pueden utilizarse para desplazar señales, e
 Los clamper se utilizan principalmente en aplicaciones específicas de acondicionamiento de señal, cuando se desea desplazar una señal alterna sin modificar su forma y la carga presenta una impedancia elevada, como en ciertas etapas de procesado analógico o en la adaptación a entradas de ADC.
 <BR><BR>
 
-## Diodos clamp de protección
+## Clamping de protección
 
 Los diodos Schottky son diodos semiconductores caracterizados por una baja caída de tensión directa (Vf) y una conmutación rápida. Estas propiedades los hacen especialmente adecuados para la protección de entradas de circuitos electrónicos frente a sobretensiones.
 
@@ -177,13 +177,18 @@ Otra opción es sustituir el clamp superior por un zener del valor que queremos 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/e80787d8-2669-45c2-9381-75a97a4300e0). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ylsp9gsz)
 <BR><BR>
 
-## Clipping con zener
+## Clipping con diodos Zener
 
-Una combinación de dos diodos zener enfrentados permiten hacer un clipping (recorte) en valores positivos y negativos en el valor de aproximadamente Vz + Vf, dependiendo del valor de R y del voltaje de la señal de entrada.  
+El clipping es una técnica de procesamiento de señal que consiste en recortar de forma intencionada la amplitud de una señal cuando supera determinados niveles de tensión. A diferencia del clamping, cuyo objetivo principal es la protección frente a sobretensiones, el clipping forma parte del funcionamiento normal del circuito y se utiliza deliberadamente para limitar o modificar la forma de la señal.
 
-Uilizado en aplicaciones de audio y de procesamiento de señales para mantener la amplitud de la señal dentro de un rango específico, evitando la distorsión que podría ser causada por sobrecargas.
+En aplicaciones de audio, como en pedales de guitarra y etapas de preamplificación, el clipping se emplea para controlar la amplitud de la señal y generar distintos tipos de distorsión, que dependen del tipo de diodos utilizados y de los niveles de recorte establecidos.
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Clipping%20zener%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ykj26rng)
+En esta simulación se utiliza una combinación de dos diodos Zener conectados en oposición, lo que permite realizar un recorte simétrico de la señal tanto en el semiciclo positivo como en el negativo. El nivel de clipping se sitúa aproximadamente en los valores ±(Vz + Vf), donde Vz es la tensión Zener y Vf la caída directa del diodo en conducción directa, dependiendo además del valor de la resistencia en serie y de la amplitud de la señal de entrada.
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/018b1a83-668c-49f6-a996-135e373dd7f2)
+<p align="center">
+  <img width="700" src="https://github.com/user-attachments/assets/07c1e96e-c3f4-4fc7-a44b-a81522d58964">
+</p>
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Clipping%20zener%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/25amxgdy)
+
 
