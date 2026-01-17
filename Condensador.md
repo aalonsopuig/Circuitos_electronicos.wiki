@@ -58,10 +58,32 @@ En el caso del condensador de acoplo, puede observarse cómo se elimina la compo
 
 Asimismo, se muestra el efecto de un condensador de desacoplo, que permite el paso de la componente continua hacia la carga mientras atenúa la componente alterna superpuesta, representada en este caso como una fuente de ruido. Este uso es habitual para estabilizar tensiones de alimentación y reducir perturbaciones no deseadas.
 
+<p align="center">
+  <img width="600" src="https://github.com/user-attachments/assets/9afcc477-f37a-4bc7-9c89-63248da4b905">
+</p>
+
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Condensador%20acoplo%20desacoplo%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/225uxlk6)
+<BR><BR>
+
+## Elevador de nivel con acoplo capacitivo y divisor de tensión
+
+Esta simulación muestra una configuración habitual en la entrada de amplificadores, cuyo objetivo es desplazar una señal alterna alrededor de un nivel de tensión adecuado para la polarización de la etapa siguiente, manteniendo aislada la componente continua de la fuente de señal.
+
+El circuito está formado por un condensador de acoplo seguido de un divisor de tensión resistivo (R1 y R2), que fija el nivel de continua de la señal de salida. De este modo, la señal de entrada se superpone a una tensión de referencia definida por el divisor, elevando su nivel medio sin modificar directamente la fuente original.
+
+La simulación dispone de dos fuentes de entrada conmutables: una señal senoidal y una señal cuadrada, ambas con frecuencia ajustable. Esto permite comprobar que esta técnica es adecuada para señales senoidales o suavemente variables, pero no resulta apropiada para señales cuadradas, cuya forma se ve distorsionada debido al comportamiento de filtro paso alto introducido por el condensador de acoplo.
+
+El valor del condensador de acoplo, así como los valores del divisor de tensión (R1 y R2), pueden ajustarse para observar su influencia en el desplazamiento de nivel y en la forma de la señal de salida. La carga conectada a la salida también es ajustable, permitiendo analizar el efecto de la impedancia de carga sobre el funcionamiento del circuito.
+
+En el dominio del tiempo se muestran las señales de entrada y de salida, indicando sus valores máximos y mínimos. Esto permite visualizar claramente cómo el divisor de tensión fija el nivel medio de la señal de salida y cómo dicho nivel depende de los valores seleccionados.
+
+Este tipo de configuración se utiliza de forma generalizada en la entrada de amplificadores para fijar el punto de polarización de transistores u amplificadores operacionales, siendo una solución sencilla, estable y predecible cuando se trabaja con señales alternas dentro de un rango de frecuencias determinado.
 
 <p align="center">
-  <img width="550" src="https://github.com/user-attachments/assets/9afcc477-f37a-4bc7-9c89-63248da4b905">
+  <img width="850" src="https://github.com/user-attachments/assets/dea0b859-8c73-4d30-a058-64d6211da922">
 </p>
+
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Elevador_con_acoplo_capacitivo_y_divisor%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/22s9gw84)
+
 
 
