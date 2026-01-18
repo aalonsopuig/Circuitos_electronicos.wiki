@@ -166,24 +166,35 @@ Con este entorno pueden estudiarse amplificadores en emisor común, circuitos de
 
 ## Interruptor crepuscular basado en transistor NPN
 
-Interruptor crepuscular con transistor NPN. cuando la luz baja, el divisor de tensión entrega más de 700mV a la base del transistor y lo polariza, permitiendo la activación del relé. Con el relé podríamos activar una lámpara grande.
+Un interruptor crepuscular es un circuito electrónico que activa o desactiva una carga en función del nivel de iluminación ambiental, encendiéndola cuando la luz disminuye y apagándola cuando la iluminación es suficiente.
 
-* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Interruptor%20crepuscular_bjt_rele%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/29slk77c)
-* Vídeo explicativo corto [AQUÍ](https://youtube.com/shorts/VPzUTacD5W8?feature=share)
+Este circuito implementa un interruptor crepuscular sencillo utilizando un transistor bipolar NPN como elemento de control. Su función es activar una carga cuando el nivel de iluminación desciende por debajo de un determinado umbral.
+
+El sensor de luz, junto con una resistencia fija, forma un divisor de tensión cuya salida se aplica a la base del transistor. Cuando la iluminación es alta, la tensión en la base permanece por debajo del umbral de conducción y el transistor se mantiene en corte. A medida que la luz disminuye, el valor de la resistencia del sensor aumenta y la tensión entregada por el divisor se eleva.
+
+Cuando la tensión en la base supera aproximadamente los 700 mV, el transistor entra en conducción y se polariza, permitiendo el paso de corriente por el relé. El relé se activa y conmuta sus contactos, lo que permite controlar cargas de mayor potencia, como una lámpara de alumbrado.
 
 <p align="center">
-  <img width="640" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/58366c6b-e237-4394-a064-7e1230ce698c">
+  <img width="640" src="https://github.com/user-attachments/assets/1a6a9211-a530-42f1-a185-b1a7a2d10597">
 </p>
 
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Interruptor%20crepuscular_bjt_rele%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/28nma2nb)
+* Vídeo explicativo corto [AQUÍ](https://youtube.com/shorts/VPzUTacD5W8?feature=share)
+<BR><BR>
 
-**Montaje en protoboard**:
+### Montaje en protoboard
+
+El circuito se presenta tanto en simulación como en montaje real sobre protoboard, acompañado de su listado de componentes. Esto permite analizar su funcionamiento teórico, comprobarlo de forma práctica y entender el uso del transistor como interfaz entre un sensor analógico y una carga de mayor potencia.
+
+Este tipo de interruptor se utiliza habitualmente en sistemas de encendido automático de iluminación y en aplicaciones de control dependientes de la luz ambiental.
 
 <p align="center">
   <img width="500" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/06a6e48a-0cce-4f11-8452-5acc51d890a2">
 </p>
 
 
-**Listado de componentes**:
+### Listado de componentes
+
 - Relé
 - Potenciómetro 100k
 - Fotorresistencia
@@ -191,18 +202,23 @@ Interruptor crepuscular con transistor NPN. cuando la luz baja, el divisor de te
 - Transistor bipolar NPN BC547 o similar
 - Diodo rectificador 1N4004
 - Bombilla (o bien LED + Resistencia 1k para demostrador)
-
 <BR><BR>
 
 ## Alternancia de leds con dos transistores BJT
 
-Esta simulación muestra un circuito que utiliza un divisor de voltaje o un pulso TTL (dependiendo de la posición del switch) para manejar dos LEDs (L1 y L2) a través de dos transistores BJT (Q1 y Q2). Dependiendo del nivel de voltaje en el punto A, que es ajustado por el divisor de voltaje (o el pulso TTL), el transistor Q1 puede activarse (saturación) o desactivarse (corte). Si Q1 se activa, el LED L1 se enciende. Simultáneamente, Q2 tendrá un comportamiento inverso a Q1, desactivándose (corte) cuando Q1 está activado (saturación) y viceversa. Esto hace que L2 se encienda solo cuando Q1 está desactivado (corte) y Q1 activado (saturación). El sistema podría ser utilizado para indicar si una señal está por encima o por debajo de un umbral determinado.
+Esta simulación muestra un circuito que permite encender alternativamente dos LEDs utilizando dos transistores bipolares (Q1 y Q2), en función del nivel de una señal de control.
 
+La señal aplicada al punto A puede seleccionarse mediante un conmutador, pudiendo proceder de un divisor de tensión ajustable o de un pulso lógico tipo TTL. En función del nivel de tensión en ese punto, el transistor Q1 entra en conducción (saturación) o permanece en corte. Cuando Q1 se satura, el LED L1 se enciende.
+
+De forma complementaria, el transistor Q2 presenta un comportamiento inverso al de Q1. Cuando Q1 está en saturación, Q2 permanece en corte, y cuando Q1 está en corte, Q2 se activa, encendiendo el LED L2. Este comportamiento provoca una alternancia clara entre ambos LEDs, de modo que solo uno de ellos está encendido en cada instante.
+
+El circuito puede utilizarse como indicador de umbral, permitiendo visualizar si una señal se encuentra por encima o por debajo de un nivel determinado. Asimismo, puede servir como base para aplicaciones muy sencillas de señalización, como una gestión elemental de semáforos o sistemas de indicación visual.
+
+<p align="center">
+  <img width="640" src="https://github.com/user-attachments/assets/d735e516-9228-47c1-b508-b7a959363ddd">
+</p>
 
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20Leds%20alternos%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2a7ga3tt)
 
-<p align="center">
-  <img width="640" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/95d663e1-c0a9-4e28-83b3-8690fd8e3fe5">
-</p>
 
 
