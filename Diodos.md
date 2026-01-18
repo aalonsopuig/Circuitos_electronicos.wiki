@@ -56,9 +56,7 @@ El diodo Zener permite fijar una tensión aproximadamente constante entre sus te
 
 Para que el diodo Zener funcione correctamente es necesaria una resistencia en serie entre la fuente de alimentación y el propio Zener, que limite la corriente y disipe la energía sobrante tras el recorte de tensión.
 
-### Regulación solo con Zener
-
-En esta simulación se utiliza únicamente un diodo Zener para obtener una tensión estabilizada de 12 V. Es posible variar el voltaje de la fuente y el valor de la carga conectada a la salida, observando cómo la tensión se mantiene aproximadamente constante dentro de los límites de funcionamiento del Zener.En esta simulación se utiliza únicamente un diodo Zener para obtener una tensión estabilizada. El Zener empleado presenta una tensión Zener (Vf) de 12,1 V, por lo que la tensión de salida se sitúa aproximadamente en ese valor. Es posible variar el voltaje de la fuente y el valor de la carga conectada a la salida, observando cómo la tensión se mantiene próxima a la tensión Zener dentro de los límites de funcionamiento del circuito.
+En esta simulación se utiliza únicamente un diodo Zener para obtener una tensión estabilizada. El Zener empleado presenta una tensión Zener (Vz) de 12,1 V, por lo que la tensión de salida se sitúa aproximadamente en ese valor. Es posible variar el voltaje de la fuente y el valor de la carga conectada a la salida, observando cómo la tensión se mantiene próxima a la tensión Zener dentro de los límites de funcionamiento del circuito.
 
 En este tipo de regulación, la corriente disponible para la carga suele estar limitada a valores del orden de decenas de miliamperios, dependiendo del modelo de Zener y valor de resistencia.
 
