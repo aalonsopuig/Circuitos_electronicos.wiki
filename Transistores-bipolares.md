@@ -138,6 +138,7 @@ Puedes acceder a todos los ficheros del proyecto (Esquemático, PCB, BOM, Gerber
 ## Tester de transistor bipolar en emisor común
 
 Esta simulación actúa como un banco de pruebas altamente configurable para el estudio del transistor bipolar NPN en configuración de emisor común. Su objetivo no es mostrar un único circuito, sino permitir la exploración sistemática del comportamiento del transistor bajo distintas condiciones de polarización, excitación y carga.
+<BR><BR>
 
 <p align="center">
   <img width="850" src="https://github.com/user-attachments/assets/bc3d23c3-1007-401a-9a1b-3069cfa88824">
