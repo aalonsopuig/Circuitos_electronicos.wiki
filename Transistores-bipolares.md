@@ -54,6 +54,25 @@ El simulador permite variar la tensión de entrada y observar cómo la tensión 
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20como%20seguidor%20de%20tensi%C3%B3n%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/28ph7nf9)
 <BR><BR>
 
+### Regulación con Zener y transistor
+
+En esta segunda simulación se emplea un diodo Zener junto con un transistor configurado como seguidor de tensión. El Zener utilizado tiene una tensión Zener (Vf) de 5,6 V, que actúa como referencia.
+
+La tensión de salida es aproximadamente igual a la tensión del Zener menos la caída base-emisor del transistor. En este caso, al restar una caída típica de unos 0,7 V, la tensión de salida resulta de aproximadamente 4,9 V.
+
+Esta simulación permite seleccionar entre una fuente de alimentación continua estable de 12 V y una fuente de 10,8 V con fluctuaciones de tensión (ripple), simulando el comportamiento de una fuente de alimentación no regulada. De este modo puede observarse cómo el conjunto Zener-transistor atenúa las variaciones de la tensión de entrada y proporciona una salida más estable.
+
+En esta configuración, el transistor se encarga de suministrar la corriente a la carga, permitiendo entregar corrientes considerablemente mayores, del orden de cientos de miliamperios o incluso algunos amperios, dependiendo del transistor empleado.
+
+<p align="center">
+  <img width="600" src="https://github.com/user-attachments/assets/68dff2c9-7dd3-462b-b2ee-a90373027c89">
+</p>
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Regulaci%C3%B3n%20con%20zener%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ynw95syf)
+
+La comparación entre ambas simulaciones permite apreciar las diferencias entre la regulación simple con Zener y la regulación asistida por transistor, tanto en capacidad de corriente como en nivel de tensión de salida.
+<BR><BR>
+
 ## Transistor bipolar para adaptación de niveles lógicos
 
 Esta simulación muestra cómo utilizar un transistor bipolar NPN para adaptar niveles lógicos entre circuitos que operan a distintas tensiones, en este caso entre 3,3 V y 5 V, permitiendo la comunicación bidireccional.
