@@ -54,9 +54,9 @@ El simulador permite variar la tensión de entrada y observar cómo la tensión 
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20como%20seguidor%20de%20tensi%C3%B3n%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/28ph7nf9)
 <BR><BR>
 
-### Regulación con Zener y transistor
+## Regulación con Zener y transistor
 
-En esta segunda simulación se emplea un diodo Zener junto con un transistor configurado como seguidor de tensión. El Zener utilizado tiene una tensión Zener (Vf) de 5,6 V, que actúa como referencia.
+En esta simulación se emplea un diodo Zener junto con un transistor configurado como seguidor de tensión. El Zener utilizado tiene una tensión Zener (Vf) de 5,6 V, que actúa como referencia.
 
 La tensión de salida es aproximadamente igual a la tensión del Zener menos la caída base-emisor del transistor. En este caso, al restar una caída típica de unos 0,7 V, la tensión de salida resulta de aproximadamente 4,9 V.
 
@@ -69,8 +69,6 @@ En esta configuración, el transistor se encarga de suministrar la corriente a l
 </p>
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Regulaci%C3%B3n%20con%20zener%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ynw95syf)
-
-La comparación entre ambas simulaciones permite apreciar las diferencias entre la regulación simple con Zener y la regulación asistida por transistor, tanto en capacidad de corriente como en nivel de tensión de salida.
 <BR><BR>
 
 ## Transistor bipolar para adaptación de niveles lógicos
