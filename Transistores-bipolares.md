@@ -69,6 +69,72 @@ La simulación permite observar cómo los niveles lógicos se traducen de un dom
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20como%20adaptador%20de%20niveles%20logicos%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/295achd2)
 <BR><BR>
 
+## Transistor bipolar en sus tres modos de configuración: EC, BC y CC
+
+Esta simulación muestra un transistor bipolar NPN conectado en sus tres configuraciones clásicas: emisor común (EC), base común (BC) y colector común (CC), permitiendo comparar su comportamiento y sus aplicaciones más habituales.
+
+En la configuración de emisor común (EC), el emisor se utiliza como referencia común para la entrada y la salida. Es la configuración más empleada, ya que proporciona amplificación de corriente y de tensión, además de una inversión de fase entre la señal de entrada y la de salida.
+
+En la configuración de base común (BC), la base es el punto común entre entrada y salida. Esta configuración no invierte la señal y presenta una ganancia de tensión elevada, pero una ganancia de corriente cercana a la unidad. Se utiliza principalmente en aplicaciones de alta frecuencia debido a su buen comportamiento dinámico.
+
+En la configuración de colector común (CC), también conocida como seguidor de emisor, el colector es el nodo común. En este caso no existe amplificación de tensión, pero sí una elevada ganancia de corriente y una baja impedancia de salida, lo que la hace adecuada para adaptación de impedancias.
+
+La simulación permite observar las diferencias de ganancia, fase e impedancia entre las tres configuraciones y comprender por qué cada una se utiliza en aplicaciones distintas.
+
+<p align="center">
+  <img width="850" src="https://github.com/user-attachments/assets/4bd5c967-1ada-4ef7-b0d3-5f403d740a4a">
+</p>
+
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20tres%20modos%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2cu8prsm)
+<BR><BR>
+
+## Amplificador con transistor bipolar en emisor común
+
+El amplificador con transistor bipolar en configuración de emisor común es uno de los circuitos clásicos de la electrónica analógica básica y constituye un ejemplo fundamental para entender cómo un transistor puede amplificar señales de pequeña amplitud.
+
+En esta configuración, el transistor se polariza de forma que trabaje en su región activa, permitiendo que pequeñas variaciones de tensión en la base produzcan variaciones mayores de tensión en el colector. El circuito proporciona amplificación de tensión y de corriente, e introduce una inversión de fase entre la señal de entrada y la de salida.
+
+El uso de condensadores de acoplo permite aislar las componentes de continua entre las distintas etapas del circuito, mientras que la red de resistencias fija el punto de trabajo del transistor, asegurando un funcionamiento estable. La resistencia de emisor contribuye a la estabilidad térmica y al control de la ganancia, y puede estar parcialmente desacoplada en alterna mediante un condensador.
+
+En este ejemplo se dispone de la simulación del circuito, del montaje real sobre protoboard y del diseño completo del PCB, lo que permite recorrer todo el proceso habitual de diseño electrónico: análisis teórico, simulación, implementación práctica y fabricación de una placa de circuito impreso.
+
+Este tipo de amplificador se utiliza como etapa de entrada o preamplificación en numerosos sistemas electrónicos, especialmente cuando se trabaja con señales de bajo nivel procedentes de sensores o fuentes analógicas.
+
+<p align="center">
+  <img width="500" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/3513ada0-4ccf-40d6-9495-117bb7a7d4f3">
+</p>
+
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Amplificador%20con%20transistor%20bipolar%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/2a3jg3m7)
+* Video explicativo [AQUÍ](https://youtu.be/Zix5Zpu6YnE)
+
+### Montaje en protoboard
+
+<p align="center">
+  <img width="600" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/ffbe7200-c3d9-41d3-bf33-90555ab9caf1">
+</p>
+
+
+### Listado de componentes
+
+- Transistor bipolar NPN BC547 o similar
+- 2 Condensador 100nF
+- Condensador electrolítico 1uF
+- Resistencia 1.5k
+- Resistencia 220 ohm
+- Resistencia 10 ohm
+- Resistencia 100 ohm
+<br>
+
+### Diseño de PCB
+
+En este caso hemos realizado el diseño del PCB con KiCad. 
+<p align="center">
+  <img width="600" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/aae3d7c8-8177-4946-8363-0d7146babd8a">
+</p>
+
+Puedes acceder a todos los ficheros del proyecto (Esquemático, PCB, BOM, Gerbers) [AQUÍ](https://github.com/aalonsopuig/KiCad_Ejemplos/tree/main/Amplificador%20de%20baja%20se%C3%B1al)<br>
+<BR><BR>
+
 ## Tester de transistor bipolar en emisor común
 
 Circuito simulador para pruebas sobre transistor BJT NPN en Emisor Común. Interesante para entender y explicar el funcionamiento de los transistores bipolares.
@@ -83,52 +149,6 @@ Circuito simulador para pruebas sobre transistor BJT NPN en Emisor Común. Inter
 Vídeo explicativo de su uso:
 
 [![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/2e2f9104-c849-43c8-a7ac-36955e877f88)](https://www.youtube.com/watch?v=Us1msHZIksM)
-
-<BR><BR>
-
-## Amplificador con transistor bipolar en Emisor Común
-
-Un clásico de la electrónica básica es el ejemplo de un transistor bipolar en modo emisor común para amplificar pequeñas señales, como en la imagen siguiente.
-
-<p align="center">
-  <img width="500" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/3513ada0-4ccf-40d6-9495-117bb7a7d4f3">
-</p>
-
-
-Para simularlo utilizamos Falstad.
-
-* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Amplificador%20con%20transistor%20bipolar%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/2a3jg3m7)
-
-Disponemos así mismo de un vídeo explicativo del circuito: <br><br>
-
-[![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/c2d2a1ea-1b96-490e-89f3-1d8d4417a92c)](https://youtu.be/Zix5Zpu6YnE)
-
-
-**Montaje en protoboard**:
-
-<p align="center">
-  <img width="600" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/ffbe7200-c3d9-41d3-bf33-90555ab9caf1">
-</p>
-
-
-**Listado de componentes**:
-- Transistor bipolar NPN BC547 o similar
-- 2 Condensador 100nF
-- Condensador electrolítico 1uF
-- Resistencia 1.5k
-- Resistencia 220 ohm
-- Resistencia 10 ohm
-- Resistencia 100 ohm
-
-<br>
-**Diseño de PCB**:<br>
-
-En este caso hemos realizado el diseño del PCB con KiCad. 
-Puedes acceder a todos los ficheros del proyecto (Esquemático, PCB, BOM, Gerbers) [AQUÍ](https://github.com/aalonsopuig/KiCad_Ejemplos/tree/main/Amplificador%20de%20baja%20se%C3%B1al)<br>
-
-<p align="center">
-  <img width="600" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/aae3d7c8-8177-4946-8363-0d7146babd8a">
-</p>
 
 <BR><BR>
 
@@ -173,16 +193,4 @@ Esta simulación muestra un circuito que utiliza un divisor de voltaje o un puls
   <img width="640" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/95d663e1-c0a9-4e28-83b3-8690fd8e3fe5">
 </p>
 
-<BR><BR>
-
-## Transistor bipolar en sus tres modos EC, BC y CC
-
-Muestra el transistor NPN en sus modos Emisor Común (EC), Base Común (BC) y Colector Común (CC)
-
-* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20tres%20modos%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2cu8prsm)
-
-
-<p align="center">
-  <img width="850" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/ca656f68-3ecd-48c8-b357-40da4cd6fb41">
-</p>
 
