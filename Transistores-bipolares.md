@@ -137,19 +137,30 @@ Puedes acceder a todos los ficheros del proyecto (Esquemático, PCB, BOM, Gerber
 
 ## Tester de transistor bipolar en emisor común
 
-Circuito simulador para pruebas sobre transistor BJT NPN en Emisor Común. Interesante para entender y explicar el funcionamiento de los transistores bipolares.
+Esta simulación actúa como un banco de pruebas altamente configurable para el estudio del transistor bipolar NPN en configuración de emisor común. Su objetivo no es mostrar un único circuito, sino permitir la exploración sistemática del comportamiento del transistor bajo distintas condiciones de polarización, excitación y carga.
 
-* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20modo%20comun%20tester%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/25hkowmo)
+El elemento central de la simulación es un transistor NPN, alrededor del cual se pueden configurar múltiples bloques funcionales. En la entrada pueden seleccionarse distintas fuentes de señal: una fuente de corriente configurable, una señal senoidal de frecuencia ajustable, un barrido senoidal en frecuencia y una señal cuadrada de 1,4 kHz y 5 V. Las señales senoidal y de barrido se acoplan a través de un condensador Cin configurable, mientras que las otras fuentes se inyectan directamente.
+
+La polarización del transistor se realiza mediante un divisor resistivo Rb1/Rb2, cuyo valor de Rb2 es ajustable. Este divisor puede activarse o desconectarse, lo que permite comparar situaciones de amplificación en región activa con aplicaciones de conmutación en corte y saturación. Antes de la base se incluye una resistencia Rin configurable, que permite simular desde entradas de baja impedancia hasta condiciones típicas de conmutación.
+
+En el colector, mediante un conmutador, puede seleccionarse una carga resistiva Rc alimentada por una fuente de tensión ajustable, o bien una carga inductiva formada por la bobina de un relé con su correspondiente diodo de flyback. En este último caso, el relé permite accionar una carga de ejemplo, ilustrando el uso del transistor como elemento de conmutación para cargas inductivas.
+
+El emisor se conecta a masa a través de una resistencia Re configurable, en paralelo con un condensador de 1 µF, lo que permite estudiar el efecto de la realimentación en continua y el desacoplo en alterna.
+
+La simulación ofrece múltiples puntos de salida: señal en el emisor con carga de alta impedancia, señal en el colector con carga de alta impedancia y señal en el colector acoplada mediante un condensador Cout configurable. Esto permite observar directamente el comportamiento del circuito en continua y en alterna.
+
+Se incluyen medidas instantáneas de tensiones y corrientes en los terminales del transistor (Vbe, Vce, Vcb, Ib, Ic, Ie), así como gráficas en el dominio del tiempo. Además, se muestran aproximaciones a las curvas características de entrada (Vb/Ib) y de salida (Vc/Ic), lo que permite visualizar la recta de carga y el punto de funcionamiento Q.
+
+Como complemento didáctico, la simulación incorpora un “tester” de transistor integrado que, mediante indicadores visuales, muestra si el transistor se encuentra en corte, en región activa o en saturación, proporcionando una referencia inmediata del estado de funcionamiento.
+
+Con este entorno pueden estudiarse amplificadores en emisor común, circuitos de conmutación, seguidores de tensión y otros comportamientos derivados, convirtiendo la simulación en una herramienta especialmente útil para comprender de forma global el funcionamiento de los transistores bipolares en aplicaciones reales.
 
 <p align="center">
-  <img width="850" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/9f023863-6f2a-47af-8915-869685703a3e">
+  <img width="850" src="https://github.com/user-attachments/assets/bc3d23c3-1007-401a-9a1b-3069cfa88824">
 </p>
 
-
-Vídeo explicativo de su uso:
-
-[![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/2e2f9104-c849-43c8-a7ac-36955e877f88)](https://www.youtube.com/watch?v=Us1msHZIksM)
-
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20modo%20comun%20tester%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/25hkowmo)
+* Vídeo explicativo [AQUÍ](https://www.youtube.com/watch?v=Us1msHZIksM)
 <BR><BR>
 
 ## Interruptor crepuscular basado en transistor NPN
