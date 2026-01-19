@@ -1,4 +1,41 @@
-# Control analógico de motor DC con MOSFET
+Un transistor de efecto de campo es un dispositivo semiconductor en el que la corriente que circula entre dos terminales se controla mediante un campo eléctrico aplicado a un tercer terminal. A diferencia de los transistores bipolares, los FET presentan una impedancia de entrada muy elevada y un control basado en tensión, lo que los hace especialmente adecuados para amplificación de señales, conmutación eficiente y aplicaciones que requieren bajo consumo en la etapa de control, desde circuitos de pequeña señal hasta electrónica de potencia.
+<BR><BR>
+En esta página veremos algunas simulaciones y desarrollos que complementan el libro [Electrónica Analógica y Digital](https://github.com/aalonsopuig/Circuitos_electronicos/wiki)
+<BR><BR>
+
+## E-MOSFET de canal N como conmutador
+
+Esta simulación muestra el funcionamiento de un MOSFET de enriquecimiento de canal N (e-MOSFET) utilizado como conmutador controlado por tensión.
+
+La compuerta se excita mediante una señal cuadrada cuyo nivel alto (V Pulso) puede ajustarse para observar cómo influye en la conducción del MOSFET. El drenador está conectado a una fuente de alimentación Vcc (ajustable) a través de una resistencia de 10 kΩ, que actúa como resistencia de pull-up. La tensión de salida se toma en el drenador.
+
+Cuando la tensión de compuerta es insuficiente, el MOSFET permanece en corte y la resistencia de pull-up eleva la salida hasta Vcc. Cuando la tensión de compuerta supera el umbral y el MOSFET conduce, el drenador se aproxima a masa, produciendo un nivel bajo en la salida. Por este motivo, la señal de salida en el drenador aparece invertida respecto a la señal aplicada a la compuerta.
+
+La simulación permite comprobar el comportamiento de conmutación del MOSFET y la influencia del nivel de control y de Vcc en la salida.
+
+<p align="center">
+  <img width="600" src="https://github.com/user-attachments/assets/f1385b3a-347a-4107-8a60-e34a5a6a32b1">
+</p>
+
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Mosfet_conmutador%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2xk7chtj)
+<BR><BR>
+
+## MOSFET de canal N para adaptación de niveles lógicos
+
+Esta simulación muestra el uso de un MOSFET de canal N como adaptador de niveles lógicos entre circuitos digitales que operan a distintas tensiones, por ejemplo entre 3,3 V y 5 V, permitiendo la comunicación bidireccional.
+
+El circuito aprovecha la elevada impedancia de entrada de la compuerta y el comportamiento bidireccional del canal del MOSFET cuando conduce. De este modo, una señal lógica procedente de un dominio de 3,3 V puede comunicarse correctamente con un circuito a 5 V, y viceversa, sin forzar tensiones fuera del rango admisible por ninguno de los dispositivos.
+
+La simulación permite observar cómo los niveles lógicos se traducen automáticamente entre ambos dominios de tensión manteniendo la integridad de la señal, lo que hace esta configuración especialmente adecuada para la interconexión de microcontroladores, sensores y periféricos digitales con diferentes tensiones de alimentación.
+
+<p align="center">
+  <img width="700" src="https://github.com/user-attachments/assets/47bcfab1-7687-4fb9-bcb2-1ca9b6cea4cd">
+</p>
+
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Mosfet_adaptacion_niveles%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/24gsxd33)
+<BR><BR>
+
+## Control analógico de motor DC con MOSFET
 
 Básicamente se trata de un control analógico en modo seguidor (Drenador común, DC), que permite controlar el voltaje de salida en función del voltaje de entrada mediante un divisor de tensión resistivo. Permite el control de motores u otras cargas entregando un voltaje variable. 
 
@@ -19,9 +56,9 @@ Montaje en protoboard:
 - Potenciómetro 100k
 - Transistor MOSFET de canal N. Por ejemplo IRF620
 - Diodo rectificador 1N4004 (Flyback) 
+<BR><BR>
 
-***
-# Control digital (PWM) de motor DC con MOSFET
+## Control digital (PWM) de motor DC con MOSFET
 
 Al enviar una señal PWM (Pulse Width Modulation) entre 0 y 5V a la puerta del MOSFET, lo hacemos saltar entre los modos de corte y saturación, haciendo de interruptor. Esto hace que al motor le llegue una señal PWM entre 0 y VCC. El efecto que tiene en el motor es similar a si recibiese una tensión continua de valor igual al valor eficaz de la señal PWM recibida. Por ello se controla su velocidad en función del DutyCycle
 
@@ -57,8 +94,9 @@ En caso de usarse un MOSFET que no sea de nivel lógico (ej BS170, IFR620,...), 
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/8fb34493-f37e-4c34-a387-7a6648bfb19b)
 
-***
-# Control de nivel de luz con MOSFET
+<BR><BR>
+
+## Control de nivel de luz con MOSFET
 
 Utilizamos dos pulsadores para aumentar o disminuir la carga de un condensador que establece un voltaje de puerta (Gate) en el MOSFET. De este modo el MOSFET permite aumentar o disminuir la intensidad de la bombilla. 
 
