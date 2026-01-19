@@ -7,4 +7,6 @@ En esta página encontrarás descripciones de erratas y aclaraciones del libro E
 ***
 **Corrección**: Pg 75. En Seguidor de voltaje, donde pone "el voltaje de salida es igual al de entrada menos 0.7V" debe poner "el voltaje de salida es igual al de entrada menos VBE"
 ***
+**Corrección**: Pg 86. El esquema de conmutación con E-MOSFET canal P es incorrecto y debe desecharse
+***
 **Corrección**: Pg 112. En la fórmula del amplificador restador, V1 y V2 están intercambiados. La fórmula correcta es Vout=(V2-V1)*Rf/R1
