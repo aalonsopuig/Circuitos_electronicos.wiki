@@ -37,19 +37,28 @@ La simulación permite observar cómo los niveles lógicos se traducen automáti
 
 ## Control analógico de motor DC con MOSFET
 
-Básicamente se trata de un control analógico en modo seguidor (Drenador común, DC), que permite controlar el voltaje de salida en función del voltaje de entrada mediante un divisor de tensión resistivo. Permite el control de motores u otras cargas entregando un voltaje variable. 
+Esta simulación muestra un control analógico de un motor de corriente continua utilizando un MOSFET de canal N en configuración de seguidor, también conocida como drenador común.
 
-_Nota: Esta no es una forma ideal de controlar un motor debido al calor residual producido por el MOSFET. La conmutación digital de ancho de pulso variable es un método mucho más eficiente_. 
+La tensión aplicada a la compuerta del MOSFET se obtiene mediante un divisor de tensión resistivo, lo que permite variar de forma continua el nivel de control. Como resultado, la tensión presente en la salida sigue a la tensión de entrada, con la correspondiente caída asociada al MOSFET, permitiendo alimentar el motor con un voltaje ajustable.
+
+Este tipo de configuración permite controlar la velocidad de motores DC u otras cargas variando la tensión aplicada, y resulta sencilla de implementar desde el punto de vista conceptual.
+
+No obstante, este método no es eficiente, ya que el MOSFET disipa una potencia considerable en forma de calor al trabajar en región lineal. Por este motivo, el control mediante modulación por ancho de pulso (PWM) en conmutación es una solución mucho más eficiente y habitual en aplicaciones prácticas. 
+
+<p align="center">
+  <img width="600" src="https://github.com/user-attachments/assets/c479bd98-57ff-4fcc-b4aa-17408411e19d">
+</p>
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Control%20analogico%20motor%20DC%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ywkb2qas)
 * Video corto mostrando un circuito en funcionamiento [AQUÍ](https://youtube.com/shorts/zTVO5Rs1RG4?si=Af1lHlSbqRJYunWF)
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/de633fea-dd18-4850-938b-40bccbc77549)
 
-Montaje en protoboard:
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/f57a340f-4f73-46ce-b39c-b4f885eddaec)
+### Montaje en protoboard
 
+<p align="center">
+  <img width="600" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/f57a340f-4f73-46ce-b39c-b4f885eddaec">
+</p>
 
 **Listado de componentes**:
 - Motor DC
