@@ -215,7 +215,7 @@ Esta simulación actúa como un banco de pruebas altamente configurable para el 
 <BR><BR>
 
 <p align="center">
-  <img width="850" src="https://github.com/user-attachments/assets/07a570ee-0dac-43ec-950e-5307762fa1ec">
+  <img width="850" src="https://github.com/user-attachments/assets/6def1c8d-53a0-4faf-9656-13321e5d1da9">
 </p>
 
 El elemento central de la simulación es un transistor NPN, alrededor del cual se pueden configurar múltiples bloques funcionales. En la entrada pueden seleccionarse distintas fuentes de señal: una fuente de corriente ajustable (I_in), una señal senoidal (Onda seno) de frecuencia ajustable (F_in), un barrido senoidal en frecuencia (AC 20Hz a 20kHz) y una señal cuadrada de frecuencia ajustable (F_in). Las señales senoidal y de barrido se acoplan a través de un condensador (Cin) ajustable, mientras que las otras fuentes se inyectan directamente.
@@ -238,8 +238,9 @@ Con este entorno pueden estudiarse amplificadores en emisor común, circuitos de
 
 * [Versión Falstad](https://github.com/user-attachments/assets/f7051750-85ad-4e31-8341-6060c505066b). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/288d7krg)
 * Vídeo explicativo [AQUÍ](https://www.youtube.com/watch?v=Us1msHZIksM)
+<BR><BR>
 
-### Guía de experimentos
+### Uso del Banco de pruebas
 
 A continuación se proponen una serie de experimentos para utilizar este banco de pruebas de forma estructurada y comprender los conceptos fundamentales asociados al transistor bipolar.
 
