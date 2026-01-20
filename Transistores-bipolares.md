@@ -209,33 +209,114 @@ El circuito puede utilizarse como indicador de umbral, permitiendo visualizar si
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20Leds%20alternos%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2a7ga3tt)
 <BR><BR>
 
-## Tester de transistor bipolar en emisor común
+## Banco de pruebas de transistor bipolar
 
-Esta simulación actúa como un banco de pruebas altamente configurable para el estudio del transistor bipolar NPN en configuración de emisor común. Su objetivo no es mostrar un único circuito, sino permitir la exploración sistemática del comportamiento del transistor bajo distintas condiciones de polarización, excitación y carga.
+Esta simulación actúa como un banco de pruebas altamente configurable para el estudio del transistor bipolar NPN. Su objetivo no es mostrar un único circuito, sino permitir la exploración sistemática del comportamiento del transistor bajo distintas condiciones de polarización, excitación y carga, de forma similar a lo que se haría en un laboratorio real.
 <BR><BR>
 
 <p align="center">
   <img width="850" src="https://github.com/user-attachments/assets/07a570ee-0dac-43ec-950e-5307762fa1ec">
 </p>
 
-El elemento central de la simulación es un transistor NPN, alrededor del cual se pueden configurar múltiples bloques funcionales. En la entrada pueden seleccionarse distintas fuentes de señal: una fuente de corriente configurable, una señal senoidal de frecuencia ajustable, un barrido senoidal en frecuencia y una señal cuadrada de 1,4 kHz y 5 V. Las señales senoidal y de barrido se acoplan a través de un condensador Cin configurable, mientras que las otras fuentes se inyectan directamente.
+El elemento central de la simulación es un transistor NPN, alrededor del cual se pueden configurar múltiples bloques funcionales. En la entrada pueden seleccionarse distintas fuentes de señal: una fuente de corriente ajustable (I_in), una señal senoidal (Onda seno) de frecuencia ajustable (F_in), un barrido senoidal en frecuencia (AC 20Hz a 20kHz) y una señal cuadrada de frecuencia ajustable (F_in). Las señales senoidal y de barrido se acoplan a través de un condensador (Cin) ajustable, mientras que las otras fuentes se inyectan directamente.
 
-La polarización del transistor se realiza mediante un divisor resistivo Rb1/Rb2, cuyo valor de Rb2 es ajustable. Este divisor puede activarse o desconectarse, lo que permite comparar situaciones de amplificación en región activa con aplicaciones de conmutación en corte y saturación. Antes de la base se incluye una resistencia Rin configurable, que permite simular desde entradas de baja impedancia hasta condiciones típicas de conmutación.
+La polarización del transistor se realiza mediante un divisor resistivo Rb1/Rb2, de resistencias ajustables. Este divisor puede activarse o desconectarse, lo que permite comparar situaciones de amplificación en región activa con aplicaciones de conmutación en corte y saturación. 
 
-En el colector, mediante un conmutador, puede seleccionarse una carga resistiva Rc alimentada por una fuente de tensión ajustable, o bien una carga inductiva formada por la bobina de un relé con su correspondiente diodo de flyback. En este último caso, el relé permite accionar una carga de ejemplo, ilustrando el uso del transistor como elemento de conmutación para cargas inductivas.
+Antes de la base se incluye una resistencia (Rin) configurable, que permite simular desde entradas de baja impedancia hasta condiciones típicas de conmutación.
 
-El emisor se conecta a masa a través de una resistencia Re configurable, en paralelo con un condensador de 1 µF, lo que permite estudiar el efecto de la realimentación en continua y el desacoplo en alterna.
+En el colector, mediante un conmutador, puede seleccionarse una carga resistiva (Rc) alimentada por una fuente de tensión ajustable (Vcc), o bien una carga inductiva (Relé) formada por la bobina de un relé con su correspondiente diodo de flyback. En este último caso, el relé permite accionar una carga de ejemplo, ilustrando el uso del transistor como elemento de conmutación para cargas inductivas.
 
-La simulación ofrece múltiples puntos de salida: señal en el emisor con carga de alta impedancia, señal en el colector con carga de alta impedancia y señal en el colector acoplada mediante un condensador Cout configurable. Esto permite observar directamente el comportamiento del circuito en continua y en alterna.
+El emisor se conecta a masa a través de una resistencia (Re) ajustable, en paralelo con un condensador de 1 µF, lo que permite estudiar el efecto de la realimentación en continua y el desacoplo en alterna.
+
+La simulación ofrece múltiples puntos de salida: señal en el emisor (Out 3), señal en el colector (Out1) y señal en el colector (Out 2) acoplada mediante un condensador (Cout) configurable. Esto permite observar directamente el comportamiento del circuito en continua y en alterna.
 
 Se incluyen medidas instantáneas de tensiones y corrientes en los terminales del transistor (Vbe, Vce, Vcb, Ib, Ic, Ie), así como gráficas en el dominio del tiempo. Además, se muestran aproximaciones a las curvas características de entrada (Vb/Ib) y de salida (Vc/Ic), lo que permite visualizar la recta de carga y el punto de funcionamiento Q.
 
-Como complemento didáctico, la simulación incorpora un “tester” de transistor integrado que, mediante indicadores visuales, muestra si el transistor se encuentra en corte, en región activa o en saturación, proporcionando una referencia inmediata del estado de funcionamiento.
+Como complemento didáctico, la simulación incorpora un “NPN tester” integrado que, mediante leds, muestra si el transistor se encuentra en corte, en región activa o en saturación (Sat), proporcionando una referencia inmediata del estado de funcionamiento.
 
 Con este entorno pueden estudiarse amplificadores en emisor común, circuitos de conmutación, seguidores de tensión y otros comportamientos derivados, convirtiendo la simulación en una herramienta especialmente útil para comprender de forma global el funcionamiento de los transistores bipolares en aplicaciones reales.
 
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT_banco_pruebas%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2652nz76)
 * Vídeo explicativo [AQUÍ](https://www.youtube.com/watch?v=Us1msHZIksM)
 
+### Guía de experiencias
 
+A continuación se proponen una serie de experimentos para utilizar este banco de pruebas de forma estructurada y comprender los conceptos fundamentales asociados al transistor bipolar.
 
+#### 1. Visualización de las curvas características de salida
+
+- Desactivar todas las fuentes de entrada, manteniendo únicamente activa la fuente de tensión del divisor resistivo (Fuente Tensión). Ajustar Rb1=1.5k y Rb2 a un valor aproximado de 200 ohmios. Colocar Rin, Rc y Re al mínimo (deslizadores completamente a la izquierda). Al quedar Re prácticamente nulo, se asegura que la tensión de colector coincide con Vce.
+
+- En la gráfica “Curva de salida”, pulsar con el botón derecho y seleccionar “Escala máxima”. A continuación, mover lentamente el deslizador de Rc hacia la derecha, incrementando su valor. Para un valor de corriente de base Ib aproximadamente constante, al variar Rc se modifica Vce y se va trazando una de las curvas características de salida.
+
+- Después, ajustar Rin unos 120 ohm para reducir Ib y repetir el movimiento de Rc de derecha a izquierda. Se trazará una segunda curva correspondiente a un valor menor de Ib. 
+
+- Finalmente, ajustar Rin unos 400 ohm y repetir el proceso para obtener una tercera curva. Puede ir repitiéndose todo lo que se desee para ver las diferentes curvas
+
+<p align="center">
+  <img width="250" src="https://github.com/user-attachments/assets/dbb220e5-16ce-4d65-99d9-ebce4db71999">
+</p>
+
+Durante este experimento puede observarse en el *NPN Tester* cómo el transistor atraviesa las regiones de activo y saturación al desplazarse por las curvas.
+
+#### 2. Visualización de la curva característica de entrada
+
+- Ajustar Rc a un valor aproximado de 80 ohmios y colocar Rin y Re al mínimo. En la gráfica “Curva de entrada”, pulsar con el botón derecho del ratón y seleccionar “Escala máxima”.
+
+- Mover lentamente el deslizador de Rb2 de derecha a izquierda y viceversa. Esto modifica la tensión en la base Vb y la corriente de base Ib, trazando la curva característica de entrada. Puede observarse cómo el transistor pasa por las regiones de corte, activa y saturación, reflejado también en el *NPN Tester*.
+
+<p align="center">
+  <img width="250" src="https://github.com/user-attachments/assets/b400ba22-13a0-40cc-9903-37083482627d">
+</p>
+
+#### 3. Visualización de la recta de carga
+
+- Ajustar Rc a unos 250 ohmios, Re al mínimo y Rb2 a un valor aproximado de 140 ohmios. En la gráfica “Curva de salida”, seleccionar con botón derecho del ratón “Escala máxima”.
+
+- Mover el deslizador de Rin de derecha a izquierda para variar la corriente de base Ib. Esta variación provoca cambios en Vce e Ic, generando la recta de carga sobre la gráfica de salida. Observar las regiones que pasa en *NPN Tester*
+
+<p align="center">
+  <img width="250" src="https://github.com/user-attachments/assets/17cca481-bfc2-46dc-a611-c9580feb6590">
+</p>
+
+#### 4. Visualización del punto Q
+
+- Una vez trazada la recta de carga, mover lentamente el deslizador de Rin hasta situar el punto de funcionamiento aproximadamente en el centro de dicha recta. Ese punto corresponde al punto Q, que representa el punto de polarización adecuado para funcionamiento en amplificación lineal.
+
+#### 5. Amplificador en emisor común (EC)
+
+- Mantener la configuración obtenida en el experimento anterior y añadir una resistencia de emisor Re = 10 Ω. Al introducir esta resistencia, el punto de funcionamiento se desplazará ligeramente. Ajustar Rb2 para recolocar el punto Q aproximadamente en el centro de la recta de carga.
+
+- Con el punto Q situado en esa posición, activar la fuente de señal senoidal (Onda seno) y configurar su frecuencia a unos 2,3 kHz (F_in). Las pequeñas variaciones introducidas en la tensión de base provocarán fluctuaciones en Vce, haciendo que el punto Q se desplace a lo largo de la recta de carga.
+
+- Puede observarse además en la salida por colector acoplada (Out2) que la señal aparece amplificada respecto a la señal de entrada, confirmando el funcionamiento del transistor como amplificador de pequeña señal. Observar que el *NPN Tester* muestra que siempre está en región activa.
+
+#### 6. Conmutación
+
+- Configurar el circuito con Re en su valor mínimo, Rc = 1 kΩ y Rin = 1 kΩ para limitar la corriente de entrada a la base. Desactivar todas las entradas excepto la señal “Cuadrada”.
+
+- Desactivar las salidas Out 2 y Out 3 y dejar activada Out 1
+
+- Observar las gráficas en el dominio del tiempo correspondientes a la señal de entrada cuadrada y a la salida por colector (Out 1). Ambas señales son cuadradas, pero aparecen desfasadas 180 grados, mostrando la inversión típica de la configuración en emisor común.
+
+- El *NPN Tester* mostrará cómo este pasa repetidamente de corte a saturación, ilustrando su funcionamiento como conmutador digital.
+
+#### 7. Control de una carga inductiva (relé)
+
+- Manteniendo la configuración del experimento anterior, activar el conmutador “Rc o Relé” para sustituir la resistencia de colector por un relé.
+
+- El relé comenzará a activarse y desactivarse siguiendo la señal cuadrada de entrada. El *NPN Tester* mostrará nuevamente el paso alternativo entre corte y saturación.
+
+- Debe tenerse en cuenta que la simulación no considera el retardo mecánico del relé. En un sistema real, un relé no podría conmutar a una frecuencia de 1 kHz, pero la simulación permite visualizar el principio de control de cargas inductivas mediante un transistor.
+
+#### 8. Modo seguidor de tensión
+
+- Colocar el conmutador “Rc o Relé” en posición Rc. 
+
+- Desactivar todas las salidas excepto Out 3
+
+- Configurar Rin = 0, Rb2 = 500 ohmios, Rc = 0 y Re = 1 kΩ. 
+
+- Dejar activa únicamente la entrada “Fuente de tensión” correspondiente al divisor de polarización.
+
+- Variar Rb1 para modificar la relación del divisor de tensión de entrada y, por tanto, el valor de Vb. Observar cómo el voltaje de salida por el emisor (Out3) sigue al voltaje de base, cumpliéndose aproximadamente la relación Ve = Vb − Vbe.
