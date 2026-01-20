@@ -236,10 +236,10 @@ Como complemento didáctico, la simulación incorpora un “NPN tester” integr
 
 Con este entorno pueden estudiarse amplificadores en emisor común, circuitos de conmutación, seguidores de tensión y otros comportamientos derivados, convirtiendo la simulación en una herramienta especialmente útil para comprender de forma global el funcionamiento de los transistores bipolares en aplicaciones reales.
 
-* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT_banco_pruebas%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2652nz76)
+* [Versión Falstad](https://github.com/user-attachments/assets/f7051750-85ad-4e31-8341-6060c505066b). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/288d7krg)
 * Vídeo explicativo [AQUÍ](https://www.youtube.com/watch?v=Us1msHZIksM)
 
-### Guía de experiencias
+### Guía de experimentos
 
 A continuación se proponen una serie de experimentos para utilizar este banco de pruebas de forma estructurada y comprender los conceptos fundamentales asociados al transistor bipolar.
 
@@ -285,11 +285,11 @@ Durante este experimento puede observarse en el *NPN Tester* cómo el transistor
 
 #### 5. Amplificador en emisor común (EC)
 
-- Mantener la configuración obtenida en el experimento anterior y añadir una resistencia de emisor Re = 10 Ω. Al introducir esta resistencia, el punto de funcionamiento se desplazará ligeramente. Ajustar Rb2 para recolocar el punto Q aproximadamente en el centro de la recta de carga.
+- Mantener la configuración obtenida en el experimento anterior y ajustar Rin =0, Re = 10 Ω. Al introducir esta resistencia, el punto de funcionamiento se desplazará ligeramente. Ajustar Rb2 para recolocar el punto Q aproximadamente en el centro de la recta de carga.
 
 - Con el punto Q situado en esa posición, activar la fuente de señal senoidal (Onda seno) y configurar su frecuencia a unos 2,3 kHz (F_in). Las pequeñas variaciones introducidas en la tensión de base provocarán fluctuaciones en Vce, haciendo que el punto Q se desplace a lo largo de la recta de carga.
 
-- Puede observarse además en la salida por colector acoplada (Out2) que la señal aparece amplificada respecto a la señal de entrada, confirmando el funcionamiento del transistor como amplificador de pequeña señal. Observar que el *NPN Tester* muestra que siempre está en región activa.
+- Desactivar todas las salidas excepto Out 2. Puede observarse en la salida por colector acoplada (Out 2) que la señal aparece amplificada respecto a la señal de entrada, confirmando el funcionamiento del transistor como amplificador de pequeña señal. Observar que el *NPN Tester* muestra que siempre está en región activa.
 
 #### 6. Conmutación
 
