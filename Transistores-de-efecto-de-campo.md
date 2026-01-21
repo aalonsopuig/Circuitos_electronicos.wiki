@@ -74,9 +74,9 @@ El control por modulación por ancho de pulso (PWM, Pulse Width Modulation) es u
 Al variar el duty cycle, se modifica la energía media entregada al motor y, por tanto, su velocidad de giro. El MOSFET se utiliza como interruptor electrónico, trabajando alternadamente en corte y saturación, lo que reduce notablemente las pérdidas de potencia frente a un control analógico.
 
 <p align="center">
-  <img width="400" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/175a93b7-a345-407c-baa7-a80b6f10f357">
+  <img width="350" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/175a93b7-a345-407c-baa7-a80b6f10f357">
 </p>
-
+<BR><BR>
 
 ### Control PWM con MOSFET de nivel lógico
 
@@ -91,14 +91,15 @@ En esta configuración, la relación entre el duty cycle de la señal PWM y la v
 </p>
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Control%20digital%20motor%20DC%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ypue47mr)
-* Simulación en tinkercad (solo señal cuadrada) [AQUÍ](https://www.tinkercad.com/things/8a3EgrR2RD5-motor-mosfet-genfunc)
+* Simulación en Tinkercad (solo señal cuadrada) [AQUÍ](https://www.tinkercad.com/things/8a3EgrR2RD5-motor-mosfet-genfunc)
 * Video corto mostrando un circuito en funcionamiento [AQUÍ](https://youtube.com/shorts/0Sku0t10E3w?si=o-RU6JvksrK4FwBm)
 
-Montaje en protoboard:
+Montaje en protoboard (Tinkedcad):
 
 <p align="center">
   <img width="700" src="https://github.com/user-attachments/assets/a7b7e9d5-6bf3-47d6-a42b-a806e7533bcd">
 </p>
+<BR><BR>
 
 ### Control PWM con MOSFET convencional (no lógico)
 
@@ -117,16 +118,31 @@ Si se desea recuperar una relación directa entre el duty cycle y la velocidad d
 
 ## Control de nivel de luz con MOSFET
 
-Utilizamos dos pulsadores para aumentar o disminuir la carga de un condensador que establece un voltaje de puerta (Gate) en el MOSFET. De este modo el MOSFET permite aumentar o disminuir la intensidad de la bombilla. 
+Esta simulación muestra un control sencillo de la intensidad luminosa de una bombilla utilizando un MOSFET de canal N como elemento de regulación.
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Nivel%20luz%20con%20Mosfet%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/ywp9a97d)
+La bombilla se conecta entre la alimentación y el drenador del MOSFET, empleando una configuración de conmutación por el lado bajo (low-side). Esta es la forma más habitual y eficiente de utilizar un MOSFET de canal N, ya que permite referenciar la compuerta a masa y asegurar una conducción adecuada del dispositivo sin necesidad de circuitería adicional.
+
+El circuito emplea dos pulsadores que permiten aumentar o disminuir la carga de un condensador. La tensión almacenada en este condensador se aplica a la puerta (Gate) del MOSFET y determina su nivel de conducción. Al variar la tensión de puerta, el MOSFET modifica la corriente que circula por la bombilla, ajustando así su intensidad luminosa.
+
+La compuerta del MOSFET presenta una impedancia de entrada muy elevada, por lo que prácticamente no consume corriente. Esto permite que el condensador mantenga su carga durante largos periodos de tiempo, actuando como un elemento de memoria que conserva el nivel de iluminación seleccionado entre pulsaciones.
+
+El tiempo durante el cual se mantiene pulsado cada botón está directamente relacionado con el tiempo de carga o descarga del condensador y, por tanto, con el nivel de tensión alcanzado en la compuerta del MOSFET. Como consecuencia, el nivel luminoso final depende tanto del sentido como de la duración de la pulsación.
+
+Aunque se trata de una solución sencilla y didáctica, el MOSFET trabaja en región lineal y disipa potencia en forma de calor. En aplicaciones prácticas de mayor potencia, el control mediante modulación por ancho de pulso (PWM) resulta mucho más eficiente. No obstante, este circuito es especialmente útil para comprender el control analógico de cargas mediante transistores de efecto de campo.
+
+<p align="center">
+  <img width="600" src="https://github.com/user-attachments/assets/5eabd733-1a92-400f-bb88-021af54cc879">
+</p>
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Nivel%20luz%20con%20Mosfet%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/25npols5)
 * Video corto mostrando un circuito en funcionamiento [AQUÍ](https://youtube.com/shorts/ltoWLP9WB-M?feature=share)
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/64b31700-88a3-4c4f-8185-591b6ee032ff)
 
-Montaje en protoboard:
+### Montaje en protoboard
 
-![20240325_174859](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/511ad4be-52b8-4789-8baf-03f153eaf884)
+<p align="center">
+  <img width="400" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/511ad4be-52b8-4789-8baf-03f153eaf884">
+</p>
 
 **Listado de componentes**:
 - Bombilla 12v automovil
