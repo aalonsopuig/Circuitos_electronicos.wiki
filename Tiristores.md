@@ -1,30 +1,59 @@
-# Comportamiento SCR
+Los tiristores son una familia de dispositivos semiconductores utilizados principalmente para el control de potencia eléctrica. A diferencia de otros componentes, los tiristores pueden conmutar y mantener el paso de corriente una vez activados, permaneciendo en conducción hasta que la corriente cae por debajo de un determinado valor. Esta característica los hace especialmente adecuados para aplicaciones de control de energía en corriente alterna y continua.
 
-Se muestra a continuación una simulación que permite entender el funcionamiento de un SCR en un circuito, tanto DC como AC, con activación por pulsos de amplitud (Duty Cycle) configurable, en el que se puede observar la respuesta en una carga. Las gráficas estacadas permiten ver en paralelo la señal de activación, la de alimentación y el voltaje resultante en la carga (salida)
+Dentro de esta familia se incluyen dispositivos como el SCR, el DIAC y el TRIAC, cada uno con características y usos específicos. Los SCR permiten el control unidireccional de corriente, los DIAC se emplean como elementos de disparo simétrico y los TRIAC facilitan el control bidireccional en circuitos de corriente alterna.
+<BR><BR>
+En esta página veremos algunas simulaciones y desarrollos que complementan el libro [Electrónica Analógica y Digital](https://github.com/aalonsopuig/Circuitos_electronicos/wiki)
+<BR><BR>
+
+## Comportamiento de un SCR
+
+Un SCR (Silicon Controlled Rectifier) es un dispositivo semiconductor de la familia de los tiristores que permite controlar el paso de corriente en un solo sentido mediante una señal de disparo aplicada a su compuerta, permaneciendo en conducción hasta que la corriente cae por debajo de su valor de mantenimiento.
+
+Esta simulación permite estudiar el funcionamiento de un SCR en un circuito con alimentación alterna, controlando la energía entregada a una carga mediante una señal de disparo.
+
+El SCR se alimenta a partir de una fuente senoidal y controla el paso de corriente hacia una carga ajustable. La activación del SCR se realiza mediante una señal de disparo de tipo PWM, cuyo duty cycle puede modificarse. Esta señal de activación se aplica a la compuerta del SCR a través de una resistencia R1 ajustable, que limita la corriente de disparo.
+
+Cuando el SCR recibe un pulso de activación suficiente en su compuerta, entra en conducción y permite el paso de corriente hacia la carga. Una vez activado, el SCR permanece conduciendo hasta que la corriente cae por debajo de su corriente de mantenimiento, lo que ocurre de forma natural en el cruce por cero de la señal alterna de alimentación.
+
+La simulación incluye tres gráficas en el dominio del tiempo, alineadas verticalmente, que muestran de forma simultánea la señal de activación, la señal de alimentación y la tensión en la carga. Esta disposición permite observar claramente la relación temporal entre el disparo del SCR, la forma de la señal de alimentación y el voltaje resultante aplicado a la carga.
+
+De este modo puede analizarse cómo el momento y la duración de los pulsos de activación influyen en la energía entregada a la carga, ilustrando el uso del SCR en aplicaciones de control de potencia en corriente alterna, como reguladores de luz o control de calefactores.
+
+<p align="center">
+  <img width="800" src="https://github.com/user-attachments/assets/d91d71c7-69e5-4aa7-9b2d-8dbf488edf4f">
+</p>
 
 [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/SCR%20tester%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ypq938ph)
+<BR><BR>
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/d394f1a1-b882-4f0e-aa66-d37460e4837b)
+## Comportamiento DIAC
 
+Un DIAC es un dispositivo semiconductor bidireccional de la familia de los tiristores que permanece bloqueado hasta que la tensión aplicada entre sus terminales supera un determinado voltaje de ruptura, momento en el que entra bruscamente en conducción y permanece así mientras la corriente no desciende por debajo de su corriente de mantenimiento.
 
-***
-# Comportamiento DIAC
+Comportamiento de un DIAC
 
-Los DIACs son comúnmente usados para activar TRIACs en aplicaciones de control de fase, como en reguladores de luz (dimmer) y controles de velocidad de motores. 
+Los DIAC se utilizan habitualmente como elementos de disparo de TRIAC en aplicaciones de control de fase, como reguladores de luz (dimmer) y controles de velocidad de motores en corriente alterna.
 
-A continuación se muestra una simulación que permite entender el funcionamiento de un DIAC en un circuito, con activación al superar un voltaje de ruptura y se mantiene mientras la corriente no baje de la corriente de mantenimiento.
+A continuación se muestra una simulación que permite entender el funcionamiento de un DIAC en un circuito alimentado con una señal senoidal. El DIAC permanece bloqueado mientras la tensión aplicada no alcanza su voltaje de ruptura. Una vez superado este umbral, el DIAC conduce y permite el paso de corriente hacia la carga, manteniéndose en conducción hasta que la corriente cae por debajo de la corriente de mantenimiento.
+
+La simulación incluye una carga ajustable, el DIAC y la referencia a masa, así como cuatro gráficas en el dominio del tiempo alineadas verticalmente. Estas gráficas muestran la señal de alimentación, la tensión en la carga, la tensión en el DIAC y la corriente que circula por el circuito, lo que permite observar de forma clara y sincronizada el momento de disparo del DIAC y su comportamiento durante cada semiciclo.
+
+<p align="center">
+  <img width="500" src="https://github.com/user-attachments/assets/e7e12a9f-b481-4a6e-9574-30906a576385">
+</p>
 
 [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/DIAC%20tester%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/yrkfl6wo)
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/2f4622b5-1bd7-497d-87ea-51f1908462ec)
+<BR><BR>
 
-
-***
-# Dimmer con TRIAC y DIAC
+## Dimmer con TRIAC y DIAC
 
 La siguiente simulación muestra un control de la tensión eficaz (Vrms) aplicado a una bombilla incandescente. 
 A medida que aumenta la tensión de alimentación, el condensador se carga a través de R1 y R2, aumentando la tensión entre sus placas. Cuando este alcanza el valor de ruptura (Vbo) del DIAC, este se cierra y el condensador se descarga por el DIAC, produciendo un pulso repentino, que dispara el TRIAC. El ángulo de fase de activación del TRIAC se puede variar con R1, que controla la velocidad de carga del condensador.
 
-[Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Dimmer%20con%20TRIAC%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ypkv525p)
+<p align="center">
+  <img width="700" src="https://github.com/user-attachments/assets/01b93ea6-6ed0-4cc3-b54d-dd8c6f926a51">
+</p>
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/c417a28b-fc90-4e6e-a7fd-d7a7c8e78a2b)
+[Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Dimmer%20con%20TRIAC%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/258wuday)
+
