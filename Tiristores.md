@@ -30,8 +30,6 @@ De este modo puede analizarse cómo el momento y la duración de los pulsos de a
 
 Un DIAC es un dispositivo semiconductor bidireccional de la familia de los tiristores que permanece bloqueado hasta que la tensión aplicada entre sus terminales supera un determinado voltaje de ruptura, momento en el que entra bruscamente en conducción y permanece así mientras la corriente no desciende por debajo de su corriente de mantenimiento.
 
-Comportamiento de un DIAC
-
 Los DIAC se utilizan habitualmente como elementos de disparo de TRIAC en aplicaciones de control de fase, como reguladores de luz (dimmer) y controles de velocidad de motores en corriente alterna.
 
 A continuación se muestra una simulación que permite entender el funcionamiento de un DIAC en un circuito alimentado con una señal senoidal. El DIAC permanece bloqueado mientras la tensión aplicada no alcanza su voltaje de ruptura. Una vez superado este umbral, el DIAC conduce y permite el paso de corriente hacia la carga, manteniéndose en conducción hasta que la corriente cae por debajo de la corriente de mantenimiento.
