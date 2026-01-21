@@ -69,40 +69,50 @@ No obstante, este método no es eficiente, ya que el MOSFET disipa una potencia 
 
 ## Control digital (PWM) de motor DC con MOSFET
 
-Al enviar una señal PWM (Pulse Width Modulation) entre 0 y 5V a la puerta del MOSFET, lo hacemos saltar entre los modos de corte y saturación, haciendo de interruptor. Esto hace que al motor le llegue una señal PWM entre 0 y VCC. El efecto que tiene en el motor es similar a si recibiese una tensión continua de valor igual al valor eficaz de la señal PWM recibida. Por ello se controla su velocidad en función del DutyCycle
+El control por modulación por ancho de pulso (PWM, Pulse Width Modulation) es un método muy eficiente para regular la velocidad de un motor de corriente continua. Consiste en aplicar a la carga una señal digital que conmuta rápidamente entre encendido y apagado. Aunque la señal aplicada al motor es una señal pulsada entre 0 y VCC, el efecto mecánico y eléctrico es equivalente a aplicar una tensión continua cuyo valor medio depende del ciclo de trabajo (duty cycle) de la señal PWM.
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/175a93b7-a345-407c-baa7-a80b6f10f357)
-<br><br>
-**CON MOSFET LÓGICO**
-<br><br>
-Los MOSFET lógicos (ej IRLZ44) saturan con solo 5v en puerta (G). Por lo que se pueden alimentar directamente de una señal TTL (0..5v)
+Al variar el duty cycle, se modifica la energía media entregada al motor y, por tanto, su velocidad de giro. El MOSFET se utiliza como interruptor electrónico, trabajando alternadamente en corte y saturación, lo que reduce notablemente las pérdidas de potencia frente a un control analógico.
+
+<p align="center">
+  <img width="400" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/175a93b7-a345-407c-baa7-a80b6f10f357">
+</p>
+
+
+### Control PWM con MOSFET de nivel lógico
+
+En esta primera simulación se emplea un MOSFET de canal N de nivel lógico, como por ejemplo un IRLZ44. Este tipo de MOSFET alcanza una conducción adecuada con tensiones de puerta del orden de 5 V, por lo que puede ser controlado directamente desde una señal TTL o desde un microcontrolador.
+
+La puerta del MOSFET se excita mediante una señal cuadrada de 1 kHz con ciclo de trabajo ajustable. Se incluye una resistencia de pull-down de 1 MΩ para asegurar que la puerta se descarga cuando no hay señal de control, ya que eléctricamente se comporta como un condensador. El terminal source se conecta a masa y el drenador alimenta el motor, que dispone de un diodo de flyback para proteger el MOSFET frente a las sobretensiones generadas por la carga inductiva. El motor se alimenta desde una fuente de 15 V.
+
+En esta configuración, la relación entre el duty cycle de la señal PWM y la velocidad del motor es directa: a mayor duty cycle, mayor velocidad.
+
+<p align="center">
+  <img width="400" src="https://github.com/user-attachments/assets/cf70b209-e498-4984-ac94-065d28e4f42c">
+</p>
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Control%20digital%20motor%20DC%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ypue47mr)
+* Simulación en tinkercad (solo señal cuadrada) [AQUÍ](https://www.tinkercad.com/things/8a3EgrR2RD5-motor-mosfet-genfunc)
 * Video corto mostrando un circuito en funcionamiento [AQUÍ](https://youtube.com/shorts/0Sku0t10E3w?si=o-RU6JvksrK4FwBm)
-
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/2aaefb30-37f7-4421-bf48-ba84676954c2)
 
 Montaje en protoboard:
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/ae8c70a8-6e61-4a46-9810-1dee010abaec)
+<p align="center">
+  <img width="700" src="https://github.com/user-attachments/assets/a7b7e9d5-6bf3-47d6-a42b-a806e7533bcd">
+</p>
 
+### Control PWM con MOSFET convencional (no lógico)
 
-**Listado de componentes** (En la protoboard aparecen diversos componentes, pero los utilizados para esta aplicación son los siguientes):
-- Generador de PWM
-- MOSFET lógico de canal N. IRLZ24N
-- Motor DC
-- Diodo rectificador 1N404
+En la segunda simulación se utiliza un MOSFET de canal N que no es de nivel lógico, como un BS170 o un IRF620. Estos dispositivos requieren tensiones de puerta superiores a 5 V para entrar plenamente en conducción, por lo que no pueden ser controlados directamente desde una señal TTL.
 
-<br><br>
-**SIN MOSFET LÓGICO**
-<br><br>
-En caso de usarse un MOSFET que no sea de nivel lógico (ej BS170, IFR620,...), deberá usarse un transistor para elevar el voltaje. En este ejemplo utilizamos uno tipo NPN y un MOSFET de canal N. El efecto es que para un PWM de duty mínimo se consigue máxima velocidad de motor y viceversa. Para conseguir un funcionamiento en el que velocidad y duty cycle estén alineados, utilizaríamos un MOSFET de canal P.
+Para resolver este problema se intercala un transistor bipolar NPN que actúa como adaptador de nivel, elevando la tensión aplicada a la puerta del MOSFET. En esta configuración, el transistor NPN invierte la señal de control, de modo que un duty cycle bajo en la entrada produce un duty cycle alto efectivo en el motor, y viceversa. Como resultado, la relación entre duty cycle y velocidad del motor queda invertida.
+
+Si se desea recuperar una relación directa entre el duty cycle y la velocidad del motor, pueden utilizarse varias soluciones: añadir un segundo transistor NPN en cascada para volver a invertir la señal, o emplear un MOSFET de canal P en la etapa de potencia. En la práctica, la solución más habitual y sencilla es utilizar directamente un MOSFET de nivel lógico cuando el control se realiza desde señales de 5 V.
+
+<p align="center">
+  <img width="600" src="https://github.com/user-attachments/assets/3bdfdf11-054d-40c2-9379-f99048dd1dcb">
+</p>
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Control%20digital%20motor%20DC%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/yvv7tufz)
-
-
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/8fb34493-f37e-4c34-a387-7a6648bfb19b)
-
 <BR><BR>
 
 ## Control de nivel de luz con MOSFET
