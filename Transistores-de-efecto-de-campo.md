@@ -57,7 +57,7 @@ No obstante, este método no es eficiente, ya que el MOSFET disipa una potencia 
 ### Montaje en protoboard
 
 <p align="center">
-  <img width="600" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/f57a340f-4f73-46ce-b39c-b4f885eddaec">
+  <img width="450" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/f57a340f-4f73-46ce-b39c-b4f885eddaec">
 </p>
 
 **Listado de componentes**:
@@ -141,7 +141,7 @@ Aunque se trata de una solución sencilla y didáctica, el MOSFET trabaja en reg
 ### Montaje en protoboard
 
 <p align="center">
-  <img width="400" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/511ad4be-52b8-4789-8baf-03f153eaf884">
+  <img width="450" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/511ad4be-52b8-4789-8baf-03f153eaf884">
 </p>
 
 **Listado de componentes**:
