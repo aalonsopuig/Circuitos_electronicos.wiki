@@ -10,7 +10,7 @@
 * [Transistores de efecto de campo](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Transistores-de-efecto-de-campo)
 * [Tiristores](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Tiristores)
 * [Fuentes y reguladores de tensión](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Fuentes-y-reguladores-de-tensi%C3%B3n)
-* [Optoacopladores y sistemas de aislamiento](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Optoacopladores-y-sistemas-de-aislamiento)
+* [Sistemas de aislamiento](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Sistemas-de-aislamiento)
 * [Amplificadores operacionales](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Amplificadores-operacionales)
 * [Sistemas digitales](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Sistemas-digitales)
 * [Circuitos integrados de uso común](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/Circuitos-integrados-de-uso-com%C3%BAn)
