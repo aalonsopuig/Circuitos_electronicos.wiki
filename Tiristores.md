@@ -52,7 +52,7 @@ La siguiente simulación muestra un control de la tensión eficaz (Vrms) aplicad
 A medida que aumenta la tensión de alimentación, el condensador se carga a través de R1 y R2, aumentando la tensión entre sus placas. Cuando este alcanza el valor de ruptura (Vbo) del DIAC, este se cierra y el condensador se descarga por el DIAC, produciendo un pulso repentino, que dispara el TRIAC. El ángulo de fase de activación del TRIAC se puede variar con R1, que controla la velocidad de carga del condensador.
 
 <p align="center">
-  <img width="700" src="https://github.com/user-attachments/assets/01b93ea6-6ed0-4cc3-b54d-dd8c6f926a51">
+  <img width="800" src="https://github.com/user-attachments/assets/01b93ea6-6ed0-4cc3-b54d-dd8c6f926a51">
 </p>
 
 [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Dimmer%20con%20TRIAC%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/258wuday)
