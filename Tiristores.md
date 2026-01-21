@@ -48,11 +48,18 @@ La simulación incluye una carga ajustable, el DIAC y la referencia a masa, así
 
 ## Dimmer con TRIAC y DIAC
 
-La siguiente simulación muestra un control de la tensión eficaz (Vrms) aplicado a una bombilla incandescente. 
-A medida que aumenta la tensión de alimentación, el condensador se carga a través de R1 y R2, aumentando la tensión entre sus placas. Cuando este alcanza el valor de ruptura (Vbo) del DIAC, este se cierra y el condensador se descarga por el DIAC, produciendo un pulso repentino, que dispara el TRIAC. El ángulo de fase de activación del TRIAC se puede variar con R1, que controla la velocidad de carga del condensador.
+Un DIAC es un dispositivo semiconductor bidireccional que permanece bloqueado hasta que la tensión entre sus terminales supera un determinado voltaje de ruptura, momento en el que conduce bruscamente. Un TRIAC es un tiristor bidireccional que, una vez disparado por su compuerta, permite el paso de corriente en ambos sentidos hasta que la corriente cae por debajo de su valor de mantenimiento. En los reguladores de luz, el DIAC se utiliza como elemento de disparo del TRIAC, asegurando una activación simétrica y repetible en cada semiciclo de la señal alterna.
+
+La siguiente simulación muestra un control de la tensión eficaz (Vrms) aplicada a una bombilla incandescente mediante control de fase. El TRIAC se encuentra en serie con la bombilla y la fuente de alimentación de 220 V rms, regulando la fracción de cada semiciclo durante la cual la carga recibe energía.
+
+El circuito de disparo está formado por una resistencia fija R2, un potenciómetro R1 y un condensador de 1 µF conectados a la red de alimentación. A medida que avanza cada semiciclo de la tensión alterna, el condensador se carga a través de R2 y R1. La velocidad de carga depende del valor ajustado en R1.
+
+Cuando la tensión en el condensador alcanza el voltaje de ruptura (Vbo) del DIAC, este entra en conducción y el condensador se descarga rápidamente a través del DIAC, generando un pulso de corriente que dispara la compuerta del TRIAC. Una vez activado, el TRIAC permanece conduciendo hasta el siguiente cruce por cero de la corriente.
+
+Al variar el valor de R1 se modifica el instante de disparo dentro de cada semiciclo, cambiando el ángulo de fase de activación del TRIAC y, por tanto, la tensión eficaz aplicada a la bombilla. Este principio es la base de los reguladores de luz (dimmers) clásicos utilizados en instalaciones domésticas.
 
 <p align="center">
-  <img width="800" src="https://github.com/user-attachments/assets/01b93ea6-6ed0-4cc3-b54d-dd8c6f926a51">
+  <img width="850" src="https://github.com/user-attachments/assets/01b93ea6-6ed0-4cc3-b54d-dd8c6f926a51">
 </p>
 
 [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Dimmer%20con%20TRIAC%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/258wuday)
