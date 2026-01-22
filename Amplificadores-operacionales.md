@@ -20,26 +20,42 @@ En el caso del operacional real (LM741), el comportamiento general es el mismo, 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Opamp_lazo_abierto%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/22ywraed)
 <BR><BR>
 
-## Interruptor crepuscular
+## Interruptor crepuscular basado en amplificador operacional
 
-Este circuito permite activar un relé y con él una bombilla cuando el nivel de iluminación exterior baja por debajo de un punto concreto, ajustable con un potenciómetro.
-La detección del nivel de luz se realiza con un fotorresistor. Este fotorresistor varía su resistencia en función del nivel de luz. Colocado junto con una resistencia en serie obtenemos un divisor de tensión, que nos permite obtener un valor variable de voltaje en función de la intensidad de luz.  Un amplificador operacional utilizado como comparador (lazo abierto), nos permite comparar este valor de voltaje variable con uno de referencia que fijamos gracias al potenciómetro. Cuando el voltaje baja de ese nivel de referencia, obtenemos un valor de 10v positivos (teóricos) a la salida del opamp y si el nivel de luz detectada es alto, se obtiene un valor de -10v (teóricos) a la salida del opamp.
+Esta simulación muestra dos implementaciones reales de un interruptor crepuscular, cuyo objetivo es activar o desactivar una luminaria en función del nivel de iluminación ambiente. En ambos casos se utiliza un fotorresistor (LDR) para detectar la luz, un amplificador operacional trabajando en lazo abierto como comparador, un transistor bipolar NPN como etapa de potencia y un relé que conmuta una carga conectada a la red de 220 V. El circuito permite ajustar el umbral de activación mediante un potenciómetro.
 
-El led a la salida del opamp permite visualizar el momento en que tenemos un voltaje positivo. 
+El principio de funcionamiento es común a ambos montajes. El LDR, junto con una resistencia fija, forma un divisor de tensión cuyo voltaje depende del nivel de luz incidente. Este voltaje variable se compara con un voltaje de referencia ajustable. Cuando la iluminación desciende por debajo del umbral establecido, la salida del amplificador operacional cambia de estado, polariza el transistor NPN y activa el relé. El relé, a su vez, enciende la luminaria. Cuando el nivel de luz es alto, el relé permanece desactivado. Un LED a la salida del operacional permite visualizar de forma directa cuándo el comparador se encuentra en estado activo.
 
-Alimentaremos el relé mediante el uso de un transistor bipolar. [Vease este circuito](https://github.com/aalonsopuig/Circuitos_electronicos/wiki/04.-Bobinados-y-cargas-inductivas#rel%C3%A9-con-transistor-y-diodo-de-flyback-falstad). El transistor bipolar funcionará en modo corte/saturación en función del valor que le entre por su base. Un diodo rectificador nos permitirá anular los valores negativos que salgan del opamp y quedarnos solo los positivos, protegiendo el transistor de estos valores no recomendables.
+### Caso 1: uso de un LM324 con alimentación única
 
-* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Interruptor%20crepuscular%20%5BFalstad%5D)
+En la primera simulación se emplea un amplificador operacional LM324, que permite funcionar con alimentación simple y cuya salida puede acercarse mucho a masa. El operacional se alimenta entre un nivel positivo y GND, lo que simplifica notablemente el diseño. En este caso, la salida del comparador puede bajar prácticamente hasta 0 V cuando el nivel de luz es alto y subir a un valor cercano a la tensión de alimentación cuando la luz cae por debajo del umbral.
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/01622f30-3c43-48a0-9fcb-91c29cf7b772)
+Gracias a estas características, la salida del LM324 puede atacar directamente la base del transistor NPN sin necesidad de circuitos adicionales de protección frente a tensiones negativas. El transistor trabaja en modo corte o saturación según el estado del comparador, activando o desactivando el relé de forma limpia. Esta configuración es especialmente adecuada para sistemas alimentados con una única fuente de tensión, como los habituales en electrónica de control y automatización básica.
 
-Video del circuito y su funcionamiento:
+<p align="center">
+  <img width="800" src="https://github.com/user-attachments/assets/6d6387d2-fa2b-4230-a181-fc87c1e50131">
+</p>
 
-[![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/c2d2a1ea-1b96-490e-89f3-1d8d4417a92c)](https://www.youtube.com/watch?v=5d5rFgjiSyg)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Interruptor%20crepuscular%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/279fu4fj)
+
+### Caso 2: uso de un TL081 con alimentación simétrica
+
+En la segunda simulación se utiliza un amplificador operacional TL081, un dispositivo clásico que no es rail-to-rail y que requiere alimentación simétrica para un funcionamiento adecuado en este tipo de aplicación. En este caso, el operacional se alimenta con ±10 V. Cuando el nivel de iluminación baja por debajo del umbral, la salida del operacional satura hacia valores positivos, aproximadamente +10 V (teóricos). Cuando la iluminación es alta, la salida satura hacia valores negativos, alrededor de −10 V.
+
+El LED conectado a la salida del operacional permite identificar fácilmente el estado en el que la salida es positiva. Para proteger la etapa de potencia, se incluye un diodo rectificador entre la salida del operacional y la base del transistor NPN. Este diodo bloquea los niveles negativos de tensión, evitando que el transistor reciba polarización inversa no deseada, y permite que solo los niveles positivos activen el relé.
+
+<p align="center">
+  <img width="800" src="https://github.com/user-attachments/assets/9cd34a33-6595-43bc-8e0a-e5254e0dadcc">
+</p>
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Interruptor%20crepuscular%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/25bo3azs)
+* Video explicativo [AQUÍ](https://www.youtube.com/watch?v=5d5rFgjiSyg)
 
 Circuito montado sobre protoboard:
 
-![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/576fd8f1-308e-45b9-8179-6eadafb20e41)
+<p align="center">
+  <img width="800" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/576fd8f1-308e-45b9-8179-6eadafb20e41">
+</p>
 
 **Listado de componentes**:
 - Relé
