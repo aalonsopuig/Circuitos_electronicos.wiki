@@ -30,7 +30,7 @@ Para que el aislamiento galvánico sea completo, cada parte del circuito debe al
 La simulación permite observar cómo una señal de baja potencia puede accionar de forma segura un relé, manteniendo aislado el circuito de control, lo que resulta especialmente útil en sistemas industriales, automatización y control de cargas.
 
 <p align="center">
-  <img width="700" src="https://github.com/user-attachments/assets/9919672c-92af-40a2-950b-fba8c4e520b8">
+  <img width="600" src="https://github.com/user-attachments/assets/9919672c-92af-40a2-950b-fba8c4e520b8">
 </p>
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Optoacoplador%20aislamiento%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/266s7klb)
