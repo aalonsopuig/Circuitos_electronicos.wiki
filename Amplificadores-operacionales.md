@@ -87,6 +87,25 @@ Al modificar el valor de la resistencia situada en la rama derecha del divisor d
 * Video corto explicativo [AQUÍ](https://youtube.com/shorts/dUXMZ60-PEg)
 <BR><BR>
 
+## Sumador no inversor con tres señales senoidales
+
+Esta simulación muestra un sumador analógico basado en un amplificador operacional en configuración no inversora, utilizado para ilustrar el principio de síntesis de señales mediante la suma de armónicos. Se aplican tres señales senoidales de distinta frecuencia y amplitud: una señal fundamental de 1 kHz y 10 mV, y dos armónicos impares de orden superior, a 3 kHz con 3,3 mV y a 5 kHz con 2 mV. Las relaciones de frecuencia (1·f, 3·f y 5·f) y de amplitud se han elegido de forma aproximada a la serie de Fourier de una onda cuadrada.
+
+Las tres señales se combinan inicialmente mediante una red de resistencias, donde puede observarse en el dominio del tiempo la señal resultante de la suma. Esta señal compuesta se aplica posteriormente al amplificador no inversor, que la amplifica manteniendo la fase y la relación entre sus componentes.
+
+<p align="center">
+  <img width="200" src="https://github.com/user-attachments/assets/00a17d23-beff-4ced-a638-6dd6bb222cbd">
+</p>
+
+Como resultado, la señal de salida presenta una forma de onda que se aproxima a una señal cuadrada, demostrando que una onda cuadrada puede representarse como la suma de un número finito de armónicos senoidales impares con amplitudes decrecientes. La simulación permite comprobar de forma visual cómo la superposición de estas componentes genera una forma de onda compleja a partir de señales simples.
+
+<p align="center">
+  <img width="500" src="https://github.com/user-attachments/assets/3df1229d-6912-478a-b049-c538e21660ae">
+</p>
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Opamp_sumador_amplificador_no_inversor%5BFalstad%5D).Accede directamente a la simulación [AQUÍ](https://tinyurl.com/24chet8f)
+<BR><BR>
+
 ## Acondicionamiento de niveles de un sensor
 
 El amplificador operacional puede utilizarse, por ejemplo, para acondicionar la salida de un sensor y aprovechar al máximo la resolución del convertidor A/D. En este ejercicio se aborda este asunto con un simulador de circuitos.
