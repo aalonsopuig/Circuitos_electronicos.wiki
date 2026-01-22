@@ -1,4 +1,26 @@
-# Interruptor crepuscular
+Los amplificadores operacionales (opamp) son circuitos integrados analógicos diseñados para amplificar la diferencia de tensión entre dos entradas. Gracias a su elevada ganancia, alta impedancia de entrada y baja impedancia de salida, permiten implementar una gran variedad de funciones analógicas mediante el uso de componentes externos.
+<BR><BR>
+En esta página veremos algunas simulaciones y desarrollos que complementan el libro [Electrónica Analógica y Digital](https://github.com/aalonsopuig/Circuitos_electronicos/wiki)
+<BR><BR>
+
+## Comparador con amplificador operacional en lazo abierto
+
+Esta simulación muestra el uso de un amplificador operacional en lazo abierto como comparador de tensión, comparando una señal triangular con un voltaje de referencia generado mediante un divisor resistivo. Se presentan dos casos: uno con un operacional ideal y otro con un operacional real (LM741), para poner de manifiesto las diferencias de comportamiento.
+
+En ambos montajes, la señal de entrada es triangular, con un rango de 0 a 5 V y una frecuencia de 30 Hz. El amplificador operacional se alimenta con una única fuente de +5 V y masa.
+
+En el caso del operacional ideal, cuando la señal triangular supera el voltaje de referencia la salida satura al nivel alto, y cuando cae por debajo satura al nivel bajo. El resultado es una señal cuadrada cuyos flancos coinciden exactamente con los instantes en los que la señal de entrada cruza el voltaje de referencia.
+
+En el caso del operacional real (LM741), el comportamiento general es el mismo, pero se aprecian las limitaciones propias de un dispositivo no ideal. El nivel bajo de salida no alcanza 0 V, quedándose aproximadamente en 964 mV, y el nivel alto no llega al valor de alimentación, alcanzando alrededor de 4,88 V. Estas desviaciones reflejan que el LM741 no es un operacional rail-to-rail y que su salida no puede alcanzar exactamente los valores de las tensiones de alimentación.
+
+<p align="center">
+  <img width="800" src="https://github.com/user-attachments/assets/f1c71b1c-aafe-4cab-a837-687f470bc890">
+</p>
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Opamp_lazo_abierto%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/22ywraed)
+<BR><BR>
+
+## Interruptor crepuscular
 
 Este circuito permite activar un relé y con él una bombilla cuando el nivel de iluminación exterior baja por debajo de un punto concreto, ajustable con un potenciómetro.
 La detección del nivel de luz se realiza con un fotorresistor. Este fotorresistor varía su resistencia en función del nivel de luz. Colocado junto con una resistencia en serie obtenemos un divisor de tensión, que nos permite obtener un valor variable de voltaje en función de la intensidad de luz.  Un amplificador operacional utilizado como comparador (lazo abierto), nos permite comparar este valor de voltaje variable con uno de referencia que fijamos gracias al potenciómetro. Cuando el voltaje baja de ese nivel de referencia, obtenemos un valor de 10v positivos (teóricos) a la salida del opamp y si el nivel de luz detectada es alto, se obtiene un valor de -10v (teóricos) a la salida del opamp.
@@ -31,9 +53,9 @@ Circuito montado sobre protoboard:
 - 2 Diodo rectificador 1N4004
 - Bombilla (o bien LED + Resistencia 1k para demostrador)
 
-***
+<BR><BR>
 
-# Amplificador no inversor basado en opamp
+## Amplificador no inversor basado en opamp
 
 Esta simulación permite modificar el valor de la resistencia de la derecha para aumentar o disminuir la ganancia del amplificador de señal.
 
@@ -44,9 +66,9 @@ Esta simulación permite modificar el valor de la resistencia de la derecha para
 
 ![image](https://github.com/user-attachments/assets/a998dd75-a2eb-4e85-b346-8fbecf45cb88)
 
-***
+<BR><BR>
 
-# Acondicionamiento de niveles de un sensor
+## Acondicionamiento de niveles de un sensor
 
 El amplificador operacional puede utilizarse, por ejemplo, para acondicionar la salida de un sensor y aprovechar al máximo la resolución del convertidor A/D. En este ejercicio se aborda este asunto con un simulador de circuitos.
 
@@ -149,17 +171,15 @@ Para ello conectaríamos la salida del sensor en V2 y se utilizaría un divisor 
 
 ![image](https://github.com/user-attachments/assets/2a266ff1-55c3-4957-987c-5bfadd5d43d8)
 
+<BR><BR>
 
-
-***
-
-# Filtro Sallen Key
+## Filtro Sallen Key
 
 Un filtro de Sallen Key o célula de Sallen Key es un tipo de filtro electrónico activo particularmente valioso por su simplicidad.
 
 El circuito produce un filtro de segundo orden usando dos resistencias, dos condensadores y un opamp. Para obtener un filtro de orden mayor se pueden poner en cascada varias etapas.
 
-## Filtro de paso bajo
+### Filtro de paso bajo
 
 Ejemplo de filtro de paso bajo con frecuencia de corte 15.9kHz y Q=1/2:
 
@@ -180,7 +200,7 @@ Como puede verse en la simulación, hay una pérdida en la amplitud de la señal
 ![image](https://github.com/user-attachments/assets/6cb9ded8-8e60-4595-93e5-2404fe33835a)
 
 <BR>
-## Filtro de paso alto
+### Filtro de paso alto
 
 Ejemplo de filtro de paso alto, con una frecuencia de corte de 72Hz y Q=1/2:
 
@@ -199,10 +219,9 @@ En esta simulación se muestra una señal original a la que se añade una señal
 
 ![image](https://github.com/user-attachments/assets/e191d2ad-105d-40d4-8f96-5837bb63da3c)
 
+<BR><BR>
 
-***
-
-# Opamp diferenciador
+## Opamp diferenciador
 
 Este amplificador realiza la función opuesta al integrador, entregando un voltaje en su salida proporcional a la tasa de cambio de la señal de entrada. Es útil en aplicaciones donde se necesita obtener la derivada de una señal, como en el procesamiento de señales para detectar cambios rápidos en una entrada.
 
@@ -214,9 +233,9 @@ Este amplificador realiza la función opuesta al integrador, entregando un volta
 
 ![image](https://github.com/user-attachments/assets/3a83f69f-42f4-445e-9d1c-1fc348d6e613)
 
-***
+<BR><BR>
 
-# Comparador de voltaje
+## Comparador de voltaje
 
 Los comparadores de voltaje usan la misma simbología que los OpAmps, pero están diseñados para comparar dos voltajes y cambiar rápidamente la salida según cuál sea mayor. La salida, normalmente en colector abierto, requiere una resistencia de pull-up para generar un pulso alto o bajo. Operan con alimentación única, siendo ideales para detección de umbrales.
 
