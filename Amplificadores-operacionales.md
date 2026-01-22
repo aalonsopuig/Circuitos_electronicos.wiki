@@ -285,3 +285,21 @@ Los comparadores de voltaje usan la misma simbología que los OpAmps, pero está
 * Video corto explicativo [AQUÍ](https://youtube.com/shorts/r_CNHODbbFg)
 
 ![image](https://github.com/user-attachments/assets/8dc5dd90-5f33-4a3c-90e5-8499a8823703)
+<BR><BR>
+
+## Generador de funciones analógico
+
+Esta simulación muestra el funcionamiento de un generador de funciones analógico basado en amplificadores operacionales. El objetivo del circuito es generar distintas formas de onda periódicas a partir de una misma estructura, de forma similar a un generador de funciones clásico de laboratorio.
+
+El circuito está formado por varias etapas con amplificadores operacionales ideales, alimentados con una fuente simétrica de ±12 V. En la primera etapa, el amplificador operacional se configura como oscilador, generando una señal cuadrada cuya frecuencia puede ajustarse mediante un potenciómetro. Este ajuste modifica la velocidad de carga y descarga del condensador asociado, permitiendo variar la frecuencia de las señales generadas.
+
+La señal cuadrada se aplica a continuación a una etapa integradora, que convierte dicha señal en una onda triangular. Esta onda triangular se utiliza como entrada de una segunda etapa integradora, dando lugar a una señal sinusoidal aproximada. De este modo, el circuito proporciona simultáneamente tres formas de onda: cuadrada, triangular y sinusoidal.
+
+La simulación permite observar en el dominio del tiempo las distintas señales generadas en cada etapa del circuito y analizar la relación entre ellas. Asimismo, es posible comprobar cómo el ajuste de la frecuencia en la primera etapa afecta de manera simultánea a todas las formas de onda, manteniendo su coherencia temporal. Este montaje ilustra de forma clara cómo, mediante el uso de integradores y comparadores, pueden generarse distintas formas de onda a partir de una señal básica.
+
+<p align="center">
+  <img width="850" src="https://github.com/user-attachments/assets/9885b687-8eab-4cf4-bfc4-b4a340a2f4d9">
+</p>
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Generador_funciones%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/29u8obpo)
+
