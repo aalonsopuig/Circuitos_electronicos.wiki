@@ -33,7 +33,7 @@ En la primera simulación se emplea un amplificador operacional LM324, que permi
 Gracias a estas características, la salida del LM324 puede atacar directamente la base del transistor NPN sin necesidad de circuitos adicionales de protección frente a tensiones negativas. El transistor trabaja en modo corte o saturación según el estado del comparador, activando o desactivando el relé de forma limpia. Esta configuración es especialmente adecuada para sistemas alimentados con una única fuente de tensión, como los habituales en electrónica de control y automatización básica.
 
 <p align="center">
-  <img width="800" src="https://github.com/user-attachments/assets/6d6387d2-fa2b-4230-a181-fc87c1e50131">
+  <img width="850" src="https://github.com/user-attachments/assets/6d6387d2-fa2b-4230-a181-fc87c1e50131">
 </p>
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Interruptor%20crepuscular%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/279fu4fj)
@@ -45,7 +45,7 @@ En la segunda simulación se utiliza un amplificador operacional TL081, un dispo
 El LED conectado a la salida del operacional permite identificar fácilmente el estado en el que la salida es positiva. Para proteger la etapa de potencia, se incluye un diodo rectificador entre la salida del operacional y la base del transistor NPN. Este diodo bloquea los niveles negativos de tensión, evitando que el transistor reciba polarización inversa no deseada, y permite que solo los niveles positivos activen el relé.
 
 <p align="center">
-  <img width="800" src="https://github.com/user-attachments/assets/9cd34a33-6595-43bc-8e0a-e5254e0dadcc">
+  <img width="850" src="https://github.com/user-attachments/assets/9cd34a33-6595-43bc-8e0a-e5254e0dadcc">
 </p>
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Interruptor%20crepuscular%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/25bo3azs)
@@ -54,7 +54,7 @@ El LED conectado a la salida del operacional permite identificar fácilmente el 
 Circuito montado sobre protoboard:
 
 <p align="center">
-  <img width="800" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/576fd8f1-308e-45b9-8179-6eadafb20e41">
+  <img width="700" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/576fd8f1-308e-45b9-8179-6eadafb20e41">
 </p>
 
 **Listado de componentes**:
@@ -73,15 +73,18 @@ Circuito montado sobre protoboard:
 
 ## Amplificador no inversor basado en opamp
 
-Esta simulación permite modificar el valor de la resistencia de la derecha para aumentar o disminuir la ganancia del amplificador de señal.
+Amplificador no inversor basado en amplificador operacional
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Opamp%20amplificador%20no%20inversor%20%5BFalstad%5D).Accede directamente a la simulación [AQUÍ](https://tinyurl.com/26kxpc94)
+Esta simulación muestra el funcionamiento de un amplificador no inversor con amplificador operacional. La señal de entrada se aplica al terminal no inversor (+) y la ganancia del circuito se fija mediante una red de realimentación resistiva conectada al terminal inversor (−).
 
+Al modificar el valor de la resistencia situada en la rama derecha del divisor de realimentación, se altera la ganancia del amplificador, que viene dada por la relación entre ambas resistencias. La simulación permite observar cómo la señal de salida mantiene la misma fase que la señal de entrada y cómo su amplitud aumenta o disminuye en función del valor de ganancia seleccionado.
 
+<p align="center">
+  <img width="500" src="https://github.com/user-attachments/assets/b6ab0e4d-60b8-4c57-85e0-94b4d2f51cfb">
+</p>
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Opamp%20amplificador%20no%20inversor%20%5BFalstad%5D).Accede directamente a la simulación [AQUÍ](https://tinyurl.com/279796bz)
 * Video corto explicativo [AQUÍ](https://youtube.com/shorts/dUXMZ60-PEg)
-
-![image](https://github.com/user-attachments/assets/a998dd75-a2eb-4e85-b346-8fbecf45cb88)
-
 <BR><BR>
 
 ## Acondicionamiento de niveles de un sensor
