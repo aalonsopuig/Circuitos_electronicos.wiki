@@ -106,6 +106,25 @@ Como resultado, la señal de salida presenta una forma de onda que se aproxima a
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Opamp_sumador_amplificador_no_inversor%5BFalstad%5D).Accede directamente a la simulación [AQUÍ](https://tinyurl.com/24chet8f)
 <BR><BR>
 
+## Amplificador diferencial: rechazo de ruido en modo común
+
+Esta simulación muestra la capacidad de un amplificador diferencial para amplificar una señal útil mientras rechaza el ruido que aparece de forma común en ambos conductores. El montaje reproduce una situación realista de transmisión de señales, en la que una fuente no comparte masa con el circuito receptor y la señal se ve afectada por interferencias externas.
+
+La señal de entrada es una onda cuadrada de 0 a 3,3 V, no referenciada a la masa del circuito de alimentación del receptor. Durante su recorrido hasta las entradas del amplificador diferencial, se superpone un ruido en forma de pulsos de 300 Hz y amplitud ajustable, que se acopla de manera idéntica a ambos cables de la señal. Este ruido representa interferencias comunes inducidas por el entorno.
+
+El amplificador diferencial toma ambas señales de entrada, amplifica la diferencia entre ellas y rechaza la componente común. Como resultado, a la salida se obtiene una señal de 0 a 5 V, adecuada para la adaptación de niveles lógicos, en la que el ruido común queda fuertemente atenuado.
+
+La simulación permite desconectar la fuente de señal mediante un interruptor para observar únicamente el efecto del ruido común. En este caso puede apreciarse que el ruido no desaparece por completo en la salida, pero aparece con una amplitud muy reducida. Este comportamiento refleja el rechazo de modo común del amplificador diferencial, que en la práctica nunca es infinito. La relación entre la ganancia diferencial y la ganancia en modo común se conoce como CMRR (Common Mode Rejection Ratio), y determina hasta qué punto el circuito es capaz de suprimir interferencias comunes en ambas entradas.
+
+Se muestran gráficas en el dominio del tiempo de la señal original, de la fuente de ruido, de las señales en ambos conductores y de la salida del amplificador, con indicación de valores máximos y mínimos. De este modo puede visualizarse claramente cómo el ruido se suma a la señal en las líneas de entrada y cómo se reduce de forma significativa tras el procesamiento diferencial.
+
+<p align="center">
+  <img width="850" src="https://github.com/user-attachments/assets/a92e957e-5a3d-412e-831b-6f869600570a">
+</p>
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Opamp_amplificador_diferencial%5BFalstad%5D).Accede directamente a la simulación [AQUÍ](https://tinyurl.com/274zbwl6)
+<BR><BR>
+
 ## Acondicionamiento de niveles de un sensor
 
 El amplificador operacional puede utilizarse, por ejemplo, para acondicionar la salida de un sensor y aprovechar al máximo la resolución del convertidor A/D. En este ejercicio se aborda este asunto con un simulador de circuitos.
