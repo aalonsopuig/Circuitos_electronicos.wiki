@@ -83,7 +83,7 @@ Al modificar el valor de la resistencia situada en la rama derecha del divisor d
   <img width="500" src="https://github.com/user-attachments/assets/b6ab0e4d-60b8-4c57-85e0-94b4d2f51cfb">
 </p>
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Opamp%20amplificador%20no%20inversor%20%5BFalstad%5D).Accede directamente a la simulación [AQUÍ](https://tinyurl.com/279796bz)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Opamp%20amplificador%20no%20inversor%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/279796bz)
 * Video corto explicativo [AQUÍ](https://youtube.com/shorts/dUXMZ60-PEg)
 <BR><BR>
 
@@ -103,7 +103,7 @@ Como resultado, la señal de salida presenta una forma de onda que se aproxima a
   <img width="700" src="https://github.com/user-attachments/assets/3df1229d-6912-478a-b049-c538e21660ae">
 </p>
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Opamp_sumador_amplificador_no_inversor%5BFalstad%5D).Accede directamente a la simulación [AQUÍ](https://tinyurl.com/24chet8f)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Opamp_sumador_amplificador_no_inversor%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/24chet8f)
 <BR><BR>
 
 ## Acondicionamiento de señal para ADC (escalado y desplazamiento)
@@ -120,7 +120,7 @@ El resultado es una señal de salida perfectamente adaptada al rango del ADC, ma
   <img width="700" src="https://github.com/user-attachments/assets/edbb93d4-6c1f-465b-ae4a-40902a473ec7">
 </p>
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Acondicionamiento%20niveles%20opamp%20%5BFalstad%5D).Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2dpw49zu)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Acondicionamiento%20niveles%20opamp%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2dpw49zu)
 <BR><BR>
 
 ## Amplificador diferencial: rechazo de ruido en modo común
@@ -139,7 +139,7 @@ Se muestran gráficas en el dominio del tiempo de la señal original, de la fuen
   <img width="850" src="https://github.com/user-attachments/assets/a92e957e-5a3d-412e-831b-6f869600570a">
 </p>
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Opamp_amplificador_diferencial%5BFalstad%5D).Accede directamente a la simulación [AQUÍ](https://tinyurl.com/274zbwl6)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Opamp_amplificador_diferencial%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/274zbwl6)
 <BR><BR>
 
 ## Acondicionamiento de niveles de un sensor
@@ -201,7 +201,7 @@ De este modo la respuesta resulta lineal en la zona especificada de operación, 
 
 _Nota: En la simulación hemos sustituido el sensor por un divisor de tensión para poder simular posibles valores._
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Acondicionamiento%20niveles%20opamp%20%5BFalstad%5D) .Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ytpf6obj)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Acondicionamiento%20niveles%20opamp%20%5BFalstad%5D) . Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ytpf6obj)
 
 ![image](https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/d514e430-c99b-4674-ab67-06652501ce50)
 
@@ -300,7 +300,7 @@ En esta simulación se muestra una señal original a la que se añade una señal
 Este amplificador realiza la función opuesta al integrador, entregando un voltaje en su salida proporcional a la tasa de cambio de la señal de entrada. Es útil en aplicaciones donde se necesita obtener la derivada de una señal, como en el procesamiento de señales para detectar cambios rápidos en una entrada.
 
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Opamp%20diferenciador%20%5BFalstad%5D).Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2dpkymfc)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Opamp%20diferenciador%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2dpkymfc)
 
 
 * Video corto explicativo [AQUÍ](https://youtube.com/shorts/r3NtjuxtpRM)
@@ -315,7 +315,7 @@ Los comparadores de voltaje usan la misma simbología que los OpAmps, pero está
 
 
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Comparador%20de%20voltaje%20%5BFalstad%5D).Accede directamente a la simulación [AQUÍ](https://tinyurl.com/28vbpst8)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Comparador%20de%20voltaje%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/28vbpst8)
 
 
 * Video corto explicativo [AQUÍ](https://youtube.com/shorts/r_CNHODbbFg)
