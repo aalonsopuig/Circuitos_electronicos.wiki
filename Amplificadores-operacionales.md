@@ -106,6 +106,23 @@ Como resultado, la señal de salida presenta una forma de onda que se aproxima a
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Opamp_sumador_amplificador_no_inversor%5BFalstad%5D).Accede directamente a la simulación [AQUÍ](https://tinyurl.com/24chet8f)
 <BR><BR>
 
+## Acondicionamiento de señal para ADC (escalado y desplazamiento)
+
+Esta simulación muestra un ejemplo típico de acondicionamiento de señal para adaptar la salida de un sensor al rango de entrada de un conversor analógico-digital. El sensor proporciona una señal en el rango 0,1 a 0,5 V, insuficiente para aprovechar la resolución completa de un ADC de 0 a 5 V.
+
+En una primera etapa, la señal del sensor se aplica a un amplificador no inversor, cuya ganancia se ajusta para transformar el rango 0,1–0,5 V en un rango aproximado de 1 a 5 V. De este modo se amplifica la señal manteniendo su forma y su polaridad.
+
+En una segunda etapa, la señal amplificada se introduce en un amplificador diferencial (o restador). A una de sus entradas se aplica una tensión de referencia de 1 V obtenida mediante un divisor resistivo. El amplificador resta esta referencia a la señal, desplazando el rango de 1–5 V a 0–4 V. Finalmente, la ganancia del amplificador diferencial se ajusta para escalar este rango hasta 0–5 V.
+
+El resultado es una señal de salida perfectamente adaptada al rango del ADC, maximizando su resolución efectiva.
+
+<p align="center">
+  <img width="700" src="https://github.com/user-attachments/assets/edbb93d4-6c1f-465b-ae4a-40902a473ec7">
+</p>
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Acondicionamiento%20niveles%20opamp%20%5BFalstad%5D).Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2dpw49zu)
+<BR><BR>
+
 ## Amplificador diferencial: rechazo de ruido en modo común
 
 Esta simulación muestra la capacidad de un amplificador diferencial para amplificar una señal útil mientras rechaza el ruido que aparece de forma común en ambos conductores. El montaje reproduce una situación realista de transmisión de señales, en la que una fuente no comparte masa con el circuito receptor y la señal se ve afectada por interferencias externas.
