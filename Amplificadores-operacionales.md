@@ -26,7 +26,7 @@ Esta simulación muestra dos implementaciones reales de un interruptor crepuscul
 
 El principio de funcionamiento es común a ambos montajes. El LDR, junto con una resistencia fija, forma un divisor de tensión cuyo voltaje depende del nivel de luz incidente. Este voltaje variable se compara con un voltaje de referencia ajustable. Cuando la iluminación desciende por debajo del umbral establecido, la salida del amplificador operacional cambia de estado, polariza el transistor NPN y activa el relé. El relé, a su vez, enciende la luminaria. Cuando el nivel de luz es alto, el relé permanece desactivado. Un LED a la salida del operacional permite visualizar de forma directa cuándo el comparador se encuentra en estado activo.
 
-### Caso 1: uso de un LM324 con alimentación única
+### Caso 1: Uso de un LM324 con alimentación única
 
 En la primera simulación se emplea un amplificador operacional LM324, que permite funcionar con alimentación simple y cuya salida puede acercarse mucho a masa. El operacional se alimenta entre un nivel positivo y GND, lo que simplifica notablemente el diseño. En este caso, la salida del comparador puede bajar prácticamente hasta 0 V cuando el nivel de luz es alto y subir a un valor cercano a la tensión de alimentación cuando la luz cae por debajo del umbral.
 
@@ -38,7 +38,7 @@ Gracias a estas características, la salida del LM324 puede atacar directamente 
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Interruptor%20crepuscular%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/279fu4fj)
 
-### Caso 2: uso de un TL081 con alimentación simétrica
+### Caso 2: Uso de un TL081 con alimentación simétrica
 
 En la segunda simulación se utiliza un amplificador operacional TL081, un dispositivo clásico que no es rail-to-rail y que requiere alimentación simétrica para un funcionamiento adecuado en este tipo de aplicación. En este caso, el operacional se alimenta con ±10 V. Cuando el nivel de iluminación baja por debajo del umbral, la salida del operacional satura hacia valores positivos, aproximadamente +10 V (teóricos). Cuando la iluminación es alta, la salida satura hacia valores negativos, alrededor de −10 V.
 
@@ -87,6 +87,21 @@ Al modificar el valor de la resistencia situada en la rama derecha del divisor d
 * Video corto explicativo [AQUÍ](https://youtube.com/shorts/dUXMZ60-PEg)
 <BR><BR>
 
+## Acondicionamiento de señal para ADC: de −1…+1 V a 0…5 V (Sumador amplificador)
+
+Esta simulación muestra un ejemplo de acondicionamiento de señal para adaptar una señal bipolar, comprendida entre −1 V y +1 V, al rango unipolar de entrada de un ADC de 0 a 5 V.
+
+Para ello se utiliza un sumador basado en amplificador operacional. A la señal del sensor se le suma una tensión continua de referencia obtenida mediante un divisor resistivo, produciendo un desplazamiento de nivel que elimina la componente negativa y sitúa la señal en un rango positivo. A continuación, se ajusta la ganancia del amplificador para escalar la amplitud de la señal y obtener un rango final compatible con el ADC.
+
+La simulación permite observar cómo el sumador desplaza y amplifica la señal, transformando una señal bipolar en una señal unipolar adecuada para ser digitalizada, ilustrando de forma práctica los conceptos de offset y escalado en acondicionamiento de señales.
+<p align="center">
+  <img width="700" src="https://github.com/user-attachments/assets/c2801036-ceac-49f6-88e4-4ab9d03112b3">
+</p>
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Acondicionamiento%20niveles%20opamp%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/279796bz)
+* Video corto explicativo [AQUÍ](https://tinyurl.com/22b8xlqo)
+<BR><BR>
+
 ## Sumador no inversor con tres señales senoidales
 
 Esta simulación muestra un sumador analógico basado en un amplificador operacional en configuración no inversora, utilizado para ilustrar el principio de síntesis de señales mediante la suma de armónicos. Se aplican tres señales senoidales de distinta frecuencia y amplitud: una señal fundamental de 1 kHz y 10 mV, y dos armónicos impares de orden superior, a 3 kHz con 3,3 mV y a 5 kHz con 2 mV. Las relaciones de frecuencia (1·f, 3·f y 5·f) y de amplitud se han elegido de forma aproximada a la serie de Fourier de una onda cuadrada.
@@ -106,7 +121,7 @@ Como resultado, la señal de salida presenta una forma de onda que se aproxima a
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Opamp_sumador_amplificador_no_inversor%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/24chet8f)
 <BR><BR>
 
-## Acondicionamiento de señal para ADC (escalado y desplazamiento)
+## Acondicionamiento de señal para ADC: de 0.1-0.5 V a 0-5 V (Amplificador y restador)
 
 Esta simulación muestra un ejemplo típico de acondicionamiento de señal para adaptar la salida de un sensor al rango de entrada de un conversor analógico-digital. El sensor proporciona una señal en el rango 0,1 a 0,5 V, insuficiente para aprovechar la resolución completa de un ADC de 0 a 5 V.
 
