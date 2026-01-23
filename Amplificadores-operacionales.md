@@ -3,6 +3,27 @@ Los amplificadores operacionales (opamp) son circuitos integrados analógicos di
 En esta página veremos algunas simulaciones y desarrollos que complementan el libro [Electrónica Analógica y Digital](https://github.com/aalonsopuig/Circuitos_electronicos/wiki)
 <BR><BR>
 
+## Comportamiento de un amplificador operacional en lazo abierto
+
+La ganancia en lazo abierto de un amplificador operacional (AOL) es muy elevada, del orden de decenas o cientos de miles. Debido a ello, una diferencia de tensión extremadamente pequeña entre sus entradas (V+ − V−) es suficiente para provocar que la salida alcance rápidamente valores próximos a los de la alimentación, entrando en saturación.
+
+<p align="center">
+  <img width="300" src="https://github.com/user-attachments/assets/aac350db-2fa0-4fa4-9855-d8ce8d5b308d">
+</p>
+
+Esta simulación permite observar este comportamiento cuando el amplificador operacional trabaja en lazo abierto. La entrada inversora se conecta a masa, mientras que la entrada no inversora recibe una tensión ajustable en el rango de −1 mV a +1 mV.
+
+Al no existir realimentación, el amplificador opera con su ganancia máxima. Como consecuencia, variaciones de entrada del orden de microvoltios o milivoltios producen cambios bruscos en la salida, que pasa casi instantáneamente al nivel alto o bajo de alimentación.
+
+En la gráfica de salida puede apreciarse cómo, alrededor del punto de entrada cero, el operacional conmuta entre ambos estados de saturación con cambios mínimos en la tensión de entrada. Esta simulación ilustra por qué los amplificadores operacionales no se utilizan en lazo abierto para amplificación lineal y explica su uso habitual como comparadores o con realimentación negativa para controlar la ganancia.
+
+<p align="center">
+  <img width="500" src="https://github.com/user-attachments/assets/220c8488-baff-463c-899a-b42650587791">
+</p>
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Opamp_lazo_abierto%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2653jty4)
+<BR><BR>
+
 ## Comparador con amplificador operacional en lazo abierto
 
 Esta simulación muestra el uso de un amplificador operacional en lazo abierto como comparador de tensión, comparando una señal triangular con un voltaje de referencia generado mediante un divisor resistivo. Se presentan dos casos: uno con un operacional ideal y otro con un operacional real (LM741), para poner de manifiesto las diferencias de comportamiento.
@@ -98,8 +119,7 @@ La simulación permite observar cómo el sumador desplaza y amplifica la señal,
   <img width="700" src="https://github.com/user-attachments/assets/c2801036-ceac-49f6-88e4-4ab9d03112b3">
 </p>
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Acondicionamiento%20niveles%20opamp%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/279796bz)
-* Video corto explicativo [AQUÍ](https://tinyurl.com/22b8xlqo)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Acondicionamiento%20niveles%20opamp%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/22b8xlqo)
 <BR><BR>
 
 ## Sumador no inversor con tres señales senoidales
