@@ -3,6 +3,20 @@ Las resistencias son componentes electrónicos que se oponen al paso de la corri
 En esta página veremos algunas simulaciones que complementan el libro [Electrónica Analógica y Digital](https://github.com/aalonsopuig/Circuitos_electronicos/wiki)
 <BR><BR>
 
+## Ley de Ohm: relación tensión–corriente en una resistencia
+
+La ley de Ohm establece que, en un conductor óhmico, la corriente que lo atraviesa es proporcional a la tensión aplicada entre sus extremos, siendo la constante de proporcionalidad la resistencia. Esta relación se expresa como V = R·I y describe un comportamiento lineal entre tensión y corriente.
+
+Esta simulación aplica una tensión continua ajustable a una resistencia de valor fijo y permite observar cómo varía la corriente que circula por ella al modificar el voltaje. Además de las medidas instantáneas de tensión y corriente, se muestra una gráfica V/I en la que se representan los valores obtenidos.
+
+Al variar la tensión aplicada, la gráfica dibuja una recta en el cuadrante positivo, lo que confirma el comportamiento lineal de la resistencia y la validez de la ley de Ohm. La pendiente de esta recta está directamente relacionada con el valor de la resistencia, permitiendo visualizar de forma clara la relación fundamental entre tensión, corriente y resistencia. 
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Ley_Ohm%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2yovdb3g)
+
+<p align="center">
+  <img width="350" src="https://github.com/user-attachments/assets/8c7bf36f-7f1d-466a-bf71-64d4c5bee059">
+</p>
+
 ## Caída de tensión en resistencia
 
 Esta simulación muestra cómo se mide la caída de tensión en una resistencia utilizando un voltímetro, o un multímetro configurado en modo de medición de voltaje.
