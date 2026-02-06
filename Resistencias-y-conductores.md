@@ -5,16 +5,16 @@ En esta página veremos algunas simulaciones que complementan el libro [Electró
 
 ## Ley de Ohm: relación tensión–corriente en una resistencia
 
-La ley de Ohm establece que, en un conductor óhmico, la corriente que lo atraviesa es proporcional a la tensión aplicada entre sus extremos, siendo la constante de proporcionalidad la resistencia. Esta relación se expresa como V = R·I y describe un comportamiento lineal entre tensión y corriente.
+La ley de Ohm establece que, en un conductor óhmico, la corriente que lo atraviesa es proporcional a la tensión aplicada entre sus extremos, siendo la constante de proporcionalidad la resistencia. Esta relación se expresa como V = I·R y describe un comportamiento lineal entre tensión y corriente.
 
-Esta simulación aplica una tensión continua ajustable a una resistencia de valor fijo y permite observar cómo varía la corriente que circula por ella al modificar el voltaje. Además de las medidas instantáneas de tensión y corriente, se muestra una gráfica V/I en la que se representan los valores obtenidos.
+En esta simulación se dispone de dos fuentes de alimentación: una fuente de tensión continua (DC) y una fuente de tensión alterna (AC), ambas con voltaje ajustable. Mediante un interruptor es posible seleccionar cuál de las dos fuentes se aplica a la resistencia de valor fijo.
 
-Al variar la tensión aplicada, la gráfica dibuja una recta en el cuadrante positivo, lo que confirma el comportamiento lineal de la resistencia y la validez de la ley de Ohm. La pendiente de esta recta está directamente relacionada con el valor de la resistencia, permitiendo visualizar de forma clara la relación fundamental entre tensión, corriente y resistencia. 
+En el caso de la fuente DC, al variar la tensión aplicada se obtiene una gráfica V/I que dibuja una recta en el cuadrante positivo, mostrando de forma directa la proporcionalidad entre tensión y corriente. En el caso de la fuente AC, la tensión y la corriente alternan de signo, recorriendo ambos cuadrantes de la gráfica, pero manteniendo en todo momento una relación lineal entre ambas magnitudes. De este modo se comprueba que la ley de Ohm se cumple tanto en continua como en alterna para una resistencia ideal. 
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Ley_Ohm%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2yovdb3g)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Ley_Ohm%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/26ee2g3c)
 
 <p align="center">
-  <img width="350" src="https://github.com/user-attachments/assets/8c7bf36f-7f1d-466a-bf71-64d4c5bee059">
+  <img width="400" src="https://github.com/user-attachments/assets/b095cd5d-1027-49d9-97ce-a46e8518ed0c">
 </p>
 
 ## Caída de tensión en resistencia
