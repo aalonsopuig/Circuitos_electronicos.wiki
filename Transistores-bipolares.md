@@ -192,6 +192,33 @@ Este tipo de interruptor se utiliza habitualmente en sistemas de encendido autom
 - Bombilla (o bien LED + Resistencia 1k para demostrador)
 <BR><BR>
 
+## Fuente de corriente constante con polarización de emisor
+
+Cuando un transistor bipolar se polariza con una resistencia en el emisor y una tensión fija en la base, el conjunto se comporta como una fuente de corriente aproximadamente constante. La razón es que la tensión base-emisor del transistor se mantiene casi constante (del orden de 0,6–0,7 V). Si la tensión de base se fija en un valor Vbb, la tensión en el emisor queda aproximadamente en Vbb − Vbe, y la corriente de emisor viene determinada principalmente por la resistencia Re:
+
+Ie ≈ (Vbb − Vbe) / Re
+
+Como la corriente de colector Ic es prácticamente igual a la corriente de emisor, el transistor fuerza una corriente casi constante a través de la carga conectada al colector. El transistor ajusta automáticamente su tensión Vce para mantener esa corriente, siempre que disponga de margen suficiente de tensión. Este margen se conoce como tensión de cumplimiento (compliance voltage).
+
+Descripción de la simulación
+
+La simulación está formada por un transistor NPN polarizado mediante una fuente de tensión Vbb ajustable conectada directamente a la base. El emisor se conecta a masa a través de una resistencia Re ajustable, que fija el valor de la corriente. En el colector se conecta una carga formada por cinco LEDs en serie.
+
+Mediante un conmutador de cinco posiciones puede seleccionarse cuántos LEDs quedan activos en serie: uno, dos, tres, cuatro o cinco. Al aumentar el número de LEDs, aumenta la caída de tensión en la carga (los leds).
+
+<p align="center">
+  <img width="640" src="https://github.com/user-attachments/assets/41bc944d-b3de-482a-8579-d987a2ed2f8c"">
+</p>
+
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT_fuente_corriente%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/22ua8ooy)
+
+Lo que se observa es que, desde uno hasta cuatro LEDs, la corriente de colector Ic permanece prácticamente constante. El transistor compensa el aumento de la caída de tensión en la carga reduciendo su tensión Vce, manteniendo así la corriente fijada por Vbb y Re. En este rango, el transistor opera en región activa y actúa como una fuente de corriente constante.
+
+Al activar el quinto LED, la suma de las caídas de tensión de la carga es tan alta que el transistor ya no dispone de suficiente margen para reducir más Vce. Al no poder compensar, el transistor sale de la región activa y la corriente Ic cae bruscamente. Este punto marca el límite de funcionamiento de la fuente de corriente y muestra claramente que la corriente solo se mantiene constante mientras Vce pueda ajustarse para absorber los cambios de carga.
+
+Esta simulación permite entender de forma muy visual cómo la polarización por emisor convierte a un transistor bipolar en una fuente de corriente y cuál es el papel crítico de la tensión Vce disponible para que este comportamiento se mantenga.
+<BR><BR>
+
 ## Alternancia de leds con dos transistores BJT
 
 Esta simulación muestra un circuito que permite encender alternativamente dos LEDs utilizando dos transistores bipolares (Q1 y Q2), en función del nivel de una señal de control.
