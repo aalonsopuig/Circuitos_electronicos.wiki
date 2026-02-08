@@ -197,7 +197,7 @@ Este tipo de interruptor se utiliza habitualmente en sistemas de encendido autom
 Cuando un transistor bipolar se polariza con una resistencia en el emisor y una tensión fija en la base, el conjunto se comporta como una fuente de corriente aproximadamente constante. La razón es que la tensión base-emisor del transistor se mantiene casi constante (del orden de 0,6–0,7 V). Si la tensión de base se fija en un valor Vbb, la tensión en el emisor queda aproximadamente en Vbb − Vbe, y la corriente de emisor viene determinada principalmente por la resistencia Re:
 
 <p align="center">
-  **Ie ≈ (Vbb − Vbe) / Re**
+  <strong>Ie ≈ (Vbb − Vbe) / Re</strong>
 </p>
 
 Como la corriente de colector Ic es prácticamente igual a la corriente de emisor, el transistor fuerza una corriente casi constante a través de la carga conectada al colector. El transistor ajusta automáticamente su tensión Vce para mantener esa corriente, siempre que disponga de margen suficiente de tensión. Este margen se conoce como tensión de cumplimiento (compliance voltage).
