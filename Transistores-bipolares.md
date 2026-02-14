@@ -100,7 +100,7 @@ La simulación contempla tanto la versión con transistor NPN como con PNP. En l
   <img width="850" src="https://github.com/user-attachments/assets/a5e25154-4b33-4ca1-b49c-fb4650682747">
 </p>
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Regulación_con_zener_%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/22th7bq7)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Regulación_con_zener_%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/26xhqpts)
 <BR><BR>
 
 ## Transistor bipolar para adaptación de niveles lógicos
