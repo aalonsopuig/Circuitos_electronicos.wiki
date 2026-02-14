@@ -151,9 +151,10 @@ Este tipo de amplificador se utiliza como etapa de entrada o preamplificación e
 
 <p align="center">
   <img width="500" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/3513ada0-4ccf-40d6-9495-117bb7a7d4f3">
+  <img width="850" src="https://github.com/user-attachments/assets/c3dd13f6-33cc-478a-a779-6291d412aa6c">
 </p>
 
-* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Amplificador%20con%20transistor%20bipolar%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/2a3jg3m7)
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Amplificador_BJT_emisor_comun_%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/26ymmt9a)
 * Video explicativo [AQUÍ](https://youtu.be/Zix5Zpu6YnE)
 
 ### Montaje en protoboard
