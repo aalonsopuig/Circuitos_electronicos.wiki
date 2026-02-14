@@ -151,6 +151,8 @@ Este tipo de amplificador se utiliza como etapa de entrada o preamplificación e
 
 <p align="center">
   <img width="500" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/3513ada0-4ccf-40d6-9495-117bb7a7d4f3">
+</p>
+<p align="center">
   <img width="850" src="https://github.com/user-attachments/assets/c3dd13f6-33cc-478a-a779-6291d412aa6c">
 </p>
 
