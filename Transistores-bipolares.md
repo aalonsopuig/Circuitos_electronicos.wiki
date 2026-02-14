@@ -145,13 +145,15 @@ En esta configuración, el transistor se polariza de forma que trabaje en su reg
 
 El uso de condensadores de acoplo permite aislar las componentes de continua entre las distintas etapas del circuito, mientras que la red de resistencias fija el punto de trabajo del transistor, asegurando un funcionamiento estable. La resistencia de emisor contribuye a la estabilidad térmica y al control de la ganancia, y puede estar parcialmente desacoplada en alterna mediante un condensador.
 
+<p align="center">
+  <img width="500" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/3513ada0-4ccf-40d6-9495-117bb7a7d4f3">
+</p>
+
+
 En este ejemplo se dispone de la simulación del circuito, del montaje real sobre protoboard y del diseño completo del PCB, lo que permite recorrer todo el proceso habitual de diseño electrónico: análisis teórico, simulación, implementación práctica y fabricación de una placa de circuito impreso.
 
 Este tipo de amplificador se utiliza como etapa de entrada o preamplificación en numerosos sistemas electrónicos, especialmente cuando se trabaja con señales de bajo nivel procedentes de sensores o fuentes analógicas.
 
-<p align="center">
-  <img width="500" src="https://github.com/aalonsopuig/Circuitos_electronicos/assets/57196844/3513ada0-4ccf-40d6-9495-117bb7a7d4f3">
-</p>
 <p align="center">
   <img width="850" src="https://github.com/user-attachments/assets/c3dd13f6-33cc-478a-a779-6291d412aa6c">
 </p>
