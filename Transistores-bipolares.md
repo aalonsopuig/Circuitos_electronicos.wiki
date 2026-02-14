@@ -66,21 +66,29 @@ La simulación incluye además las curvas Vbe/Ic en ambos casos, donde se apreci
 * [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT_seguidor_tensión_%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/29zalvgq)
 <BR><BR>
 
-## Regulación con Zener y transistor
+## Regulación con Zener y transistor (seguidor de tensión)
 
-En esta simulación se emplea un diodo Zener junto con un transistor configurado como seguidor de tensión. El Zener utilizado tiene una tensión Zener (Vz) de 5,6 V, que actúa como referencia.
+En esta simulación se emplea un diodo Zener de 5.6 V junto con un transistor bipolar NPN configurado como seguidor de tensión (colector común). Los diodos Zener comerciales se fabrican en valores normalizados de tensión (por ejemplo 3.3V, 4.7V, 5.1V, 5.6V, 6.2V, etc.), por lo que el valor de 5.6V utilizado aquí corresponde a uno de los valores estándar disponibles en el mercado.
 
-La tensión de salida es aproximadamente igual a la tensión del Zener menos la caída base-emisor del transistor. En este caso, al restar una caída típica de unos 0,7 V, la tensión de salida resulta de aproximadamente 4,9 V.
+La tensión de entrada a regular, Vin, puede seleccionarse mediante un conmutador entre dos opciones:
+– una fuente continua ajustable entre 1 y 10 V
+– una fuente continua también ajustable entre 1 y 10 V, pero con un rizado (ripple) de 0,5 V, representativo de la salida de una fuente lineal tras la etapa de filtrado.
 
-Esta simulación permite seleccionar entre una fuente de alimentación continua estable de 12 V y una fuente de 10,8 V con fluctuaciones de tensión (ripple), simulando el comportamiento de una fuente de alimentación no regulada. De este modo puede observarse cómo el conjunto Zener-transistor atenúa las variaciones de la tensión de entrada y proporciona una salida más estable.
+El Zener actúa como referencia de tensión. Cuando Vin es suficientemente mayor que la tensión Zener, el diodo entra en región de disrupción y fija aproximadamente 5.6V en la base del transistor. Al estar el transistor en configuración seguidor de tensión, la salida resulta aproximadamente: **Vout ≈ Vz − Vbe** lo que da un valor cercano a 4.9V, considerando una caída base-emisor típica de unos 0.7V.
 
-En esta configuración, el transistor se encarga de suministrar la corriente a la carga, permitiendo entregar corrientes considerablemente mayores que la regulación solo con Zener, del orden de cientos de miliamperios o incluso algunos amperios, dependiendo del transistor empleado.
+Si Vin es menor que la tensión Zener (más la caída necesaria para polarizar la base), el Zener no conduce y el transistor no queda correctamente polarizado, por lo que el circuito deja de regular y la salida cae.
+
+La curva Vce/Ic incluida en la simulación permite comprobar que el transistor opera fundamentalmente en región activa durante la regulación normal, suministrando la corriente necesaria a la carga. La simulación incorpora una resistencia de carga ajustable que permite observar cómo varía la corriente demandada y cómo el transistor adapta su Vce para mantener la regulación mientras exista margen suficiente. 
+
+Además, se muestran gráficas en el dominio del tiempo de la tensión de entrada y de la tensión de salida, lo que permite visualizar cómo el conjunto Zener-transistor atenúa el rizado de la entrada y proporciona una tensión de salida más estable.
+
+No se expone aquí una versión equivalente con transistor PNP en seguidor de tensión, ya que en esa configuración la resistencia de emisor y la carga tienden a formar un divisor de tensión que compromete la estabilidad del valor regulado, especialmente cuando la impedancia de carga es baja. En la configuración NPN empleada, la salida presenta baja impedancia, lo que permite mantener una tensión más estable frente a variaciones de carga.
 
 <p align="center">
-  <img width="600" src="https://github.com/user-attachments/assets/68dff2c9-7dd3-462b-b2ee-a90373027c89">
+  <img width="600" src="https://github.com/user-attachments/assets/b2ac3ed0-2e9c-49fc-897a-1f9283b05609">
 </p>
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Regulaci%C3%B3n%20con%20zener%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ynw95syf)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Regulación_con_zener_%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2bp2kx45)
 <BR><BR>
 
 ## Transistor bipolar para adaptación de niveles lógicos
