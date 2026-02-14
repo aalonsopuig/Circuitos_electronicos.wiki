@@ -64,7 +64,7 @@ En este tipo de regulación, la corriente disponible para la carga suele estar l
   <img width="400" src="https://github.com/user-attachments/assets/db02b944-2520-4013-b031-b64cdbecb17b">
 </p>
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Regulaci%C3%B3n%20con%20zener%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ysg96vad)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Regulación_con_zener_%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/ysg96vad)
 <BR><BR>
 
 ## LED con resistencia limitadora
