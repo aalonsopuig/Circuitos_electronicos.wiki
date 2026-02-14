@@ -97,7 +97,7 @@ Se muestran gráficas en el dominio del tiempo de la tensión de entrada y de la
 La simulación contempla tanto la versión con transistor NPN como con PNP. En la versión con PNP, al existir una resistencia en el emisor (Re), esta puede formar un divisor de tensión con la carga. Para cargas de baja impedancia, el transistor puede no compensar adecuadamente y la regulación se degrada, especialmente si la corriente exigida es elevada.
 
 <p align="center">
-  <img width="850" src="https://github.com/user-attachments/assets/e34c9123-97c8-4a3d-b0d8-ac309aa0d33a">
+  <img width="850" src="https://github.com/user-attachments/assets/a5e25154-4b33-4ca1-b49c-fb4650682747">
 </p>
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Regulación_con_zener_%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/22th7bq7)
