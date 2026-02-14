@@ -281,7 +281,7 @@ Esta simulación actúa como un banco de pruebas altamente configurable para el 
 <BR><BR>
 
 <p align="center">
-  <img width="850" src="https://github.com/user-attachments/assets/6def1c8d-53a0-4faf-9656-13321e5d1da9">
+  <img width="850" src="https://github.com/user-attachments/assets/37bef07e-a30b-4a2b-b5be-1d59e8689886">
 </p>
 
 El elemento central de la simulación es un transistor NPN, alrededor del cual se pueden configurar múltiples bloques funcionales. En la entrada pueden seleccionarse distintas fuentes de señal: una fuente de corriente ajustable (I_in), una señal senoidal (Onda seno) de frecuencia ajustable (F_in), un barrido senoidal en frecuencia (AC 20Hz a 20kHz) y una señal cuadrada de frecuencia ajustable (F_in). Las señales senoidal y de barrido se acoplan a través de un condensador (Cin) ajustable, mientras que las otras fuentes se inyectan directamente.
@@ -302,7 +302,7 @@ Como complemento didáctico, la simulación incorpora un “NPN tester” integr
 
 Con este entorno pueden estudiarse amplificadores en emisor común, circuitos de conmutación, seguidores de tensión y otros comportamientos derivados, convirtiendo la simulación en una herramienta especialmente útil para comprender de forma global el funcionamiento de los transistores bipolares en aplicaciones reales.
 
-* [Versión Falstad](https://github.com/user-attachments/assets/f7051750-85ad-4e31-8341-6060c505066b). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/288d7krg)
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT_banco_pruebas_%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/27jc8ykx)
 * Vídeo explicativo [AQUÍ](https://www.youtube.com/watch?v=Us1msHZIksM)
 <BR><BR>
 
