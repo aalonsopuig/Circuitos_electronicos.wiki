@@ -60,10 +60,10 @@ En el PNP, la resistencia de carga forma un divisor de tensión con la resistenc
 La simulación incluye además las curvas Vbe/Ic en ambos casos, donde se aprecia que el transistor trabaja fundamentalmente en región activa durante el funcionamiento normal del seguidor y permite visualizar cómo varía la corriente con la tensión base-emisor y con la carga conectada.
 
 <p align="center">
-  <img width="850" src="https://github.com/user-attachments/assets/a49ca500-f6c8-4aa1-bab7-7acda531f63c">
+  <img width="850" src="https://github.com/user-attachments/assets/3cb98021-501e-499e-9c54-3fdc41774b24">
 </p>
 
-* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT_seguidor_tensión_%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2xhjy2uu)
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT_seguidor_tensión_%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/29zalvgq)
 <BR><BR>
 
 ## Regulación con Zener y transistor
