@@ -41,11 +41,23 @@ El diodo de flyback proporciona un camino de circulación para esa corriente en 
 
 ## Transistor bipolar como seguidor de tensión
 
-Esta simulación muestra el comportamiento de un transistor bipolar en configuración de seguidor de tensión, tanto con transistor NPN como con transistor PNP.
+Esta simulación muestra el funcionamiento del transistor bipolar en configuración de colector común (seguidor de tensión), tanto con transistor NPN como con transistor PNP.
 
-En esta configuración, la tensión de salida sigue a la tensión de entrada, manteniendo prácticamente la misma forma, pero desplazada aproximadamente una caída base-emisor del transistor. En el caso de un transistor NPN, la tensión de salida es ligeramente inferior a la de entrada, mientras que en el caso de un transistor PNP la relación es equivalente con la polaridad correspondiente.
+En la configuración NPN, el colector se conecta a la alimentación positiva y la salida se toma en el emisor. En la configuración PNP, el emisor se conecta a la alimentación positiva a través de una resistencia Re y la salida también se toma en el emisor, mientras que el colector queda referenciado a masa. En ambos casos, la característica común es que la señal de salida se obtiene en el emisor.
 
-El simulador permite variar la tensión de entrada y observar cómo la tensión de salida se adapta a ella, evidenciando que el transistor no amplifica tensión, sino que actúa como un adaptador de impedancias capaz de suministrar más corriente a la carga.
+El transistor no amplifica tensión, sino que hace que la tensión de salida siga a la de entrada con un desplazamiento aproximado igual a la caída base-emisor.
+
+- En el caso del NPN: **Vout ≈ Vin − Vbe** donde Vbe es aproximadamente 0,6–0,7 V cuando el transistor conduce.
+
+- En el caso del PNP: **Vout ≈ Vin + Veb** siendo Veb la caída equivalente entre emisor y base (también del orden de 0,6–0,7 V), teniendo en cuenta la polaridad del PNP.
+
+El simulador permite variar la tensión continua de entrada y observar cómo cambia la tensión de salida de forma correspondiente, mostrando que la ganancia en tensión es cercana a 1. La utilidad principal de esta configuración es la adaptación de impedancias: el transistor presenta alta impedancia de entrada y puede suministrar más corriente a la carga que la fuente de señal original.
+
+La simulación incluye una resistencia de carga ajustable conectada a la salida en ambos casos. En el NPN, al disminuir la impedancia de carga aumenta la corriente demandada y puede observarse cómo el margen de tensión disponible condiciona el seguimiento cuando la carga exige corrientes elevadas.
+
+En el PNP, la resistencia de carga forma un divisor de tensión con la resistencia del emisor Re. El transistor compensa correctamente la tensión de salida mientras la carga no sea demasiado baja. Sin embargo, para impedancias muy pequeñas la corriente requerida aumenta y el transistor puede dejar de comportarse como seguidor ideal, pudiendo observarse que Veb deja de ser positiva e incluso puede hacerse negativa, indicando que el transistor ya no puede mantener el seguimiento bajo esas condiciones.
+
+La simulación incluye además las curvas Vbe/Ic en ambos casos, donde se aprecia que el transistor trabaja fundamentalmente en región activa durante el funcionamiento normal del seguidor y permite visualizar cómo varía la corriente con la tensión base-emisor y con la carga conectada.
 
 <p align="center">
   <img width="850" src="https://github.com/user-attachments/assets/a49ca500-f6c8-4aa1-bab7-7acda531f63c">
