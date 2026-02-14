@@ -48,10 +48,10 @@ En esta configuración, la tensión de salida sigue a la tensión de entrada, ma
 El simulador permite variar la tensión de entrada y observar cómo la tensión de salida se adapta a ella, evidenciando que el transistor no amplifica tensión, sino que actúa como un adaptador de impedancias capaz de suministrar más corriente a la carga.
 
 <p align="center">
-  <img width="850" src="https://github.com/user-attachments/assets/4f4b9d18-155d-4217-a6b2-706dd9682640">
+  <img width="850" src="https://github.com/user-attachments/assets/a49ca500-f6c8-4aa1-bab7-7acda531f63c">
 </p>
 
-* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT%20como%20seguidor%20de%20tensi%C3%B3n%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2yqp2tnp)
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT_seguidor_tensión_%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2xhjy2uu)
 <BR><BR>
 
 ## Regulación con Zener y transistor
