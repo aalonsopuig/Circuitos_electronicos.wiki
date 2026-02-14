@@ -53,6 +53,18 @@ El transistor no amplifica tensión, sino que hace que la tensión de salida sig
 
 El simulador permite variar la tensión continua de entrada y observar cómo cambia la tensión de salida de forma correspondiente, mostrando que la ganancia en tensión es cercana a 1. La utilidad principal de esta configuración es la adaptación de impedancias: el transistor presenta alta impedancia de entrada y puede suministrar más corriente a la carga que la fuente de señal original.
 
+En ambos casos (NPN y PNP) la impedancia de salida es baja comparada con la de la fuente de entrada, aunque no tan baja como la de un amplificador operacional en seguidor. Puede considerarse una etapa de salida de impedancia media-baja, adecuada para excitar cargas moderadas.
+
+Aplicaciones típicas en la práctica incluyen:
+
+- Etapas buffer entre un divisor de tensión y una carga que no debe alterar el valor del divisor.
+
+- Adaptación entre una señal de control y una carga que requiere más corriente.
+
+- Etapas de salida previas a cargas como LEDs, pequeños relés (con precaución) o entradas de otros circuitos.
+
+- Etapas de salida en amplificadores discretos (como parte de una etapa push-pull).
+
 La simulación incluye una resistencia de carga ajustable conectada a la salida en ambos casos. En el NPN, al disminuir la impedancia de carga aumenta la corriente demandada y puede observarse cómo el margen de tensión disponible condiciona el seguimiento cuando la carga exige corrientes elevadas.
 
 En el PNP, la resistencia de carga forma un divisor de tensión con la resistencia del emisor Re. El transistor compensa correctamente la tensión de salida mientras la carga no sea demasiado baja. Sin embargo, para impedancias muy pequeñas la corriente requerida aumenta y el transistor puede dejar de comportarse como seguidor ideal, pudiendo observarse que Veb deja de ser positiva e incluso puede hacerse negativa, indicando que el transistor ya no puede mantener el seguimiento bajo esas condiciones.
