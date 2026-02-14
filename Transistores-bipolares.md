@@ -14,10 +14,10 @@ En ambos montajes, la señal de salida queda invertida respecto a la señal de e
 La simulación permite variar la tensión máxima de los pulsos de entrada para ver cómo afecta al paso entre corte, conducción y saturación en transistores NPN y PNP.
 
 <p align="center">
-  <img width="850" src="https://github.com/user-attachments/assets/2aaebe1e-a9b6-4950-9d6f-a14a8a494b53">
+  <img width="850" src="https://github.com/user-attachments/assets/50d932e2-f19c-49f7-a1cf-42defa4ea159">
 </p>
 
-* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT_como_conmutador_%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/22bvusk9)
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT_como_conmutador_%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/28lr5pve)
 * Vídeo explicativo [AQUÍ](https://youtu.be/EqQOYnDLu1M)
 <BR><BR>
 
