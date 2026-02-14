@@ -246,10 +246,10 @@ La simulación está formada por un transistor NPN polarizado mediante una fuent
 Mediante un conmutador de cinco posiciones puede seleccionarse cuántos LEDs quedan activos en serie: uno, dos, tres, cuatro o cinco. Al aumentar el número de LEDs, aumenta la caída de tensión en la carga (los leds).
 
 <p align="center">
-  <img width="640" src="https://github.com/user-attachments/assets/41bc944d-b3de-482a-8579-d987a2ed2f8c"">
+  <img width="640" src="https://github.com/user-attachments/assets/6934c42e-6ac7-4cb3-8ae7-105893014af5">
 </p>
 
-* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT_fuente_corriente%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/22ua8ooy)
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/BJT_fuente_corriente_%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2cc8sm2f)
 
 Lo que se observa es que, desde uno hasta cuatro LEDs, la corriente de colector Ic permanece prácticamente constante. El transistor compensa el aumento de la caída de tensión en la carga reduciendo su tensión Vce, manteniendo así la corriente fijada por Vbb y Re. En este rango, el transistor opera en región activa y actúa como una fuente de corriente constante.
 
