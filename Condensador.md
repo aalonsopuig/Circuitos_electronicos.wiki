@@ -80,10 +80,10 @@ En el dominio del tiempo se muestran las señales de entrada y de salida, indica
 Este tipo de configuración se utiliza de forma generalizada en la entrada de amplificadores para fijar el punto de polarización de transistores u amplificadores operacionales, siendo una solución sencilla, estable y predecible cuando se trabaja con señales alternas dentro de un rango de frecuencias determinado.
 
 <p align="center">
-  <img width="850" src="https://github.com/user-attachments/assets/082064fe-e48c-4b53-887e-acb2e89cb96b">
+  <img width="850" src="https://github.com/user-attachments/assets/c8f34466-77d1-4ded-8622-a9618f5cbf98">
 </p>
 
-* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Elevador_con_acoplo_capacitivo_y_divisor%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/23l6feog)
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Elevador_con_acoplo_capacitivo_y_divisor_%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2db6spqm)
 
 
 
