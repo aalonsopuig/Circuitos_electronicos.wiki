@@ -59,10 +59,10 @@ En el caso del condensador de acoplo, puede observarse cómo se elimina la compo
 Asimismo, se muestra el efecto de un condensador de desacoplo, que permite el paso de la componente continua hacia la carga mientras atenúa la componente alterna superpuesta, representada en este caso como una fuente de ruido. Este uso es habitual para estabilizar tensiones de alimentación y reducir perturbaciones no deseadas.
 
 <p align="center">
-  <img width="600" src="https://github.com/user-attachments/assets/9afcc477-f37a-4bc7-9c89-63248da4b905">
+  <img width="600" src="https://github.com/user-attachments/assets/04a00f5f-a3f6-4646-b37a-32396a14484e">
 </p>
 
-* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Condensador%20acoplo%20desacoplo%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/225uxlk6)
+* [Versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Condensador_acoplo_desacoplo_%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/28z896e4)
 <BR><BR>
 
 ## Elevador de nivel con acoplo capacitivo y divisor de tensión
