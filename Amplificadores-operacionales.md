@@ -152,10 +152,10 @@ En una segunda etapa, la señal amplificada se introduce en un amplificador dife
 El resultado es una señal de salida perfectamente adaptada al rango del ADC, maximizando su resolución efectiva.
 
 <p align="center">
-  <img width="700" src="https://github.com/user-attachments/assets/edbb93d4-6c1f-465b-ae4a-40902a473ec7">
+  <img width="700" src="https://github.com/user-attachments/assets/1f94ecdc-56e3-447e-a54b-1db41a944633">
 </p>
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Acondicionamiento%20niveles%20opamp%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2dpw49zu)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Acondicionamiento%20niveles%20opamp%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/25jkptbm)
 <BR><BR>
 
 ## Amplificador diferencial: rechazo de ruido en modo común
