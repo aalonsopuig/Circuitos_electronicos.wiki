@@ -137,7 +137,7 @@ En esta simulación se aplica una señal cuadrada de **1 kHz** a un circuito for
 <br><br>
 
 <p align="center">
-  <img width="400" src="[URL_DE_LA_IMAGEN](https://github.com/user-attachments/assets/44dd181a-7ce9-4fbf-97e6-75621c6148d0)">
+  <img width="400" src="https://github.com/user-attachments/assets/44dd181a-7ce9-4fbf-97e6-75621c6148d0">
 </p>
 
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/RC_diferenciador_[Falstad]). Accede directamente a la simulación [AQUÍ](https://www.falstad.com/s.php?s=v5SQhp)
