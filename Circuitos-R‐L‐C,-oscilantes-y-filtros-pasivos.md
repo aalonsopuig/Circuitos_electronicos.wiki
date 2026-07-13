@@ -131,9 +131,9 @@ La simulación facilita la comprensión del comportamiento resonante de los circ
 
 ## Circuito RC diferenciador
 
-Simulación del funcionamiento de un **circuito RC diferenciador**, formado por un condensador en serie y una resistencia a masa. Cuando la constante de tiempo del circuito es mucho menor que el período de la señal de entrada, el condensador se carga y descarga casi por completo entre dos flancos consecutivos. Como resultado, la salida consiste en un impulso positivo en cada flanco de subida y otro negativo en cada flanco de bajada.
+Simulación del funcionamiento de un circuito RC diferenciador, formado por un condensador en serie y una resistencia a masa. Cuando la constante de tiempo del circuito es mucho menor que el período de la señal de entrada, el condensador se carga y descarga casi por completo entre dos flancos consecutivos. Como resultado, la salida consiste en un impulso positivo en cada flanco de subida y otro negativo en cada flanco de bajada.
 
-En esta simulación se aplica una señal cuadrada de **1 kHz** a un circuito formado por un condensador de **1 nF** y una resistencia de **10 kΩ**, obteniéndose una constante de tiempo de **10 µs** (aproximadamente la centésima parte del período de la señal). Este tipo de circuitos se utiliza para la **detección de flancos**, la **generación de pulsos de disparo** y el **acondicionamiento de señales digitales**.
+En esta simulación se aplica una señal cuadrada de 1 kHz a un circuito formado por un condensador de 1 nF y una resistencia de 10 kΩ, obteniéndose una constante de tiempo de 10 µs, equivalente aproximadamente a la centésima parte del período de la señal. Este tipo de circuitos se utiliza para la detección de flancos, la generación de pulsos de disparo y el acondicionamiento de señales digitales.
 <br><br>
 
 <p align="center">
