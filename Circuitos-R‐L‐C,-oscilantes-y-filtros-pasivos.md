@@ -87,7 +87,7 @@ Simulación del efecto en frecuencia de un filtro paso alto, que permite pasar a
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RL%20paso%20alto%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2cvps5ng)
 <BR><BR>
 
-## Filtro RL paso bajo: Respuesta en frecuencia
+## Filtro RL paso bajo: Comportamiento en frecuencia y fase
 
 Simulación de la respuesta en frecuencia de un filtro RL paso bajo formado por una bobina en serie y una resistencia conectada a masa. La tensión de salida se obtiene sobre la resistencia, por lo que las señales de baja frecuencia apenas se atenúan, mientras que las altas frecuencias son progresivamente rechazadas debido al aumento de la reactancia de la bobina.
 
