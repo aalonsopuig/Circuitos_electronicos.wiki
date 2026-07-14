@@ -87,6 +87,27 @@ Simulación del efecto en frecuencia de un filtro paso alto, que permite pasar a
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RL%20paso%20alto%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2cvps5ng)
 <BR><BR>
 
+## Filtro RL paso bajo: Respuesta en frecuencia
+
+Simulación de la respuesta en frecuencia de un filtro RL paso bajo formado por una bobina en serie y una resistencia conectada a masa. La tensión de salida se obtiene sobre la resistencia, por lo que las señales de baja frecuencia apenas se atenúan, mientras que las altas frecuencias son progresivamente rechazadas debido al aumento de la reactancia de la bobina.
+
+En la simulación se utilizan los valores L = 100 mH y R = 1 kΩ, que proporcionan una frecuencia de corte aproximada de 1,6 kHz. La gráfica muestra la ganancia y el desplazamiento de fase entre señal de entrada y salida en función de la frecuencia. En la frecuencia de corte la atenuación es de 3 dB y el desfase alcanza aproximadamente −45°. A frecuencias muy superiores, la pendiente de atenuación es de −20 dB por década y el desfase tiende a −90°.
+
+<br><br>
+
+<p align="center">
+  <img width="500" src="URL_ESQUEMATICO">
+</p>
+<img width="622" height="468" alt="image" src="https://github.com/user-attachments/assets/8ba75a73-7651-47d0-ae38-c294f2069f5e" />
+
+<p align="center">
+  <img width="700" src="URL_GRAFICA">
+</p>
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RL%20paso%20bajo%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](URL_SIMULACION)
+
+<BR><BR>
+
 ## Filtro RC paso banda
 
 Esta simulación muestra el comportamiento en frecuencia de un filtro RC paso banda, que permite el paso de una banda de frecuencias comprendida entre dos frecuencias de corte y atenúa las frecuencias situadas fuera de dicha banda.
