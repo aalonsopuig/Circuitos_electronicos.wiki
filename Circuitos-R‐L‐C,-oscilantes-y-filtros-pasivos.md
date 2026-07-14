@@ -96,15 +96,10 @@ En la simulación se utilizan los valores L = 100 mH y R = 1 kΩ, que proporcion
 <br><br>
 
 <p align="center">
-  <img width="500" src="URL_ESQUEMATICO">
-</p>
-<img width="622" height="468" alt="image" src="https://github.com/user-attachments/assets/8ba75a73-7651-47d0-ae38-c294f2069f5e" />
-
-<p align="center">
-  <img width="700" src="URL_GRAFICA">
+  <img width="900" src="https://github.com/user-attachments/assets/9df55651-aaa2-4c05-9e1a-2d3d71e22095">
 </p>
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RL%20paso%20bajo%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](URL_SIMULACION)
+* [Versión Kicad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/RL%20desfases%20%5BKicad%5D).  
 
 <BR><BR>
 
