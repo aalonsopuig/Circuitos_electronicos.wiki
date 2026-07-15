@@ -156,5 +156,23 @@ En esta simulación se aplica una señal cuadrada de 1 kHz a un circuito formado
   <img width="400" src="https://github.com/user-attachments/assets/44dd181a-7ce9-4fbf-97e6-75621c6148d0">
 </p>
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/RC_diferenciador_[Falstad]). Accede directamente a la simulación [AQUÍ](https://www.falstad.com/s.php?s=v5SQhp)
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/RC_diferenciador_%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://www.falstad.com/s.php?s=v5SQhp)
+<BR><BR>
+
+## Filtro RC paso bajo de orden 3: Conversión de una onda cuadrada en una señal casi senoidal
+
+Simulación del funcionamiento de un filtro paso bajo RC de tercer orden utilizado para eliminar los armónicos de una onda cuadrada. Según el análisis de Fourier, una onda cuadrada puede descomponerse como la suma de una componente senoidal fundamental y una serie de armónicos impares (3f, 5f, 7f, ...), cuyas amplitudes disminuyen progresivamente.
+
+En esta simulación la señal de entrada es una onda cuadrada de 10 kHz, por lo que su componente fundamental también es de 10 kHz, mientras que los primeros armónicos aparecen en 30 kHz, 50 kHz, 70 kHz, etc. El filtro está formado por tres etapas RC en cascada, cada una con una resistencia de 1,5 kΩ y un condensador de 10 nF, lo que proporciona una frecuencia de corte aproximada de 10,6 kHz por etapa.
+
+La simulación muestra simultáneamente las señales de entrada y salida en el dominio temporal y sus respectivos espectros en frecuencia. Puede observarse que la componente fundamental también se atenúa, reduciéndose la amplitud de salida hasta aproximadamente ±1,127 V frente a los ±5 V de la señal de entrada, pero los armónicos de orden superior sufren una atenuación mucho mayor. Como consecuencia, la componente fundamental pasa a dominar la señal y la forma de onda de salida se aproxima a una senoide.
+
+También puede apreciarse un desfase entre la señal de entrada y la de salida, producido por las tres etapas RC. Modificando el valor de las resistencias puede comprobarse el compromiso existente entre la eliminación de armónicos, la amplitud de salida y el desfase introducido por el filtro.
+<br><br>
+
+<p align="center">
+  <img width="700" src="https://github.com/user-attachments/assets/19698300-5bb9-4681-8e31-95a5408384b0">
+</p>
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/RC_square_to_sin_%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://www.falstad.com/s.php?s=6C2212).
 <BR><BR>
