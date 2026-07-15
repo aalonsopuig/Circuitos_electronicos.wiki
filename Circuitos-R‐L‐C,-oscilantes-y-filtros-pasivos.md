@@ -159,7 +159,7 @@ En esta simulación se aplica una señal cuadrada de 1 kHz a un circuito formado
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/RC_diferenciador_%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://www.falstad.com/s.php?s=v5SQhp)
 <BR><BR>
 
-## Filtro RC paso bajo de orden 3: Conversión de una onda cuadrada en una señal casi senoidal
+## Filtro RC: Conversión de una onda cuadrada en una señal casi senoidal
 
 Simulación del funcionamiento de un filtro paso bajo RC de tercer orden utilizado para eliminar los armónicos de una onda cuadrada. Según el análisis de Fourier, una onda cuadrada puede descomponerse como la suma de una componente senoidal fundamental y una serie de armónicos impares (3f, 5f, 7f, ...), cuyas amplitudes disminuyen progresivamente.
 
