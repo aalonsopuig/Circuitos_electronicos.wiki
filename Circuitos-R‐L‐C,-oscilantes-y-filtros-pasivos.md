@@ -171,8 +171,8 @@ También puede apreciarse un desfase entre la señal de entrada y la de salida, 
 <br><br>
 
 <p align="center">
-  <img width="700" src="https://github.com/user-attachments/assets/19698300-5bb9-4681-8e31-95a5408384b0">
+  <img width="700" src="https://github.com/user-attachments/assets/8404f493-8617-4924-b4a9-062cb7520a96">
 </p>
 
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/RC_square_to_sin_%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://www.falstad.com/s.php?s=6C2212).
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/RC_square_to_sin_%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://www.falstad.com/s.php?s=MU4Piu).
 <BR><BR>
