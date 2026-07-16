@@ -163,7 +163,7 @@ Esta simulación muestra la respuesta en frecuencia de un filtro RC rechazo band
 El circuito está formado por dos redes en forma de T conectadas en paralelo: una rama de comportamiento paso bajo y otra de comportamiento paso alto. Para obtener el rechazo, se mantienen las relaciones R, R, R/2 y C, C, 2C. En la frecuencia central, las señales procedentes de ambas ramas presentan amplitudes similares y fases opuestas, por lo que se cancelan en la salida.
 
 <p align="center">
-  <img width="600" src="https://github.com/user-attachments/assets/3f7ab450-827f-471e-9c9d-56a12baee173>
+  <img width="600" src="https://github.com/user-attachments/assets/3f7ab450-827f-471e-9c9d-56a12baee173">
 </p>
 
 En este ejemplo se utilizan resistencias de 1,6 kΩ y 820 Ω, junto con condensadores de 100 nF y 220 nF, obteniéndose una frecuencia de rechazo próxima a 1 kHz. La gráfica permite identificar las frecuencias de corte inferior f<sub>1</sub> y superior f<sub>2</sub>, la frecuencia central f<sub>0</sub> y el ancho de banda:
@@ -174,10 +174,11 @@ La profundidad del rechazo depende en gran medida de la precisión de las relaci
 <br><br>
 
 <p align="center">
-  <img width="700" src="https://github.com/user-attachments/assets/9a5f9f89-0332-445e-8a87-95b795e1e4d4">
+  <img width="800" src="https://github.com/user-attachments/assets/9a5f9f89-0332-445e-8a87-95b795e1e4d4">
 </p>
 
 * [Fichero versión KiCad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro_RC_rechazo_twinT_%5BKicad%5D).
+
 <BR><BR>
 
 
