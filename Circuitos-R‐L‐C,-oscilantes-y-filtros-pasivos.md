@@ -22,6 +22,23 @@ La simulación permite visualizar cómo, aun circulando la misma corriente por t
 
 <BR><BR>
 
+## Oscilador paralelo LC
+Un circuito LC en paralelo presenta un comportamiento resonante en el que, para una frecuencia concreta llamada frecuencia de resonancia, los efectos inductivos y capacitivos se compensan entre sí. En condiciones ideales, el conjunto se comporta como si tuviera una impedancia muy elevada.
+
+En esta simulación se muestra un circuito LC en paralelo alimentado por un generador de señal. Es posible modificar tanto la frecuencia del generador como el valor del condensador, lo que permite desplazar la frecuencia de resonancia del circuito.
+
+La gráfica de corriente situada junto al generador permite observar que, al acercarse la frecuencia de la fuente a la frecuencia de resonancia, la corriente suministrada por el generador disminuye de forma significativa, llegando a ser prácticamente nula. Esto se debe a que, en resonancia, el circuito presenta una impedancia muy alta y apenas demanda corriente de la fuente.
+
+La simulación facilita la comprensión del comportamiento resonante de los circuitos LC en paralelo y su uso como circuitos selectivos de frecuencia.
+
+* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Oscilador%20LC%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/yrbku3sq)
+
+<p align="center">
+  <img width="550" src="https://github.com/user-attachments/assets/6474981b-0ab9-4a61-a534-d9c67880887e">
+</p>
+<BR><BR>
+
+
 ## Filtro RC paso bajo: Filtrado de ruido de alta frecuencia
 
 En esta simulación se muestra el uso de un filtro RC paso bajo para atenuar el ruido de alta frecuencia presente en una señal.
@@ -135,24 +152,34 @@ Como complemento, se incluye una simulación realizada con KiCad, en la que se m
   <img width="800" src="https://github.com/user-attachments/assets/da11dd6f-5f36-4b57-b3a0-5fe4b27e5186">
 </p>
 
-* [Versión Kicad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RC%20paso%20banda%20%Kicad%5D). 
+* [Versión Kicad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RC%20paso%20banda%20%5BKicad%5D). 
 <BR><BR>
 
-## Oscilador paralelo LC
-Un circuito LC en paralelo presenta un comportamiento resonante en el que, para una frecuencia concreta llamada frecuencia de resonancia, los efectos inductivos y capacitivos se compensan entre sí. En condiciones ideales, el conjunto se comporta como si tuviera una impedancia muy elevada.
 
-En esta simulación se muestra un circuito LC en paralelo alimentado por un generador de señal. Es posible modificar tanto la frecuencia del generador como el valor del condensador, lo que permite desplazar la frecuencia de resonancia del circuito.
+## Filtro RC rechazo banda Twin-T
 
-La gráfica de corriente situada junto al generador permite observar que, al acercarse la frecuencia de la fuente a la frecuencia de resonancia, la corriente suministrada por el generador disminuye de forma significativa, llegando a ser prácticamente nula. Esto se debe a que, en resonancia, el circuito presenta una impedancia muy alta y apenas demanda corriente de la fuente.
+Esta simulación muestra la respuesta en frecuencia de un filtro RC rechazo banda de doble T, también denominado filtro Twin-T. Su función es atenuar una banda estrecha de frecuencias alrededor de una frecuencia central f<sub>0</sub>, permitiendo el paso de las frecuencias situadas por debajo y por encima de dicha banda.
 
-La simulación facilita la comprensión del comportamiento resonante de los circuitos LC en paralelo y su uso como circuitos selectivos de frecuencia.
-
-* [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Oscilador%20LC%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](http://tinyurl.com/yrbku3sq)
+El circuito está formado por dos redes en forma de T conectadas en paralelo: una rama de comportamiento paso bajo y otra de comportamiento paso alto. Para obtener el rechazo, se mantienen las relaciones R, R, R/2 y C, C, 2C. En la frecuencia central, las señales procedentes de ambas ramas presentan amplitudes similares y fases opuestas, por lo que se cancelan en la salida.
 
 <p align="center">
-  <img width="550" src="https://github.com/user-attachments/assets/6474981b-0ab9-4a61-a534-d9c67880887e">
+  <img width="600" src="https://github.com/user-attachments/assets/3f7ab450-827f-471e-9c9d-56a12baee173>
 </p>
+
+En este ejemplo se utilizan resistencias de 1,6 kΩ y 820 Ω, junto con condensadores de 100 nF y 220 nF, obteniéndose una frecuencia de rechazo próxima a 1 kHz. La gráfica permite identificar las frecuencias de corte inferior f<sub>1</sub> y superior f<sub>2</sub>, la frecuencia central f<sub>0</sub> y el ancho de banda:
+
+BW = f<sub>2</sub> − f<sub>1</sub>
+
+La profundidad del rechazo depende en gran medida de la precisión de las relaciones entre los componentes y de sus tolerancias.
+<br><br>
+
+<p align="center">
+  <img width="700" src="https://github.com/user-attachments/assets/9a5f9f89-0332-445e-8a87-95b795e1e4d4">
+</p>
+
+* [Fichero versión KiCad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro_RC_rechazo_twinT_%5BKicad%5D).
 <BR><BR>
+
 
 ## Circuito RC diferenciador
 
