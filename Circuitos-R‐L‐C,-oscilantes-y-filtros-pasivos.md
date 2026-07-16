@@ -129,6 +129,15 @@ En una simulación equivalente realizada con Falstad, el mismo filtro se analiza
 * [Fichero versión Falstad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RC%20paso%20banda%20%5BFalstad%5D). Accede directamente a la simulación [AQUÍ](https://tinyurl.com/2c5gync7)
 <BR><BR>
 
+Como complemento, se incluye una simulación realizada con KiCad, en la que se muestra el esquema eléctrico del filtro junto con su respuesta en frecuencia (diagrama de Bode). En ella pueden identificarse la frecuencia central \(f_0\), las frecuencias de corte \(f_1\) y \(f_2\), el ancho de banda (BW) y los puntos de corte correspondientes a una atenuación de 3 dB respecto al máximo de la banda pasante.
+
+<p align="center">
+  <img width="800" src="https://github.com/user-attachments/assets/da11dd6f-5f36-4b57-b3a0-5fe4b27e5186">
+</p>
+
+* [Versión Kicad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Filtro%20RC%20paso%20banda%20%Kicad%5D). 
+<BR><BR>
+
 ## Oscilador paralelo LC
 Un circuito LC en paralelo presenta un comportamiento resonante en el que, para una frecuencia concreta llamada frecuencia de resonancia, los efectos inductivos y capacitivos se compensan entre sí. En condiciones ideales, el conjunto se comporta como si tuviera una impedancia muy elevada.
 
