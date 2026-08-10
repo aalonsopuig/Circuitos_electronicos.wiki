@@ -189,6 +189,31 @@ En este caso hemos realizado el diseño del PCB con KiCad.
 Puedes acceder a todos los ficheros del proyecto (Esquemático, PCB, BOM, Gerbers) [AQUÍ](https://github.com/aalonsopuig/KiCad_Ejemplos/tree/main/Amplificador%20de%20baja%20se%C3%B1al)<br>
 <BR><BR>
 
+
+## Amplificador en emisor común: respuesta en frecuencia
+
+Partiendo del amplificador en emisor común explicado anteriormente, se modifica el diseño para obtener una respuesta más adecuada para señales de baja frecuencia. Se utiliza un transistor BC547 polarizado mediante divisor de tensión, con resistencia de emisor R<sub>E</sub> y un condensador de desacoplo C<sub>E</sub>.
+
+<p align="center">
+  <img width="600" src="https://github.com/user-attachments/assets/eb1243c5-ee7f-4ee0-8369-206cb8cd521f">
+</p>
+
+Los condensadores de entrada y salida permiten el acoplamiento de la señal bloqueando la componente continua, mientras que C<sub>E</sub> reduce la realimentación introducida por R<sub>E</sub> para la señal alterna, aumentando la ganancia. Se conecta a la salida una carga ficticia R5 de 10K.
+
+La simulación AC permite obtener directamente el diagrama de Bode del circuito.
+
+<p align="center">
+  <img width="600" src="https://github.com/user-attachments/assets/385018e6-33ab-4cea-84ac-a421c537a507">
+</p>
+
+La ganancia (curva azul) se mantiene aproximadamente constante en la banda media, alrededor de `37.7 dB`. Las frecuencias de corte se determinan en los puntos donde la ganancia disminuye `3 dB` respecto a este valor (banda media: 18Hz-28MHz)
+
+La simulación también muestra que el desfase entre entrada y salida (Curva roja) se aproxima a `180°` en la banda media, mientras que cerca de las frecuencias de corte los condensadores y las capacitancias internas del transistor introducen desfases adicionales.
+
+* [Versión Kicad](https://github.com/aalonsopuig/Circuitos_electronicos/tree/main/Circuitos/Amplificador_BJT_emisor_comun_%5BKicad%5D)
+
+<BR><BR>
+
 ## Interruptor crepuscular basado en transistor NPN
 
 Un interruptor crepuscular es un circuito electrónico que activa o desactiva una carga en función del nivel de iluminación ambiental, encendiéndola cuando la luz disminuye y apagándola cuando la iluminación es suficiente.
